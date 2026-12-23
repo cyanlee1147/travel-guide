@@ -130,9 +130,18 @@ button.pic{cursor:zoom-in}.pic span{position:absolute;left:0;bottom:0;background
 @media(min-width:900px){.line{columns:2;column-gap:40px}.line li{break-inside:avoid}}
 /* 小知識 行程 */
 .facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:20px 40px}.facts h3{font-size:18px;margin-bottom:2px}
-.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 36px}
-.days h2{font-size:21px!important;background:var(--panel);padding:10px 14px}
-.days li{display:grid;grid-template-columns:3em minmax(0,1fr);padding:9px 0;border-bottom:1px solid var(--line)}.days li>span{color:var(--hot);font-weight:700}
+@media(min-width:901px){.plan{columns:2;column-gap:36px}}
+.twd{color:var(--hot);white-space:nowrap}.red .twd{color:#ffe3dc}
+.ndays{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;max-width:720px}.ndays button{min-height:48px;padding:0;border:1px solid var(--link);border-radius:4px;background:none;font-size:20px;font-weight:700}.ndays small{font-size:13px;font-weight:400}@media(max-width:560px){.ndays small{display:none}}
+.ndays button[aria-pressed=true]{background:var(--shutter);color:#fff}
+.date{display:block;margin-top:16px;font-size:15px}.date input{display:block;min-height:48px;font-size:17px;padding:4px 12px;border:2px solid var(--link);border-radius:4px;background:var(--bg);margin-top:4px}
+.stay{display:flex;gap:4px;margin-bottom:14px}.stay span{background:var(--wall);color:#1c2622;padding:8px 4px;text-align:center;font-size:14px;line-height:1.35;min-width:52px}.stay b{display:block}
+.open{min-height:44px;border:1px solid var(--link);background:none;border-radius:4px;padding:0 14px;margin-bottom:12px}
+.plan details{border-top:1px solid var(--line);break-inside:avoid}.plan summary{cursor:pointer;display:grid;grid-template-columns:4.6em minmax(0,1fr) 16px;align-items:center;min-height:56px;padding:8px 0;list-style:none}.plan summary::-webkit-details-marker{display:none}
+.plan summary b{color:var(--hot)}.plan summary span{font-weight:700;font-size:18px;line-height:1.4}.plan summary small{display:block;font-weight:400;font-size:14px;color:var(--soft)}
+.plan summary::after{content:"";width:9px;height:9px;border:solid var(--soft);border-width:0 2px 2px 0;transform:rotate(45deg)}.plan details[open] summary::after{transform:rotate(-135deg)}
+.plan ol{background:var(--panel);padding:6px 14px;margin-bottom:14px}.plan li{display:grid;grid-template-columns:3em minmax(0,1fr);padding:9px 0}.plan li+li{border-top:1px solid var(--line)}.plan li>span{color:var(--hot);font-weight:700}
+.notes li{padding:8px 0;border-bottom:1px solid var(--line);max-width:44em}
 /* 行前 */
 table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px 8px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:28px 44px}.two h3{margin-bottom:6px;font-size:18px}

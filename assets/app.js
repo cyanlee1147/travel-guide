@@ -108,12 +108,22 @@ const V = {
   credits: () => `<header class="head"><div class="wrap"><div><h1>照片來源</h1><p>照片都來自維基共享資源，依各自的創用 CC 授權使用，顯示時可能裁切。</p></div></div></header>` + sec('', `<ul class="cred">${Object.values(C.photos).map(p => `<li>${out(p.page, decodeURIComponent(p.page.split('File:')[1] || '').replace(/_/g, ' '))}<br>${esc(p.by)}，${out(p.licUrl, p.lic)}</li>`).join('')}</ul>`),
   history: () => head('history', '歷史', C.history.intro) + sec('', `<ol class="line">${C.history.events.map(e => `<li><span class="y">${esc(e.y)}</span><div>${pic(e, 'side')}<h3>${esc(e.t)}</h3><p>${esc(e.d)}</p>${e.see ? `<p class="muted">現場看：${esc(e.see)}</p>` : ''}</div></li>`).join('')}</ol>`),
   tips: () => head('tips', '小知識', '看完再出門，會逛得更有趣，也少踩幾個坑。') + C.tips.map(g => sec(esc(g.group), `<div class="facts">${g.items.map(i => `<div><h3>${esc(i.t)}</h3><p>${esc(i.d)}</p></div>`).join('')}</div>`)).join(''),
-  plan: () => head('plan', '三天行程', C.plan.note) + sec('', `<div class="days">${C.plan.days.map(d => `<div><h2>${esc(d.title)}</h2><ol>${d.stops.map(s => `<li><span>${esc(s.w)}</span><div><b>${esc(s.t)}</b><br>${esc(s.d)}</div></li>`).join('')}</ol></div>`).join('')}</div>`),
+  plan: () => {
+    const P = C.plan, ns = Object.keys(P.options).map(Number), O = P.options[planN], R = arrange(O.days), nights = {};
+    R.days.slice(0, -1).forEach(d => nights[d.stay] = (nights[d.stay] || 0) + 1);
+    return head('plan', '行程', P.note) + sec('你要去幾天？', `<div class="ndays" id="ndays">${ns.map(n => `<button type="button" data-n="${n}" aria-pressed="${n === planN}">${n}<small> 天</small></button>`).join('')}</div>
+      <label class="date" for="startd">出發日（選填，會避開休館日）<input type="date" id="startd" value="${esc(startD)}"></label>`)
+      + sec(`${planN} 天：${esc(O.t)}`, `<div class="stay" aria-label="住宿分配">${Object.entries(nights).map(([k, v]) => `<span style="flex:${v}"><b>${esc(k)}</b>${v} 晚</span>`).join('')}</div>
+      ${R.moved ? '<p class="lead">已依休館日調整河內市區幾天的順序。</p>' : ''}
+      <p><button type="button" class="open" id="openall">全部展開</button></p>
+      <div class="plan">${R.days.map((d, i) => `<details ${planN <= 5 || i === 0 ? 'open' : ''}><summary><b>第 ${i + 1} 天</b><span>${esc(d.title)}<small>${dayDate(i)}${i < planN - 1 ? `住${esc(d.stay)}` : '回家'}</small></span></summary>${shut(d, i) ? `<p class="warn">這天${esc(d.closedWhat)}休館，請和其他天對調。</p>` : ''}<ol>${d.stops.map(s => `<li><span>${esc(s.w)}</span><div><b>${esc(s.t)}</b><br>${esc(s.d)}</div></li>`).join('')}</ol></details>`).join('')}</div>`)
+      + sec('排行程小提醒', `<ul class="notes">${P.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
+  },
   prepare: () => {
     const P = C.prepare, X = C.currency, ck = store.get('pack-' + C.id, {});
     return head('prepare', '行前準備', '簽證、交通、換匯、打包、會話和緊急電話。') + sec('入境文件', `<div class="facts">${P.entry.map(e => `<div><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p><p>${out(e.url, e.link)}</p></div>`).join('')}</div>`)
       + sec('交通', `<div class="two">${P.transport.map(t => `<div><h3>${esc(t.t)}</h3><table>${t.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</table></div>`).join('')}</div><p style="margin-top:14px">${esc(P.transportNote)}</p>`)
-      + sec('匯率換算', `<div class="fx"><label for="fxl">${esc(X.name)} ${esc(X.code)}<input id="fxl" inputmode="numeric" value="${X.amounts[2].toLocaleString()}"></label><label for="fxt">台幣 TWD<input id="fxt" inputmode="numeric"></label></div><div class="chips" id="fxq" style="margin-top:12px">${X.amounts.map(a => `<button type="button" data-a="${a}">${a / 10000} 萬</button>`).join('')}</div><p class="muted" id="fxn"></p>`)
+      + sec('匯率換算', `<div class="fx"><label for="fxl">${esc(X.name)} ${esc(X.code)}<input id="fxl" inputmode="numeric" value="${X.amounts[2].toLocaleString()}"></label><label for="fxt">台幣 TWD<input id="fxt" inputmode="numeric"></label></div><div class="chips" id="fxq" style="margin-top:12px">${X.amounts.map(a => `<button type="button" data-a="${a}">${a / 10000} 萬${esc(X.unit)}</button>`).join('')}</div><p class="muted" id="fxn"></p>`)
       + sec('打包清單', `<p class="muted">勾選會記在這台裝置。</p><div class="pack">${P.packing.map((p, i) => `<label for="pk${i}"><input type="checkbox" id="pk${i}" data-pack="${esc(p)}" ${ck[p] ? 'checked' : ''}><span>${esc(p)}</span></label>`).join('')}</div>`)
       + sec('救急會話', `<p class="muted">中文諧音只供參考，按播放聽發音。手機沒有越南語音時，直接把字給店家看。</p><table class="say">${P.phrases.map(p => `<tr><td>${esc(p[0])}</td><td><span class="vn" lang="vi">${esc(p[1])}</span><span class="muted">${esc(p[2])}</span></td><td><button type="button" data-say="${esc(p[1])}" aria-label="播放 ${esc(p[0])}">播放</button></td></tr>`).join('')}</table>`)
       + sec('緊急電話', `<div class="sos">${P.emergency.map(e => `<div>${esc(e.t)}<a href="tel:${esc(e.n)}">${esc(e.show || e.n)}</a>${e.d ? `<span class="muted">${esc(e.d)}</span>` : ''}</div>`).join('')}</div>`)
@@ -125,20 +135,51 @@ const V = {
   }
 };
 
-/* ---------- 匯率 ---------- */
-let rate, rateNote;
-async function fx() {
+/* ---------- 行程 ---------- */
+let planN = 5, startD = '';
+const dateOf = i => { const [y, m, d] = startD.split('-').map(Number); return new Date(y, m - 1, d + i) };
+const shut = (d, i) => !!startD && !!d.closed?.includes(dateOf(i).getDay());
+const dayDate = i => { if (!startD) return ''; const t = dateOf(i); return `${t.getMonth() + 1}/${t.getDate()}（${'日一二三四五六'[t.getDay()]}）` };
+function arrange(ids) {
+  const days = ids.map(k => C.plan.library[k]); let moved = false;
+  for (let i = 0; i < days.length; i++) if (shut(days[i], i))
+    for (const j of [...days.keys()].reverse()) if (j !== i && days[j].city && days[i].city && !shut(days[i], j) && !shut(days[j], i)) { [days[i], days[j]] = [days[j], days[i]]; moved = true; break }
+  return { days, moved };
+}
+
+/* ---------- 匯率：頁面上每個「幾萬盾」後面自動補台幣 ---------- */
+let rate, live = false;
+const nt = v => { const x = v * 1e4 / rate, s = x < 100 ? 1 : x < 1000 ? 5 : x < 10000 ? 10 : 100; return (Math.round(x / s) * s).toLocaleString() };
+const twd = e => { const { a, b } = e.dataset; e.textContent = `（約 NT$${nt(+a)}${b ? '–' + nt(+b) : ''}）` };
+function addTwd() {
+  if (C.currency.code === 'TWD' || !C.currency.unit) return;
+  const re = new RegExp(`([\\d.]+)(?:\\s*萬)?(?:\\s*[–到]\\s*([\\d.]+))?\\s*萬${C.currency.unit}`, 'g');
+  const w = document.createTreeWalker(main, NodeFilter.SHOW_TEXT), nodes = [];
+  while (w.nextNode()) if (w.currentNode.data.includes('萬' + C.currency.unit)) nodes.push(w.currentNode);
+  for (const n of nodes) {
+    const f = document.createDocumentFragment(); let p = 0;
+    for (const m of n.data.matchAll(re)) {
+      const e = document.createElement('span'); e.className = 'twd'; e.dataset.a = m[1]; if (m[2]) e.dataset.b = m[2]; twd(e);
+      f.append(n.data.slice(p, p = m.index + m[0].length), e);
+    }
+    f.append(n.data.slice(p)); n.replaceWith(f);
+  }
+}
+function rateNote() {
+  const t = `1 台幣約 ${Math.round(rate)} ${esc(C.currency.code)}`;
+  return live ? `台幣依今日匯率換算，${t}，換現鈔會再貴一些。${out('https://www.exchangerate-api.com', 'Rates By Exchange Rate API')}` : `台幣是概略換算，${t}，換匯以銀行牌價為準。`;
+}
+function showRate() { $('#fxfoot').innerHTML = rateNote(); const n = $('#fxn'); if (n) n.innerHTML = rateNote(); document.querySelectorAll('.twd').forEach(twd); const L = $('#fxl'); if (L) L.oninput() }
+async function loadRate() {
+  try { const r = (await (await fetch('https://open.er-api.com/v6/latest/TWD')).json()).rates[C.currency.code]; if (r) { rate = r; live = true; showRate() } } catch { }
+}
+function fx() {
   const L = $('#fxl'), T = $('#fxt'); if (!L) return;
-  const num = e => +e.value.replace(/[^\d.]/g, '') || 0, toT = () => T.value = Math.round(num(L) / rate).toLocaleString(), toL = () => L.value = Math.round(num(T) * rate).toLocaleString();
-  const show = () => { toT(); $('#fxn').innerHTML = rateNote };
-  L.oninput = toT; T.oninput = toL;
-  $('#fxq').onclick = e => { const a = e.target.dataset.a; if (a) { L.value = (+a).toLocaleString(); toT() } };
-  if (rate) return show();
-  rate = C.currency.fallbackPerTWD; rateNote = `目前用概略匯率 1 台幣約 ${rate} ${esc(C.currency.code)}，換匯以銀行牌價為準。`; show();
-  try {
-    const j = await (await fetch('https://open.er-api.com/v6/latest/TWD')).json(), r = j.rates[C.currency.code];
-    if (r) { rate = r; rateNote = `1 台幣約 ${Math.round(r)} ${esc(C.currency.code)}，每日更新，換匯以銀行牌價為準。${out('https://www.exchangerate-api.com', 'Rates By Exchange Rate API')}`; if (L.isConnected) show() }
-  } catch { }
+  const num = e => +e.value.replace(/[^\d.]/g, '') || 0;
+  L.oninput = () => T.value = Math.round(num(L) / rate).toLocaleString();
+  T.oninput = () => L.value = Math.round(num(T) * rate).toLocaleString();
+  $('#fxq').onclick = e => { const b = e.target.closest('[data-a]'); if (b) { L.value = (+b.dataset.a).toLocaleString(); L.oninput() } };
+  L.oninput(); $('#fxn').innerHTML = rateNote();
 }
 
 /* ---------- 路由與互動 ---------- */
@@ -150,13 +191,15 @@ function draw(top) {
   const on = tabs.querySelector('[aria-current]'); if (on) tabs.scrollLeft = on.offsetLeft - 60;
   $('#savedcount').textContent = Object.keys(saved).length;
   if (top) scrollTo(0, 0);
-  fillNow(); fx();
+  addTwd(); fillNow(); fx();
 }
 addEventListener('hashchange', () => { if (location.hash === '#main') return; month = cityMonth(); draw(true) });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!e.target.closest('#cities')) $('#cities').open = false;
   if (!b) return; const d = b.dataset;
-  if (d.save) {
+  if (d.n) { planN = +d.n; store.set('plan-' + C.id, planN); const y = scrollY; draw(); scrollTo(0, y); $(`[data-n="${planN}"]`).focus({ preventScroll: true }) }
+  else if (b.id === 'openall') { const a = [...document.querySelectorAll('.plan details')], o = a.some(x => !x.open); a.forEach(x => x.open = o); b.textContent = o ? '全部收合' : '全部展開' }
+  else if (d.save) {
     saved[d.save] ? delete saved[d.save] : saved[d.save] = 1; store.set('saved-' + C.id, saved);
     b.setAttribute('aria-pressed', !!saved[d.save]); $('#savedcount').textContent = Object.keys(saved).length;
     if (cur() === 'saved') draw();
@@ -174,7 +217,7 @@ document.addEventListener('click', e => {
   box.innerHTML = `<div class="pic"><img src="${p ? href(p.big || p.url) : esc(b.dataset.src)}" ${p?.big ? `data-small="${href(p.url)}"` : ''} alt="${esc(b.dataset.t)}"></div><p><b>${esc(b.dataset.t)}</b>${p ? `<br>照片：${out(p.page, p.by)}，${out(p.licUrl, p.lic)}` : ''}</p><button type="button" data-close>關閉</button>`;
   box.showModal();
 });
-document.addEventListener('change', e => { const p = e.target.dataset?.pack; if (p) { const k = 'pack-' + C.id, o = store.get(k, {}); o[p] = e.target.checked; store.set(k, o) } });
+document.addEventListener('change', e => { if (e.target.id === 'startd') { startD = e.target.value; store.set('start-' + C.id, startD); const y = scrollY; draw(); scrollTo(0, y); return } const p = e.target.dataset?.pack; if (p) { const k = 'pack-' + C.id, o = store.get(k, {}); o[p] = e.target.checked; store.set(k, o) } });
 
 const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json() });
 (async () => {
@@ -183,12 +226,13 @@ const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.j
     const all = cities.countries.flatMap(c => c.cities), want = new URLSearchParams(location.search).get('city');
     const id = (all.find(c => c.id === want && c.ready) || all.find(c => c.id === cities.default)).id;
     C = await json(`data/${id}.json`);
-    saved = store.get('saved-' + id, {}); month = cityMonth();
+    saved = store.get('saved-' + id, {}); month = cityMonth(); rate = C.currency.fallbackPerTWD;
+    planN = store.get('plan-' + id, 0); if (!C.plan.options[planN]) planN = C.plan.default; startD = store.get('start-' + id, '');
     for (const k in C.theme) document.documentElement.style.setProperty('--' + k, C.theme[k]);
     document.title = `${C.name}｜推窗旅行`; $('#cityname').textContent = C.name;
     $('#citylist').innerHTML = cities.countries.map(c => `<h3>${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('');
-    $('#foot').innerHTML = `<p>資料查證日 ${esc(C.checked)}。票價、時間與規定會變，出發前請再確認一次。<a href="#credits">照片來源與授權</a></p><ul>${C.sources.map(s => `<li>${out(s[1], s[0])}</li>`).join('')}</ul>`;
-    draw();
+    $('#foot').innerHTML = `<p>資料查證日 ${esc(C.checked)}。票價、時間與規定會變，出發前請再確認一次。<a href="#credits">照片來源與授權</a></p><p id="fxfoot"></p><ul>${C.sources.map(s => `<li>${out(s[1], s[0])}</li>`).join('')}</ul>`;
+    draw(); showRate(); loadRate();
   } catch (e) {
     console.error(e);
     main.innerHTML = `<div class="wrap loading"><h1>讀不到城市資料</h1><p>${location.protocol === 'file:' ? '直接點開檔案時，瀏覽器不允許讀取 data 資料夾。請上傳到 GitHub Pages，或在這個資料夾執行 python3 -m http.server 再開 http://localhost:8000。' : '請檢查 data 資料夾是否已上傳，以及 JSON 格式是否正確。'}</p></div>`;

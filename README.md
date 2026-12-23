@@ -40,6 +40,14 @@
 - `"sample": true` 代表示意照片，畫面會標「示意」。換成店家實拍後記得拿掉。
 - 沒有合適授權照片的品項用 `"art"` 指定插畫，圖在 `assets/art.js` 的 `ART`。
 
+### 行程
+
+`plan.library` 是一天一塊的行程，`plan.options` 用這些代號排出 3 到 18 天。`closed` 是休館的星期（0 是週日），使用者填出發日時會自動和其他 `"city": true` 的日子對調。
+
+### 台幣
+
+只要內容寫成「5 萬盾」或「3–5 萬盾」，網站就會自動在後面補台幣，不用自己填。匯率每天更新，讀不到時用 `currency.fallbackPerTWD`。其他貨幣請改 `currency.unit`。
+
 ## 新增城市
 
 1. 複製 `data/hanoi.json`，改名成 `data/danang.json`。
