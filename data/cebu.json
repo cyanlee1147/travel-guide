@@ -414,7 +414,7 @@
   ]
  },
  "food": {
-  "note": "宿霧最出名的是烤乳豬，皮脆到會響。配三角形的椰葉飯 puso，用手吃也很正常。米其林另外整理在一頁。",
+  "note": "宿霧最出名的是烤乳豬，皮脆到會響。配菱形的椰葉飯 puso，用手吃也很正常。米其林另外整理在一頁。",
   "dishes": [
    {
     "name": "宿霧烤乳豬",
@@ -1040,7 +1040,6 @@
       "where": "超市、Shamrock",
       "price": "約 50–120 披索",
       "desc": "一層層灑糖的橢圓酥餅，會掉屑。",
-      "art": "mungcake",
       "map": "Shamrock Cebu"
      },
      {
@@ -1050,7 +1049,6 @@
       "where": "超市",
       "price": "約 60–150 披索",
       "desc": "1907 年傳到現在的花邊餅乾。",
-      "art": "bag",
       "map": "Titay's Liloan"
      },
      {
@@ -1075,7 +1073,6 @@
       "where": "麥克坦 Abuno",
       "price": "約 2,500 披索起",
       "desc": "整個村子都在做，小的烏克麗麗好帶。",
-      "art": "lacquer",
       "map": "Alegre Guitar Factory"
      },
      {

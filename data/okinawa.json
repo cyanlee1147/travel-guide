@@ -929,7 +929,6 @@
       "where": "御菓子御殿、機場",
       "price": "6 個約 900–1,200 日圓",
       "desc": "沖繩第一名伴手禮，保存期約三週。",
-      "art": "mungcake",
       "map": "御菓子御殿 国際通り"
      },
      {
@@ -939,7 +938,6 @@
       "where": "超市、國際通",
       "price": "約 400–1,000 日圓",
       "desc": "豬油做的琉球餅乾，介意的人看成分。",
-      "art": "bag",
       "map": "わしたショップ 国際通り"
      },
      {
@@ -949,7 +947,6 @@
       "where": "超市、市場",
       "price": "約 200–600 日圓",
       "desc": "每個島味道都不一樣，買綜合包。",
-      "art": "chocolate",
       "map": "第一牧志公設市場"
      },
      {
@@ -959,7 +956,7 @@
       "where": "酒造、超市",
       "price": "約 800–5,000 日圓",
       "desc": "30 度以上的米酒。18 歲以上每人限帶 1 公升。",
-      "art": "hotbase",
+      "photo": "awamori",
       "map": "瑞泉酒造"
      }
     ]
@@ -985,7 +982,6 @@
       "where": "壺屋、讀谷",
       "price": "約 1,500–8,000 日圓",
       "desc": "厚實的唐草紋碗盤，手提才安全。",
-      "art": "lacquer",
       "map": "読谷やちむんの里"
      },
      {
@@ -1005,7 +1001,6 @@
       "where": "國際通、超市",
       "price": "約 2,000–3,500 日圓",
       "desc": "當地人也在穿。",
-      "art": "stamp",
       "map": "オリオン公式ストア 国際通り"
      }
     ]
@@ -2345,6 +2340,13 @@
    "lic": "CC BY-SA 4.0",
    "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Tomori_Stone_Lion_202006_01.jpg/960px-Tomori_Stone_Lion_202006_01.jpg"
+  },
+  "awamori": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Various_Awamori_bottles_by_jetalone_in_Ginza,_Tokyo.jpg/500px-Various_Awamori_bottles_by_jetalone_in_Ginza,_Tokyo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Various_Awamori_bottles_by_jetalone_in_Ginza,_Tokyo.jpg",
+   "by": "jetalone",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "bingata": {
    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bingata.jpg/500px-Bingata.jpg",
