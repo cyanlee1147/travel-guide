@@ -1,0 +1,3565 @@
+{
+ "id": "hongkong",
+ "name": "香港",
+ "local": "Hong Kong",
+ "country": "香港",
+ "intro": "早上飲茶，下午爬山，晚上看維港夜景。地鐵和小巴什麼地方都到得了，三天兩夜就很滿足。",
+ "checked": "2026-12-26",
+ "lat": 22.3,
+ "lon": 114.17,
+ "tz": "Asia/Hong_Kong",
+ "lang": "zh-Hant-HK",
+ "speech": "zh-HK",
+ "theme": {
+  "wall": "#f7e07a",
+  "shutter": "#8a1538",
+  "accent": "#a3123a",
+  "eave": "#1f6b4d",
+  "eave2": "#134832",
+  "panel": "light-dark(#fdf7dc,#302c1e)"
+ },
+ "art": "hongkong",
+ "currency": {
+  "code": "HKD",
+  "name": "港幣",
+  "unit": "港幣",
+  "scale": 1,
+  "fallbackPerTWD": 0.243,
+  "amounts": [
+   20,
+   50,
+   100,
+   500,
+   1000
+  ]
+ },
+ "weather": {
+  "note": "夏天又熱又濕，室內冷氣卻很冷，薄外套要一直帶著。冬天不下雪，但濕冷時體感很低。",
+  "best": "最舒服的是 10 月到 12 月。5 到 9 月雨多又有颱風，掛八號風球時店家和交通都會停。",
+  "spots": [
+   {
+    "id": "hk",
+    "name": "香港",
+    "lat": 22.3,
+    "lon": 114.17,
+    "months": [
+     {
+      "hi": 18.7,
+      "lo": 14.6,
+      "rain": 33,
+      "days": 6,
+      "wear": [
+       "knit",
+       "coat",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "毛衣加防風外套。",
+      "season": "乾冷，偶爾只有十度。農曆年前花市最熱鬧。"
+     },
+     {
+      "hi": 19.4,
+      "lo": 15.3,
+      "rain": 39,
+      "days": 8,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "年初二有煙花，很多小店過年會休息。"
+     },
+     {
+      "hi": 21.9,
+      "lo": 17.6,
+      "rain": 75,
+      "days": 11,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "回南天，潮濕起霧，山頂常常什麼都看不到。"
+     },
+     {
+      "hi": 25.6,
+      "lo": 21.1,
+      "rain": 153,
+      "days": 11,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "變暖，開始有雷雨。"
+     },
+     {
+      "hi": 28.8,
+      "lo": 24.5,
+      "rain": 291,
+      "days": 15,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "悶熱，雨多。佛誕前後長洲有搶包山。"
+     },
+     {
+      "hi": 30.7,
+      "lo": 26.5,
+      "rain": 492,
+      "days": 19,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多，黑色暴雨警告時留在室內。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 26.9,
+      "rain": 386,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "颱風季，商場和地鐵冷氣很強。"
+     },
+     {
+      "hi": 31.3,
+      "lo": 26.7,
+      "rain": 453,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "最熱又多雨，機票便宜。"
+     },
+     {
+      "hi": 30.5,
+      "lo": 26.1,
+      "rain": 321,
+      "days": 15,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "還是熱，留意颱風。中秋前後大坑有舞火龍。"
+     },
+     {
+      "hi": 28.1,
+      "lo": 23.9,
+      "rain": 120,
+      "days": 8,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "舒服，開始適合爬山。"
+     },
+     {
+      "hi": 24.5,
+      "lo": 20.3,
+      "rain": 39,
+      "days": 6,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "全年最舒服，乾爽有陽光。"
+     },
+     {
+      "hi": 20.4,
+      "lo": 16.2,
+      "rain": 29,
+      "days": 5,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "聖誕燈飾和跨年活動，飯店最貴。"
+     }
+    ]
+   },
+   {
+    "id": "mo",
+    "name": "澳門",
+    "lat": 22.19,
+    "lon": 113.54,
+    "months": [
+     {
+      "hi": 18.2,
+      "lo": 12.7,
+      "rain": 36,
+      "days": 6,
+      "wear": [
+       "knit",
+       "coat",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "毛衣加防風外套。",
+      "season": "乾冷，偶爾只有十度。農曆年前花市最熱鬧。"
+     },
+     {
+      "hi": 19,
+      "lo": 13.9,
+      "rain": 50,
+      "days": 9,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "年初二有煙花，很多小店過年會休息。"
+     },
+     {
+      "hi": 21.4,
+      "lo": 16.6,
+      "rain": 88,
+      "days": 12,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "回南天，潮濕起霧，山頂常常什麼都看不到。"
+     },
+     {
+      "hi": 25,
+      "lo": 20.4,
+      "rain": 165,
+      "days": 12,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "變暖，開始有雷雨。"
+     },
+     {
+      "hi": 28.4,
+      "lo": 23.9,
+      "rain": 270,
+      "days": 14,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "悶熱，雨多。佛誕前後長洲有搶包山。"
+     },
+     {
+      "hi": 30.3,
+      "lo": 25.9,
+      "rain": 375,
+      "days": 17,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多，黑色暴雨警告時留在室內。"
+     },
+     {
+      "hi": 31.2,
+      "lo": 26.2,
+      "rain": 312,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "颱風季，商場和地鐵冷氣很強。"
+     },
+     {
+      "hi": 31,
+      "lo": 26,
+      "rain": 370,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "最熱又多雨，機票便宜。"
+     },
+     {
+      "hi": 30,
+      "lo": 24.8,
+      "rain": 230,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "還是熱，留意颱風。中秋前後大坑有舞火龍。"
+     },
+     {
+      "hi": 27.9,
+      "lo": 22.5,
+      "rain": 87,
+      "days": 7,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "舒服，開始適合爬山。"
+     },
+     {
+      "hi": 24.2,
+      "lo": 18.5,
+      "rain": 45,
+      "days": 5,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "全年最舒服，乾爽有陽光。"
+     },
+     {
+      "hi": 20,
+      "lo": 14.3,
+      "rain": 31,
+      "days": 5,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "聖誕燈飾和跨年活動，飯店最貴。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雨雲和颱風",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},8"
+   },
+   {
+    "name": "香港天文台",
+    "desc": "颱風和暴雨警告，中文",
+    "url": "https://www.hko.gov.hk/tc/index.html"
+   }
+  ]
+ },
+ "food": {
+  "note": "早上茶餐廳、中午飲茶、晚上燒臘或煲仔飯。小店要併桌，只收現金或八達通。米其林和必比登另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "點心",
+    "local": "飲茶",
+    "desc": "蝦餃、燒賣、叉燒包、腸粉是基本款。有人倒茶，用手指敲桌面兩下表示謝謝。",
+    "photo": "dimsum"
+   },
+   {
+    "name": "雲吞麵",
+    "local": "Wonton Noodles",
+    "desc": "整顆蝦的雲吞配很彈的竹昇麵，麵泡久會軟，先吃麵。",
+    "photo": "wonton"
+   },
+   {
+    "name": "燒鵝",
+    "local": "Roast Goose",
+    "desc": "皮脆油香，沾酸梅醬。點「燒鵝髀飯」就是腿。",
+    "photo": "goose"
+   },
+   {
+    "name": "煲仔飯",
+    "local": "Claypot Rice",
+    "desc": "砂鍋現煮，等 20 分鐘。鍋巴是精華。",
+    "photo": "clay",
+    "sample": true
+   },
+   {
+    "name": "菠蘿油",
+    "local": "Pineapple Bun",
+    "desc": "熱菠蘿包夾一片冰奶油，沒有鳳梨。",
+    "photo": "bun",
+    "sample": true
+   },
+   {
+    "name": "絲襪奶茶",
+    "local": "Milk Tea",
+    "desc": "濃到澀的紅茶加淡奶。凍的通常貴幾塊。",
+    "photo": "tea"
+   },
+   {
+    "name": "蛋撻",
+    "local": "Egg Tart",
+    "desc": "分酥皮和曲奇皮，剛出爐最好。",
+    "photo": "tart"
+   },
+   {
+    "name": "雞蛋仔",
+    "local": "Egg Waffle",
+    "desc": "外脆內軟的球狀雞蛋餅，邊走邊吃。",
+    "photo": "waffle"
+   },
+   {
+    "name": "車仔麵",
+    "local": "Cart Noodles",
+    "desc": "自選配料的湯麵，牛腩、魚蛋、豬紅任你配。"
+   }
+  ],
+  "places": [
+   {
+    "id": "hp-aus",
+    "name": "澳洲牛奶公司",
+    "addr": "佐敦白加士街 47 號",
+    "dish": "炒蛋、蒸蛋、通粉",
+    "desc": "出餐快、趕人也快，坐下前先想好。週四休。",
+    "price": "約 40–60 港幣",
+    "map": "澳洲牛奶公司 佐敦"
+   },
+   {
+    "id": "hp-kamwah",
+    "name": "金華冰廳",
+    "addr": "旺角弼街 47 號",
+    "dish": "菠蘿油、奶茶",
+    "desc": "冰火菠蘿油名店。",
+    "price": "約 30–60 港幣",
+    "photo": "bun",
+    "sample": true,
+    "map": "金華冰廳"
+   },
+   {
+    "id": "hp-lankf",
+    "name": "蘭芳園",
+    "addr": "中環結志街 2 號",
+    "dish": "絲襪奶茶、豬扒包",
+    "desc": "絲襪奶茶始祖之一。",
+    "price": "約 40–80 港幣",
+    "photo": "tea",
+    "sample": true,
+    "map": "蘭芳園 中環"
+   },
+   {
+    "id": "hp-taicheong",
+    "name": "泰昌餅家",
+    "addr": "中環擺花街 35 號",
+    "dish": "曲奇皮蛋撻",
+    "desc": "逛大館順路買一個。",
+    "price": "約 10–15 港幣",
+    "photo": "tart",
+    "sample": true,
+    "map": "泰昌餅家 中環"
+   },
+   {
+    "id": "hp-lin",
+    "name": "蓮香樓",
+    "addr": "上環德輔道中東寧大廈",
+    "dish": "推車點心",
+    "desc": "百年茶樓，2026 年 5 月從中環搬來。還保留推車叫賣，要自己搶位子。",
+    "price": "約 100–150 港幣／人",
+    "photo": "dimsum",
+    "sample": true,
+    "map": "蓮香樓 上環 東寧大廈"
+   },
+   {
+    "id": "hp-hopyik",
+    "name": "合益泰小食",
+    "addr": "深水埗桂林街 121 號",
+    "dish": "腸粉",
+    "desc": "甜醬、麻醬、醬油全淋。",
+    "price": "約 12–25 港幣",
+    "map": "合益泰小食"
+   },
+   {
+    "id": "hp-hing",
+    "name": "興記煲仔飯",
+    "addr": "油麻地廟街",
+    "dish": "煲仔飯、蠔餅",
+    "desc": "廟街夜市旁，晚上排隊。",
+    "price": "約 70–120 港幣",
+    "photo": "clay",
+    "sample": true,
+    "map": "興記煲仔飯 廟街"
+   },
+   {
+    "id": "hp-dai",
+    "name": "盛記大牌檔",
+    "addr": "中環士丹利街",
+    "dish": "避風塘炒蟹、小炒",
+    "desc": "露天綠色鐵皮檔，愈來愈少了。",
+    "price": "約 200–350 港幣／人",
+    "map": "盛記大牌檔 士丹利街"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "香港澳門 2026 年版，2026 年 3 月 19 日公布",
+  "tag": "多數另加一成服務費。沒寫價格和地區的是還沒查到。",
+  "newLabel": "2026 新增或升星",
+  "summary": "香港有 7 家三星、13 家二星、57 家一星，還有 70 家必比登，全部列在這裡。燒鵝飯和雲吞麵一百多港幣就能吃到一星。",
+  "url": "https://guide.michelin.com/hk/zh_HK/article/michelin-guide-ceremony/hong-kong-macau-full-list",
+  "linkText": "看米芝蓮官方完整名單",
+  "stars": [
+   {
+    "id": "hs0",
+    "name": "8½ Otto e Mezzo – Bombana",
+    "tier": "三星餐廳",
+    "dish": "義大利菜",
+    "map": "8½ Otto e Mezzo – Bombana 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs1",
+    "name": "Amber",
+    "tier": "三星餐廳",
+    "dish": "法國菜",
+    "map": "Amber 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs2",
+    "name": "Caprice",
+    "tier": "三星餐廳",
+    "dish": "法國菜",
+    "map": "Caprice 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs3",
+    "name": "富臨飯店 Forum",
+    "tier": "三星餐廳",
+    "dish": "粵菜，鮑魚",
+    "map": "富臨飯店 Forum 香港",
+    "addr": "銅鑼灣"
+   },
+   {
+    "id": "hs4",
+    "name": "志魂 Sushi Shikon",
+    "tier": "三星餐廳",
+    "dish": "壽司",
+    "map": "志魂 Sushi Shikon 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs5",
+    "name": "旅 Ta Vie",
+    "tier": "三星餐廳",
+    "dish": "創新菜",
+    "map": "旅 Ta Vie 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs6",
+    "name": "唐閣 T’ang Court",
+    "tier": "三星餐廳",
+    "dish": "粵菜",
+    "map": "唐閣 T’ang Court 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs7",
+    "name": "Cristal Room by Anne-Sophie Pic",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "Cristal Room by Anne-Sophie Pic 香港",
+    "addr": "中環",
+    "isNew": true
+   },
+   {
+    "id": "hs8",
+    "name": "L’Atelier de Joël Robuchon",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "L’Atelier de Joël Robuchon 香港",
+    "addr": "中環",
+    "isNew": true
+   },
+   {
+    "id": "hs9",
+    "name": "Arbor",
+    "tier": "二星餐廳",
+    "dish": "北歐與日本創新菜",
+    "map": "Arbor 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs10",
+    "name": "廚魔 Bo Innovation",
+    "tier": "二星餐廳",
+    "dish": "創新中菜",
+    "map": "廚魔 Bo Innovation 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs11",
+    "name": "麗晶軒 Lai Ching Heen",
+    "tier": "二星餐廳",
+    "dish": "粵菜",
+    "map": "麗晶軒 Lai Ching Heen 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs12",
+    "name": "L’Envol",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "L’Envol 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hs13",
+    "name": "龍景軒 Lung King Heen",
+    "tier": "二星餐廳",
+    "dish": "粵菜",
+    "map": "龍景軒 Lung King Heen 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs14",
+    "name": "Noi by Paulo Airaudo",
+    "tier": "二星餐廳",
+    "dish": "義大利菜",
+    "map": "Noi by Paulo Airaudo 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs15",
+    "name": "Octavium",
+    "tier": "二星餐廳",
+    "dish": "義大利菜",
+    "map": "Octavium 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs16",
+    "name": "潤 Rùn",
+    "tier": "二星餐廳",
+    "dish": "粵菜",
+    "map": "潤 Rùn 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hs17",
+    "name": "Tate",
+    "tier": "二星餐廳",
+    "dish": "創新菜",
+    "map": "Tate 香港",
+    "addr": "上環"
+   },
+   {
+    "id": "hs18",
+    "name": "天龍軒 Tin Lung Heen",
+    "tier": "二星餐廳",
+    "dish": "粵菜",
+    "map": "天龍軒 Tin Lung Heen 香港",
+    "addr": "尖沙咀 ICC"
+   },
+   {
+    "id": "hs19",
+    "name": "營致會館 Ying Jee Club",
+    "tier": "二星餐廳",
+    "dish": "粵菜",
+    "map": "營致會館 Ying Jee Club 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs20",
+    "name": "甘牌燒鵝 Kam’s Roast Goose",
+    "tier": "一星餐廳，57 家",
+    "dish": "燒鵝飯",
+    "map": "甘牌燒鵝 Kam’s Roast Goose 香港",
+    "addr": "灣仔",
+    "price": "約 100–200 港幣／人",
+    "desc": "星級裡最平價的幾家之一，現場排隊。"
+   },
+   {
+    "id": "hs21",
+    "name": "一樂燒鵝 Yat Lok",
+    "tier": "一星餐廳，57 家",
+    "dish": "燒鵝",
+    "map": "一樂燒鵝 Yat Lok 香港",
+    "addr": "中環",
+    "price": "約 100–200 港幣／人",
+    "desc": "位子小，要併桌。"
+   },
+   {
+    "id": "hs22",
+    "name": "何洪記 Ho Hung Kee",
+    "tier": "一星餐廳，57 家",
+    "dish": "雲吞麵與粥",
+    "map": "何洪記 Ho Hung Kee 香港",
+    "addr": "銅鑼灣",
+    "price": "約 100–200 港幣／人",
+    "desc": "在希慎廣場，最容易去。"
+   },
+   {
+    "id": "hs23",
+    "name": "六福菜館 Loaf On",
+    "tier": "一星餐廳，57 家",
+    "dish": "海鮮小炒",
+    "map": "六福菜館 Loaf On 香港",
+    "addr": "西貢"
+   },
+   {
+    "id": "hs24",
+    "name": "彭慶記 Pang’s Kitchen",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵式家常菜",
+    "map": "彭慶記 Pang’s Kitchen 香港",
+    "addr": "跑馬地"
+   },
+   {
+    "id": "hs25",
+    "name": "唐人館 China Tang",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "唐人館 China Tang 香港",
+    "addr": "中環",
+    "isNew": true
+   },
+   {
+    "id": "hs26",
+    "name": "鮨武史 Sushi Takeshi",
+    "tier": "一星餐廳，57 家",
+    "dish": "壽司",
+    "map": "鮨武史 Sushi Takeshi 香港",
+    "isNew": true
+   },
+   {
+    "id": "hs27",
+    "name": "大班樓 The Chairman",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "大班樓 The Chairman 香港",
+    "addr": "中環",
+    "desc": "常上亞洲 50 大，幾個月前就要訂。"
+   },
+   {
+    "id": "hs28",
+    "name": "福臨門 Fook Lam Moon",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "福臨門 Fook Lam Moon 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hs29",
+    "name": "富豪 Fu Ho",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜，鮑魚",
+    "map": "富豪 Fu Ho 香港"
+   },
+   {
+    "id": "hs30",
+    "name": "家全七福 Seventh Son",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "家全七福 Seventh Son 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hs31",
+    "name": "新同樂 Sun Tung Lok",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "新同樂 Sun Tung Lok 香港"
+   },
+   {
+    "id": "hs32",
+    "name": "香宮 Shang Palace",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "香宮 Shang Palace 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs33",
+    "name": "夏宮 Summer Palace",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "夏宮 Summer Palace 香港",
+    "addr": "金鐘"
+   },
+   {
+    "id": "hs34",
+    "name": "嘉麟樓 Spring Moon",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "嘉麟樓 Spring Moon 香港",
+    "addr": "尖沙咀半島酒店"
+   },
+   {
+    "id": "hs35",
+    "name": "文華廳 Man Wah",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "文華廳 Man Wah 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs36",
+    "name": "萬豪金殿 Man Ho",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "萬豪金殿 Man Ho 香港",
+    "addr": "金鐘"
+   },
+   {
+    "id": "hs37",
+    "name": "逸東軒 Yat Tung Heen",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "逸東軒 Yat Tung Heen 香港",
+    "addr": "佐敦"
+   },
+   {
+    "id": "hs38",
+    "name": "彤福軒 The Legacy House",
+    "tier": "一星餐廳，57 家",
+    "dish": "順德菜",
+    "map": "彤福軒 The Legacy House 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs39",
+    "name": "都爹利會館 Duddell’s",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "都爹利會館 Duddell’s 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hs40",
+    "name": "御寶軒 Imperial Treasure",
+    "tier": "一星餐廳，57 家",
+    "dish": "粵菜",
+    "map": "御寶軒 Imperial Treasure 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs41",
+    "name": "甬府 Yong Fu",
+    "tier": "一星餐廳，57 家",
+    "dish": "寧波菜",
+    "map": "甬府 Yong Fu 香港"
+   },
+   {
+    "id": "hs42",
+    "name": "新榮記 Xin Rong Ji",
+    "tier": "一星餐廳，57 家",
+    "dish": "台州菜",
+    "map": "新榮記 Xin Rong Ji 香港"
+   },
+   {
+    "id": "hs43",
+    "name": "浙江軒 Zhejiang Heen",
+    "tier": "一星餐廳，57 家",
+    "dish": "浙江菜",
+    "map": "浙江軒 Zhejiang Heen 香港"
+   },
+   {
+    "id": "hs44",
+    "name": "留園雅敘 Liu Yuan Pavilion",
+    "tier": "一星餐廳，57 家",
+    "dish": "上海菜",
+    "map": "留園雅敘 Liu Yuan Pavilion 香港"
+   },
+   {
+    "id": "hs45",
+    "name": "夜上海 Yè Shanghai",
+    "tier": "一星餐廳，57 家",
+    "dish": "上海菜",
+    "map": "夜上海 Yè Shanghai 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hs46",
+    "name": "Ami",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Ami 香港"
+   },
+   {
+    "id": "hs47",
+    "name": "Andō",
+    "tier": "一星餐廳，57 家",
+    "dish": "創新菜",
+    "map": "Andō 香港"
+   },
+   {
+    "id": "hs48",
+    "name": "Arcane",
+    "tier": "一星餐廳，57 家",
+    "dish": "歐陸菜",
+    "map": "Arcane 香港"
+   },
+   {
+    "id": "hs49",
+    "name": "Beefbar",
+    "tier": "一星餐廳，57 家",
+    "dish": "牛排",
+    "map": "Beefbar 香港"
+   },
+   {
+    "id": "hs50",
+    "name": "Belon",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Belon 香港"
+   },
+   {
+    "id": "hs51",
+    "name": "Chaat",
+    "tier": "一星餐廳，57 家",
+    "dish": "印度菜",
+    "map": "Chaat 香港"
+   },
+   {
+    "id": "hs52",
+    "name": "Épure",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Épure 香港"
+   },
+   {
+    "id": "hs53",
+    "name": "Estro",
+    "tier": "一星餐廳，57 家",
+    "dish": "義大利菜",
+    "map": "Estro 香港"
+   },
+   {
+    "id": "hs54",
+    "name": "Feuille",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Feuille 香港"
+   },
+   {
+    "id": "hs55",
+    "name": "吉地士 Gaddi’s",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "吉地士 Gaddi’s 香港",
+    "addr": "尖沙咀半島酒店"
+   },
+   {
+    "id": "hs56",
+    "name": "Godenya",
+    "tier": "一星餐廳，57 家",
+    "dish": "日本菜",
+    "map": "Godenya 香港"
+   },
+   {
+    "id": "hs57",
+    "name": "Hansik Goo",
+    "tier": "一星餐廳，57 家",
+    "dish": "韓國菜",
+    "map": "Hansik Goo 香港"
+   },
+   {
+    "id": "hs58",
+    "name": "鑄・鐵板燒 I M Teppanyaki & Wine",
+    "tier": "一星餐廳，57 家",
+    "dish": "鐵板燒",
+    "map": "鑄・鐵板燒 I M Teppanyaki & Wine 香港"
+   },
+   {
+    "id": "hs59",
+    "name": "割烹凜 Kappo Rin",
+    "tier": "一星餐廳，57 家",
+    "dish": "日本菜",
+    "map": "割烹凜 Kappo Rin 香港"
+   },
+   {
+    "id": "hs60",
+    "name": "Louise",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Louise 香港"
+   },
+   {
+    "id": "hs61",
+    "name": "Mono",
+    "tier": "一星餐廳，57 家",
+    "dish": "拉丁美洲菜",
+    "map": "Mono 香港"
+   },
+   {
+    "id": "hs62",
+    "name": "摩 Mora",
+    "tier": "一星餐廳，57 家",
+    "dish": "大豆創新菜",
+    "map": "摩 Mora 香港"
+   },
+   {
+    "id": "hs63",
+    "name": "長本 Nagamoto",
+    "tier": "一星餐廳，57 家",
+    "dish": "日本菜",
+    "map": "長本 Nagamoto 香港"
+   },
+   {
+    "id": "hs64",
+    "name": "Neighborhood",
+    "tier": "一星餐廳，57 家",
+    "dish": "歐陸菜",
+    "map": "Neighborhood 香港"
+   },
+   {
+    "id": "hs65",
+    "name": "New Punjab Club",
+    "tier": "一星餐廳，57 家",
+    "dish": "旁遮普菜",
+    "map": "New Punjab Club 香港"
+   },
+   {
+    "id": "hs66",
+    "name": "珀翠 Petrus",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "珀翠 Petrus 香港"
+   },
+   {
+    "id": "hs67",
+    "name": "Plaisance by Mauro Colagreco",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Plaisance by Mauro Colagreco 香港"
+   },
+   {
+    "id": "hs68",
+    "name": "Racines",
+    "tier": "一星餐廳，57 家",
+    "dish": "法國菜",
+    "map": "Racines 香港"
+   },
+   {
+    "id": "hs69",
+    "name": "Roganic",
+    "tier": "一星餐廳，57 家",
+    "dish": "英國菜",
+    "map": "Roganic 香港"
+   },
+   {
+    "id": "hs70",
+    "name": "Ryota Kappou Modern",
+    "tier": "一星餐廳，57 家",
+    "dish": "日本菜",
+    "map": "Ryota Kappou Modern 香港"
+   },
+   {
+    "id": "hs71",
+    "name": "Sushi Wadatsumi",
+    "tier": "一星餐廳，57 家",
+    "dish": "壽司",
+    "map": "Sushi Wadatsumi 香港"
+   },
+   {
+    "id": "hs72",
+    "name": "Tosca di Angelo",
+    "tier": "一星餐廳，57 家",
+    "dish": "義大利菜",
+    "map": "Tosca di Angelo 香港"
+   },
+   {
+    "id": "hs73",
+    "name": "Tuber Umberto Bombana",
+    "tier": "一星餐廳，57 家",
+    "dish": "義大利菜，松露",
+    "map": "Tuber Umberto Bombana 香港"
+   },
+   {
+    "id": "hs74",
+    "name": "Vea",
+    "tier": "一星餐廳，57 家",
+    "dish": "中法料理",
+    "map": "Vea 香港"
+   },
+   {
+    "id": "hs75",
+    "name": "Whey",
+    "tier": "一星餐廳，57 家",
+    "dish": "歐洲菜配新加坡風味",
+    "map": "Whey 香港"
+   },
+   {
+    "id": "hs76",
+    "name": "Yardbird",
+    "tier": "一星餐廳，57 家",
+    "dish": "日式串燒",
+    "map": "Yardbird 香港",
+    "addr": "上環"
+   }
+  ],
+  "bib": [
+   {
+    "id": "hb0",
+    "name": "麥文記麵家",
+    "cat": "粉麵粥",
+    "dish": "雲吞麵",
+    "map": "麥文記麵家 香港",
+    "addr": "佐敦",
+    "photo": "wonton",
+    "sample": true
+   },
+   {
+    "id": "hb1",
+    "name": "沾仔記",
+    "cat": "粉麵粥",
+    "dish": "雲吞麵",
+    "map": "沾仔記 香港",
+    "addr": "中環威靈頓街",
+    "desc": "三寶麵有雲吞、鯪魚球和牛肉。",
+    "photo": "wonton",
+    "sample": true
+   },
+   {
+    "id": "hb2",
+    "name": "九記牛腩",
+    "cat": "粉麵粥",
+    "dish": "清湯牛腩",
+    "map": "九記牛腩 香港",
+    "addr": "中環",
+    "desc": "排隊名店，沒開門就先排。"
+   },
+   {
+    "id": "hb3",
+    "name": "華姐清湯腩",
+    "cat": "粉麵粥",
+    "dish": "清湯牛腩",
+    "map": "華姐清湯腩 香港",
+    "addr": "天后"
+   },
+   {
+    "id": "hb4",
+    "name": "好到底麵家",
+    "cat": "粉麵粥",
+    "dish": "蝦子撈麵",
+    "map": "好到底麵家 香港",
+    "addr": "元朗"
+   },
+   {
+    "id": "hb5",
+    "name": "劉森記麵家",
+    "cat": "粉麵粥",
+    "dish": "蝦子竹昇麵",
+    "map": "劉森記麵家 香港",
+    "addr": "深水埗福榮街"
+   },
+   {
+    "id": "hb6",
+    "name": "坤記竹昇麵",
+    "cat": "粉麵粥",
+    "dish": "竹昇雲吞麵",
+    "map": "坤記竹昇麵 香港",
+    "addr": "深水埗"
+   },
+   {
+    "id": "hb7",
+    "name": "英記麵家",
+    "cat": "粉麵粥",
+    "dish": "車仔麵",
+    "map": "英記麵家 香港"
+   },
+   {
+    "id": "hb8",
+    "name": "好湯好麵",
+    "cat": "粉麵粥",
+    "dish": "湯麵",
+    "map": "好湯好麵 香港",
+    "addr": "大圍"
+   },
+   {
+    "id": "hb9",
+    "name": "麵鮮醬油房周月",
+    "cat": "粉麵粥",
+    "dish": "日式拉麵",
+    "map": "麵鮮醬油房周月 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hb10",
+    "name": "生記飯店",
+    "cat": "粉麵粥",
+    "dish": "小炒與粥",
+    "map": "生記飯店 香港"
+   },
+   {
+    "id": "hb11",
+    "name": "正斗粥麵專家",
+    "cat": "粉麵粥",
+    "dish": "粥、乾炒牛河",
+    "map": "正斗粥麵專家 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hb12",
+    "name": "靠得住",
+    "cat": "粉麵粥",
+    "dish": "粥底",
+    "map": "靠得住 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hb13",
+    "name": "Lulu Baobao",
+    "cat": "粉麵粥",
+    "dish": "手工拉麵、小籠包",
+    "map": "Lulu Baobao 香港",
+    "addr": "黃竹坑"
+   },
+   {
+    "id": "hb14",
+    "name": "魚事者",
+    "cat": "粉麵粥",
+    "dish": "魚湯米線",
+    "map": "魚事者 香港",
+    "addr": "北角"
+   },
+   {
+    "id": "hb15",
+    "name": "阿元來了",
+    "cat": "粉麵粥",
+    "dish": "海南雞飯",
+    "map": "阿元來了 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb16",
+    "name": "阿鴻小吃",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "滷水鵝",
+    "map": "阿鴻小吃 香港"
+   },
+   {
+    "id": "hb17",
+    "name": "天鴻燒鵝",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "燒鵝",
+    "map": "天鴻燒鵝 香港",
+    "photo": "goose",
+    "sample": true
+   },
+   {
+    "id": "hb18",
+    "name": "波記燒臘",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "燒臘飯",
+    "map": "波記燒臘 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb19",
+    "name": "裕記",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "燒鵝",
+    "map": "裕記 香港",
+    "addr": "深井",
+    "photo": "goose",
+    "sample": true
+   },
+   {
+    "id": "hb20",
+    "name": "坤記煲仔小菜",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "煲仔飯",
+    "map": "坤記煲仔小菜 香港",
+    "addr": "上環皇后大道西",
+    "photo": "clay",
+    "sample": true
+   },
+   {
+    "id": "hb21",
+    "name": "美麗小廚 Lai’s Kitchen",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "鮑魚、金蠔煲仔飯",
+    "map": "美麗小廚 Lai’s Kitchen 香港",
+    "addr": "灣仔譚臣道 105–111 號",
+    "desc": "約 100–250 港幣／人。",
+    "isNew": true,
+    "photo": "clay",
+    "sample": true
+   },
+   {
+    "id": "hb22",
+    "name": "生記滷味",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "滷味",
+    "map": "生記滷味 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb23",
+    "name": "蛇王良",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "蛇羹、臘味飯",
+    "map": "蛇王良 香港"
+   },
+   {
+    "id": "hb24",
+    "name": "增煇藝廚",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "大排檔小炒",
+    "map": "增煇藝廚 香港"
+   },
+   {
+    "id": "hb25",
+    "name": "聚興家",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "小炒",
+    "map": "聚興家 香港"
+   },
+   {
+    "id": "hb26",
+    "name": "強記美食",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "糯米飯",
+    "map": "強記美食 香港"
+   },
+   {
+    "id": "hb27",
+    "name": "美味廚",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "小炒",
+    "map": "美味廚 香港"
+   },
+   {
+    "id": "hb28",
+    "name": "石記廚房",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "小炒",
+    "map": "石記廚房 香港"
+   },
+   {
+    "id": "hb29",
+    "name": "船記",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "潮州打冷",
+    "map": "船記 香港"
+   },
+   {
+    "id": "hb30",
+    "name": "星記海鮮飯店",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "海鮮",
+    "map": "星記海鮮飯店 香港"
+   },
+   {
+    "id": "hb31",
+    "name": "太湖海鮮城",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "粵菜海鮮",
+    "map": "太湖海鮮城 香港"
+   },
+   {
+    "id": "hb32",
+    "name": "容龍",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "粵菜",
+    "map": "容龍 香港"
+   },
+   {
+    "id": "hb33",
+    "name": "鳳城酒家",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "炸子雞",
+    "map": "鳳城酒家 香港",
+    "addr": "北角"
+   },
+   {
+    "id": "hb34",
+    "name": "頤東酒家",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "粵菜",
+    "map": "頤東酒家 香港"
+   },
+   {
+    "id": "hb35",
+    "name": "大榮華酒樓",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "圍村菜",
+    "map": "大榮華酒樓 香港",
+    "addr": "元朗"
+   },
+   {
+    "id": "hb36",
+    "name": "九龍飯館 Dragons’ Den",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "雞蛋焗魚腸",
+    "map": "九龍飯館 Dragons’ Den 香港",
+    "addr": "黃大仙天馬苑商場",
+    "desc": "約 100–200 港幣／人。",
+    "isNew": true
+   },
+   {
+    "id": "hb37",
+    "name": "潮家宴",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "潮州菜",
+    "map": "潮家宴 香港"
+   },
+   {
+    "id": "hb38",
+    "name": "潮樂園",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "潮州菜",
+    "map": "潮樂園 香港"
+   },
+   {
+    "id": "hb39",
+    "name": "德記潮州菜館",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "潮州菜",
+    "map": "德記潮州菜館 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb40",
+    "name": "賀賀澤 Ho Ho Chak",
+    "cat": "燒臘、煲仔飯與小炒",
+    "dish": "潮州菜",
+    "map": "賀賀澤 Ho Ho Chak 香港",
+    "addr": "尖沙咀山林道 38 號 9 樓",
+    "desc": "約 200–400 港幣／人。",
+    "isNew": true
+   },
+   {
+    "id": "hb41",
+    "name": "添好運",
+    "cat": "甜品、點心與異國",
+    "dish": "酥皮叉燒包",
+    "map": "添好運 香港",
+    "addr": "深水埗",
+    "desc": "曾經是全球最便宜的一星。"
+   },
+   {
+    "id": "hb42",
+    "name": "佳佳甜品",
+    "cat": "甜品、點心與異國",
+    "dish": "芝麻糊、核桃糊",
+    "map": "佳佳甜品 香港",
+    "addr": "佐敦",
+    "desc": "逛廟街最後一站。"
+   },
+   {
+    "id": "hb43",
+    "name": "公和荳品廠",
+    "cat": "甜品、點心與異國",
+    "dish": "豆腐花、煎釀豆腐",
+    "map": "公和荳品廠 香港",
+    "addr": "深水埗"
+   },
+   {
+    "id": "hb44",
+    "name": "暖心芝作",
+    "cat": "甜品、點心與異國",
+    "dish": "起司甜點",
+    "map": "暖心芝作 香港",
+    "addr": "太子"
+   },
+   {
+    "id": "hb45",
+    "name": "兩姊妹涼皮",
+    "cat": "甜品、點心與異國",
+    "dish": "涼皮",
+    "map": "兩姊妹涼皮 香港",
+    "addr": "旺角"
+   },
+   {
+    "id": "hb46",
+    "name": "阿純山東餃子",
+    "cat": "甜品、點心與異國",
+    "dish": "水餃",
+    "map": "阿純山東餃子 香港",
+    "addr": "太子"
+   },
+   {
+    "id": "hb47",
+    "name": "王府",
+    "cat": "甜品、點心與異國",
+    "dish": "北京水餃",
+    "map": "王府 香港",
+    "addr": "中環"
+   },
+   {
+    "id": "hb48",
+    "name": "巴依",
+    "cat": "甜品、點心與異國",
+    "dish": "新疆羊肉",
+    "map": "巴依 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb49",
+    "name": "祥興記",
+    "cat": "甜品、點心與異國",
+    "dish": "生煎包",
+    "map": "祥興記 香港",
+    "addr": "尖沙咀"
+   },
+   {
+    "id": "hb50",
+    "name": "鼎泰豐",
+    "cat": "甜品、點心與異國",
+    "dish": "小籠包",
+    "map": "鼎泰豐 香港",
+    "addr": "銅鑼灣、尖沙咀兩家",
+    "desc": "台灣就有，可以跳過。"
+   },
+   {
+    "id": "hb51",
+    "name": "大圍小館",
+    "cat": "甜品、點心與異國",
+    "dish": "滬菜",
+    "map": "大圍小館 香港",
+    "addr": "大圍"
+   },
+   {
+    "id": "hb52",
+    "name": "一家",
+    "cat": "甜品、點心與異國",
+    "dish": "上海菜",
+    "map": "一家 香港",
+    "addr": "筲箕灣"
+   },
+   {
+    "id": "hb53",
+    "name": "書湘門第",
+    "cat": "甜品、點心與異國",
+    "dish": "上海菜",
+    "map": "書湘門第 香港",
+    "addr": "西環"
+   },
+   {
+    "id": "hb54",
+    "name": "詠藜園",
+    "cat": "甜品、點心與異國",
+    "dish": "四川擔擔麵",
+    "map": "詠藜園 香港"
+   },
+   {
+    "id": "hb55",
+    "name": "竹家",
+    "cat": "甜品、點心與異國",
+    "dish": "日本料理",
+    "map": "竹家 香港"
+   },
+   {
+    "id": "hb56",
+    "name": "莆田",
+    "cat": "甜品、點心與異國",
+    "dish": "福建菜",
+    "map": "莆田 香港",
+    "addr": "銅鑼灣"
+   },
+   {
+    "id": "hb57",
+    "name": "香蕉仔",
+    "cat": "甜品、點心與異國",
+    "dish": "泰國菜",
+    "map": "香蕉仔 香港"
+   },
+   {
+    "id": "hb58",
+    "name": "泰麵 Samsen",
+    "cat": "甜品、點心與異國",
+    "dish": "泰式船麵",
+    "map": "泰麵 Samsen 香港",
+    "addr": "灣仔"
+   },
+   {
+    "id": "hb59",
+    "name": "泰排檔",
+    "cat": "甜品、點心與異國",
+    "dish": "泰國菜",
+    "map": "泰排檔 香港",
+    "addr": "佐敦"
+   },
+   {
+    "id": "hb60",
+    "name": "友 Siaw",
+    "cat": "甜品、點心與異國",
+    "dish": "泰國菜",
+    "map": "友 Siaw 香港",
+    "addr": "尖沙咀赫德道 8 號",
+    "desc": "約 100–200 港幣／人。",
+    "isNew": true
+   },
+   {
+    "id": "hb61",
+    "name": "好運印尼餐廳",
+    "cat": "甜品、點心與異國",
+    "dish": "印尼菜",
+    "map": "好運印尼餐廳 香港"
+   },
+   {
+    "id": "hb62",
+    "name": "Ăn Chơi",
+    "cat": "甜品、點心與異國",
+    "dish": "越南菜",
+    "map": "Ăn Chơi 香港"
+   },
+   {
+    "id": "hb63",
+    "name": "Saya",
+    "cat": "甜品、點心與異國",
+    "dish": "馬來菜",
+    "map": "Saya 香港"
+   },
+   {
+    "id": "hb64",
+    "name": "Uncle Quek",
+    "cat": "甜品、點心與異國",
+    "dish": "新加坡叻沙、福建麵",
+    "map": "Uncle Quek 香港",
+    "addr": "中環擺花街 8 號 6 樓",
+    "desc": "約 100–200 港幣／人。",
+    "isNew": true
+   },
+   {
+    "id": "hb65",
+    "name": "Juno",
+    "cat": "甜品、點心與異國",
+    "dish": "歐陸小館",
+    "map": "Juno 香港"
+   },
+   {
+    "id": "hb66",
+    "name": "Fiata",
+    "cat": "甜品、點心與異國",
+    "dish": "拿坡里披薩",
+    "map": "Fiata 香港",
+    "addr": "中環士丹頓街 2 號",
+    "desc": "約 200–400 港幣／人。",
+    "isNew": true
+   },
+   {
+    "id": "hb67",
+    "name": "Little Napoli",
+    "cat": "甜品、點心與異國",
+    "dish": "披薩",
+    "map": "Little Napoli 香港"
+   },
+   {
+    "id": "hb68",
+    "name": "Art & Taste",
+    "cat": "甜品、點心與異國",
+    "dish": "創意小館",
+    "map": "Art & Taste 香港"
+   }
+  ],
+  "facts": [
+   {
+    "t": "最便宜的星星",
+    "d": "甘牌燒鵝、一樂燒鵝、何洪記，一個人 100 到 200 港幣。避開 12 點到 2 點。"
+   },
+   {
+    "t": "午餐套餐最划算",
+    "d": "飯店粵菜廳的午市點心，大約是晚餐的三分之一價錢。"
+   },
+   {
+    "t": "2027 年版快出了",
+    "d": "通常在 3 月公布，出發前再看一次。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "港島和九龍用地鐵加走路，離島從中環碼頭搭船。鞋子要好走，斜坡和樓梯很多。",
+  "indoor": [
+   {
+    "id": "hk-mplus",
+    "name": "M+ 博物館",
+    "area": "九龍",
+    "local": "M+",
+    "addr": "西九文化區",
+    "hours": "約 10:00–18:00，週五到 22:00，週一休",
+    "price": "約 190 港幣",
+    "time": "2–3 小時",
+    "desc": "亞洲最大的視覺文化博物館，外牆晚上會播影像。",
+    "photo": "mplus",
+    "map": "M+ 博物館"
+   },
+   {
+    "id": "hk-palace",
+    "name": "香港故宮文化博物館",
+    "area": "九龍",
+    "local": "香港故宮文化博物館",
+    "addr": "西九文化區",
+    "hours": "約 10:00–18:00，週二休",
+    "price": "約 90 港幣起",
+    "time": "2 小時",
+    "desc": "北京故宮借展的文物，展覽會輪換。",
+    "photo": "palace",
+    "map": "香港故宮文化博物館"
+   },
+   {
+    "id": "hk-tai",
+    "name": "大館",
+    "area": "港島",
+    "local": "Tai Kwun",
+    "addr": "中環荷李活道 10 號",
+    "hours": "約 08:00–23:00",
+    "price": "免費",
+    "time": "1.5 小時",
+    "desc": "舊警署和監獄改成的藝術空間。",
+    "map": "大館 中環"
+   },
+   {
+    "id": "hk-man",
+    "name": "文武廟",
+    "area": "港島",
+    "local": "Man Mo Temple",
+    "addr": "上環荷李活道",
+    "hours": "約 08:00–18:00",
+    "price": "免費",
+    "time": "30 分鐘",
+    "desc": "整片天花板掛滿塔香，衣服會沾味道。",
+    "photo": "manmo",
+    "map": "文武廟 上環"
+   },
+   {
+    "id": "hk-sky",
+    "name": "天際 100 觀景台",
+    "area": "九龍",
+    "local": "sky100",
+    "addr": "九龍站 ICC 100 樓",
+    "hours": "約 10:00–20:30",
+    "price": "約 200 港幣",
+    "time": "1 小時",
+    "desc": "下雨起霧就別上去。",
+    "map": "天際100"
+   },
+   {
+    "id": "hk-hist",
+    "name": "香港歷史博物館",
+    "area": "九龍",
+    "local": "香港歷史博物館",
+    "addr": "尖沙咀東",
+    "hours": "約 10:00–18:00，週二休",
+    "price": "常設展免費",
+    "time": "2 小時",
+    "desc": "實景老街很好拍，展廳更新中，去之前先看官網。",
+    "map": "香港歷史博物館"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "hk-peak",
+    "name": "太平山頂",
+    "area": "港島",
+    "local": "The Peak",
+    "addr": "中環花園道",
+    "hours": "纜車約 07:30–23:00",
+    "price": "纜車來回 116 港幣，加摩天台 182 港幣",
+    "time": "2–3 小時",
+    "desc": "不用上摩天台，走盧吉道就有免費夜景。也可以搭 15 號巴士。",
+    "photo": "peak",
+    "map": "太平山頂 凌霄閣"
+   },
+   {
+    "id": "hk-star",
+    "name": "天星小輪",
+    "area": "九龍",
+    "local": "Star Ferry",
+    "addr": "尖沙咀到中環、灣仔",
+    "hours": "約 06:30–23:30",
+    "price": "約 5–7 港幣",
+    "time": "15 分鐘",
+    "desc": "1888 年開到現在，最便宜的遊船。",
+    "photo": "ferry",
+    "map": "天星碼頭 尖沙咀"
+   },
+   {
+    "id": "hk-harb",
+    "name": "維多利亞港與星光大道",
+    "area": "九龍",
+    "local": "Victoria Harbour",
+    "addr": "尖沙咀",
+    "hours": "全天，燈光秀 20:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "整排中環大樓亮起來的那一面。",
+    "photo": "sky",
+    "map": "星光大道 尖沙咀"
+   },
+   {
+    "id": "hk-tram",
+    "name": "叮叮車",
+    "area": "港島",
+    "local": "電車",
+    "addr": "港島北岸",
+    "hours": "約 05:00–24:00",
+    "price": "約 3–4 港幣",
+    "time": "1 小時",
+    "desc": "後門上車、前門下車付錢。",
+    "photo": "tram",
+    "map": "電車 上環街市站"
+   },
+   {
+    "id": "hk-templest",
+    "name": "廟街夜市",
+    "area": "九龍",
+    "local": "Temple Street",
+    "addr": "佐敦",
+    "hours": "約 17:00–23:00",
+    "price": "免費",
+    "time": "1.5 小時",
+    "desc": "煲仔飯、算命和粵曲。",
+    "warn": "海鮮排檔先看標價，確認是一份還是一兩的價錢。",
+    "photo": "temple",
+    "map": "廟街夜市"
+   },
+   {
+    "id": "hk-lad",
+    "name": "女人街與花墟",
+    "area": "九龍",
+    "local": "Ladies’ Market",
+    "addr": "旺角通菜街",
+    "hours": "約 12:00–23:00",
+    "price": "免費",
+    "time": "1.5 小時",
+    "desc": "可以殺價，從一半開始談。",
+    "photo": "ladies",
+    "map": "女人街 旺角"
+   },
+   {
+    "id": "hk-wts",
+    "name": "黃大仙祠",
+    "area": "九龍",
+    "local": "Wong Tai Sin Temple",
+    "addr": "黃大仙站",
+    "hours": "約 07:30–16:30",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "香港人最信的廟，求籤很出名。",
+    "photo": "wts",
+    "map": "黃大仙祠"
+   },
+   {
+    "id": "hk-chi",
+    "name": "志蓮淨苑與南蓮園池",
+    "area": "九龍",
+    "local": "Chi Lin Nunnery",
+    "addr": "鑽石山站",
+    "hours": "約 09:00–16:30",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "不用鐵釘的唐式木造建築，後面是高樓。",
+    "photo": "chilin",
+    "map": "志蓮淨苑"
+   },
+   {
+    "id": "hk-bud",
+    "name": "天壇大佛與昂坪 360",
+    "area": "大嶼山與離島",
+    "local": "Tian Tan Buddha",
+    "addr": "東涌站",
+    "hours": "纜車約 10:00–18:00",
+    "price": "標準車廂來回約 270 港幣，大佛免費",
+    "time": "半天",
+    "desc": "25 分鐘的纜車越過海灣和機場。",
+    "warn": "遇到大風或保養會停駛，出發前看官網。",
+    "photo": "buddha",
+    "map": "昂坪360 東涌"
+   },
+   {
+    "id": "hk-tai-o",
+    "name": "大澳漁村",
+    "area": "大嶼山與離島",
+    "local": "Tai O",
+    "addr": "大嶼山西邊",
+    "hours": "全天",
+    "price": "免費，遊船約 40–50 港幣",
+    "time": "2 小時",
+    "desc": "架在水上的棚屋，有機會看到中華白海豚。",
+    "photo": "taio",
+    "map": "大澳"
+   },
+   {
+    "id": "hk-dis",
+    "name": "香港迪士尼樂園",
+    "area": "大嶼山與離島",
+    "local": "Hong Kong Disneyland",
+    "addr": "迪士尼站",
+    "hours": "依日期",
+    "price": "約 670–940 港幣",
+    "time": "一天",
+    "desc": "規模不大，一天玩得完。",
+    "photo": "disney",
+    "map": "香港迪士尼樂園"
+   },
+   {
+    "id": "hk-cheung",
+    "name": "長洲",
+    "area": "大嶼山與離島",
+    "local": "Cheung Chau",
+    "addr": "中環 5 號碼頭",
+    "hours": "船約 06:00–24:00",
+    "price": "船票約 15–45 港幣",
+    "time": "半天到一天",
+    "desc": "沒有汽車的小島，佛誕有搶包山。",
+    "photo": "cheung",
+    "map": "長洲"
+   },
+   {
+    "id": "hk-dragon",
+    "name": "龍脊",
+    "area": "港島",
+    "local": "Dragon’s Back",
+    "addr": "筲箕灣轉 9 號巴士",
+    "hours": "全天",
+    "price": "免費",
+    "time": "2–3 小時",
+    "desc": "離市區最近的山脊海景步道，終點是石澳海灘。",
+    "map": "龍脊 土地灣"
+   },
+   {
+    "id": "hk-sai",
+    "name": "西貢與萬宜水庫",
+    "area": "新界與澳門",
+    "local": "Sai Kung",
+    "addr": "新界東邊",
+    "hours": "全天",
+    "price": "免費，計程車另計",
+    "time": "半天",
+    "desc": "世界地質公園的六角形岩柱。",
+    "photo": "reservoir",
+    "map": "萬宜水庫東壩"
+   },
+   {
+    "id": "hk-town",
+    "name": "西貢海鮮街",
+    "area": "新界與澳門",
+    "local": "Sai Kung Town",
+    "addr": "西貢",
+    "hours": "約 11:00–22:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "漁民在船上直接賣海鮮。",
+    "photo": "saikung",
+    "map": "西貢海鮮街"
+   },
+   {
+    "id": "hk-macau",
+    "name": "澳門",
+    "area": "新界與澳門",
+    "local": "Macau",
+    "addr": "船約 1 小時",
+    "price": "船票約 175–220 港幣",
+    "time": "一天",
+    "desc": "大三巴、葡撻和賭場酒店。台灣護照免簽 30 天。",
+    "photo": "macau",
+    "map": "大三巴牌坊"
+   }
+  ],
+  "trips": [
+   {
+    "name": "深圳、廣州",
+    "local": "Shenzhen, Guangzhou",
+    "far": "高鐵 14 分到 1 小時",
+    "desc": "一定要有台胞證。手機要先弄好支付寶或微信付款。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "香港沒有消費稅，標價就是售價，也不用退稅。藥妝不一定比台灣便宜，先比價。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "hg-jenny",
+      "name": "珍妮曲奇",
+      "local": "Jenny Bakery",
+      "where": "尖沙咀、上環",
+      "price": "約 80–220 港幣",
+      "desc": "奶油味很重，保存期短。只在官方門市買，黃牛很多。",
+      "art": "mungcake",
+      "map": "珍妮曲奇 尖沙咀"
+     },
+     {
+      "id": "hg-kee",
+      "name": "奇華餅家",
+      "local": "Kee Wah",
+      "where": "各區、機場",
+      "price": "約 80–200 港幣",
+      "desc": "熊貓曲奇、鳳梨酥，很適合分送。",
+      "art": "pandatoy",
+      "map": "奇華餅家"
+     },
+     {
+      "id": "hg-butter",
+      "name": "蝴蝶酥",
+      "local": "Palmier",
+      "where": "帝苑酒店等",
+      "price": "約 100–250 港幣",
+      "desc": "一盒一盒賣，易碎要手提。",
+      "art": "bag",
+      "map": "帝苑餅店"
+     },
+     {
+      "id": "hg-sauce",
+      "name": "XO 醬與蝦子麵",
+      "local": "XO Sauce",
+      "where": "八珍、超市",
+      "price": "約 40–250 港幣",
+      "desc": "XO 醬多半有火腿，有肉就不能帶回台灣，買素食或純海鮮的。",
+      "art": "hotbase",
+      "map": "八珍 旺角"
+     },
+     {
+      "id": "hg-tea",
+      "name": "港式奶茶包與茶葉",
+      "local": "Tea",
+      "where": "超市、林奇苑",
+      "price": "約 30–200 港幣",
+      "desc": "茶葉每人限 1 公斤。",
+      "photo": "tea",
+      "sample": true,
+      "map": "林奇苑茶行"
+     }
+    ]
+   },
+   {
+    "group": "日用與紀念品",
+    "items": [
+     {
+      "id": "hg-gom",
+      "name": "住好啲、G.O.D.",
+      "local": "G.O.D.",
+      "where": "中環",
+      "price": "約 50–400 港幣",
+      "desc": "老香港圖案的文創小物。",
+      "art": "stamp",
+      "map": "住好啲 G.O.D. 中環"
+     },
+     {
+      "id": "hg-white",
+      "name": "白花油、保心安油",
+      "local": "White Flower Oil",
+      "where": "藥房、萬寧",
+      "price": "約 25–60 港幣",
+      "desc": "玻璃瓶裝，放夾鏈袋。小孩和孕婦先問藥師。",
+      "art": "lotustea",
+      "map": "萬寧 尖沙咀"
+     },
+     {
+      "id": "hg-mj",
+      "name": "手雕麻將",
+      "local": "Mahjong",
+      "where": "佐敦、油麻地",
+      "price": "約 150–2,000 港幣",
+      "desc": "老師傅剩沒幾位，可以刻名字。",
+      "art": "lacquer",
+      "map": "標記麻雀 佐敦"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "肉乾、香腸、含肉的泡麵和零食都不能帶，真空包裝也一樣。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "新鮮水果不行",
+    "d": "水果、種子和帶土植物都不能帶回台灣。加工過的果乾可以。"
+   },
+   {
+    "t": "沒把握就申報",
+    "d": "下飛機走紅線請檢疫人員看，主動申報不會罰。"
+   },
+   {
+    "t": "電子煙不能帶",
+    "d": "2026 年 4 月 30 日起，在公共場所光是帶著電子煙、加熱菸就違法，罰 3,000 港幣起，旅客也一樣。"
+   },
+   {
+    "t": "臘腸、肉乾、月餅",
+    "d": "臘味、肉鬆和含肉月餅都不能帶回台灣，蛋黃月餅也先確認規定。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "從漁村、殖民地到金融中心，香港的歷史都疊在街上。教堂旁邊是廟，老唐樓後面是玻璃大樓。",
+  "events": [
+   {
+    "y": "宋元",
+    "t": "圍村與漁民",
+    "d": "新界五大族先後來定居。",
+    "see": "元朗圍村"
+   },
+   {
+    "y": "1841–1842",
+    "t": "割讓香港島",
+    "d": "鴉片戰爭後，英國取得香港島。",
+    "see": "上環水坑口街"
+   },
+   {
+    "y": "1847",
+    "t": "文武廟落成",
+    "d": "華人在這裡拜神，也在這裡仲裁糾紛。",
+    "see": "文武廟",
+    "photo": "manmo"
+   },
+   {
+    "y": "1888",
+    "t": "纜車與天星小輪",
+    "d": "山頂纜車開通，同年有了渡海小輪。",
+    "see": "太平山",
+    "photo": "peak"
+   },
+   {
+    "y": "1898",
+    "t": "租借新界",
+    "d": "租期 99 年，到 1997 年。",
+    "see": "新界"
+   },
+   {
+    "y": "1941–1945",
+    "t": "日本占領",
+    "d": "三年零八個月，人口少了一大半。",
+    "see": "香港海防博物館"
+   },
+   {
+    "y": "1950 年代",
+    "t": "難民與工廠",
+    "d": "石硤尾大火後開始蓋公共屋邨。",
+    "see": "深水埗美荷樓"
+   },
+   {
+    "y": "1960–1980 年代",
+    "t": "獅子山下",
+    "d": "塑膠花、成衣和電影，成為亞洲四小龍。",
+    "see": "深水埗"
+   },
+   {
+    "y": "1993",
+    "t": "天壇大佛開光",
+    "d": "34 公尺高的戶外青銅坐佛。",
+    "see": "大嶼山",
+    "photo": "buddha"
+   },
+   {
+    "y": "1997",
+    "t": "主權移交",
+    "d": "7 月 1 日由英國移交中國，成為特別行政區。",
+    "see": "金紫荊廣場"
+   },
+   {
+    "y": "2009",
+    "t": "第一本香港米其林",
+    "d": "隔年添好運拿到一星。",
+    "see": "深水埗"
+   },
+   {
+    "y": "2019–2020",
+    "t": "示威與國安法",
+    "d": "大規模示威後，2020 年實施國家安全法。"
+   },
+   {
+    "y": "2021–2022",
+    "t": "西九博物館開幕",
+    "d": "M+ 和香港故宮陸續開放。",
+    "see": "西九文化區",
+    "photo": "mplus"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "敲桌子代表謝謝",
+     "d": "別人幫你倒茶，用食指和中指輕敲桌面。"
+    },
+    {
+     "t": "走鬼、走冰、走甜",
+     "d": "「走」就是不要。凍檸茶走甜就是不加糖。"
+    },
+    {
+     "t": "全世界最多摩天樓",
+     "d": "超過 150 公尺的大樓有五百多棟。"
+    },
+    {
+     "t": "半山手扶梯會換方向",
+     "d": "早上往下、10 點後往上，全長 800 公尺。"
+    },
+    {
+     "t": "用詞不一樣",
+     "d": "「搭的士」是坐計程車，「埋單」是結帳，「外賣」是外帶。"
+    }
+   ]
+  },
+  {
+   "group": "安全與健康",
+   "items": [
+    {
+     "t": "先看旅遊警示",
+     "d": "陸委會對香港、澳門維持橙色警示，建議避免非必要旅行，主要是國安法的風險。出發前查最新燈號，並登錄行程。"
+    },
+    {
+     "t": "言論與拍照",
+     "d": "不參加也不拍攝示威。手機和電腦裡可能有疑慮的內容，陸委會建議在台灣先備份再刪除。"
+    },
+    {
+     "t": "颱風和黑雨",
+     "d": "八號風球以上，巴士、渡輪和多數店家會停。黑色暴雨警告時留在原地。"
+    },
+    {
+     "t": "冷氣",
+     "d": "地鐵和商場冷到發抖，帶外套。"
+    },
+    {
+     "t": "爬山",
+     "d": "夏天龍脊曾有人中暑送醫，早上 9 點前走完，帶足水。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "八達通",
+     "d": "iPhone 可以直接加入錢包。地鐵、巴士、超商和茶餐廳都能用。"
+    },
+    {
+     "t": "飯店沒有牙刷",
+     "d": "2025 年起飯店不再免費提供一次性用品，自己帶。"
+    },
+    {
+     "t": "住哪裡",
+     "d": "第一次住尖沙咀、佐敦最方便。重慶大廈一帶的便宜旅館先看評價。"
+    },
+    {
+     "t": "海味和藥材",
+     "d": "標價的單位可能是「兩」不是「斤」，磨粉前一定要確認總價。"
+    },
+    {
+     "t": "垃圾與抽菸",
+     "d": "亂丟垃圾罰 3,000 港幣，違規抽菸也是 3,000 港幣。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以香港進出設計，澳門可以當天來回。深圳、廣州要有台胞證，沒有就換成離島。抵達太晚就把第一天減半。",
+  "default": 5,
+  "library": {
+   "h1": {
+    "title": "抵達，尖沙咀看夜景",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "下午",
+      "t": "機場快線或 A 線巴士進市區",
+      "d": "到九龍站約 22 分鐘。"
+     },
+     {
+      "w": "傍晚",
+      "t": "星光大道",
+      "d": "沿海邊走到鐘樓。"
+     },
+     {
+      "w": "晚上",
+      "t": "維港夜景與天星小輪",
+      "d": "20:00 有幻彩詠香江燈光秀。"
+     }
+    ]
+   },
+   "h2": {
+    "title": "中環、上環與太平山",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "上環蓮香樓飲茶",
+      "d": ""
+     },
+     {
+      "w": "上午",
+      "t": "文武廟與大館",
+      "d": "走半山手扶梯上去。"
+     },
+     {
+      "w": "下午",
+      "t": "叮叮車到銅鑼灣",
+      "d": "坐上層最前面。"
+     },
+     {
+      "w": "傍晚",
+      "t": "太平山頂",
+      "d": "日落前 1 小時到，纜車來回 116 港幣。"
+     }
+    ],
+    "city": true
+   },
+   "h3": {
+    "title": "大嶼山：昂坪與大澳",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "昂坪 360 纜車",
+      "d": "標準車廂來回約 270 港幣，水晶車廂更貴。"
+     },
+     {
+      "w": "中午",
+      "t": "天壇大佛與寶蓮寺",
+      "d": "齋菜可以現場買票。"
+     },
+     {
+      "w": "下午",
+      "t": "大澳漁村",
+      "d": "吃炸魚蛋、看棚屋。"
+     },
+     {
+      "w": "傍晚",
+      "t": "東薈城 Outlet",
+      "d": "就在東涌站旁。"
+     }
+    ],
+    "city": true
+   },
+   "h4": {
+    "title": "黃大仙、深水埗與旺角",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "黃大仙祠",
+      "d": "求籤前先想好問題。"
+     },
+     {
+      "w": "中午",
+      "t": "深水埗吃一輪",
+      "d": "腸粉、豆花、雲吞麵。"
+     },
+     {
+      "w": "下午",
+      "t": "旺角女人街與花墟",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "廟街夜市",
+      "d": "煲仔飯，坐下前看清楚價目表。"
+     }
+    ],
+    "city": true
+   },
+   "h5": {
+    "title": "香港迪士尼樂園",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "開園前半小時到",
+      "d": "門票依日期約 670–940 港幣，先上網買。"
+     },
+     {
+      "w": "下午",
+      "t": "冰雪奇緣園區",
+      "d": "排隊時間看 App。"
+     },
+     {
+      "w": "晚上",
+      "t": "城堡煙火",
+      "d": "回程港鐵人很多，早五分鐘離開差很多。"
+     }
+    ],
+    "city": true
+   },
+   "h6": {
+    "title": "西九文化區",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "香港故宮文化博物館",
+      "d": "週二休。"
+     },
+     {
+      "w": "下午",
+      "t": "M+ 博物館",
+      "d": "週一休，樓上天台看海。"
+     },
+     {
+      "w": "傍晚",
+      "t": "西九海濱長廊",
+      "d": "帶點心坐草地看夕陽。"
+     },
+     {
+      "w": "晚上",
+      "t": "佐敦甜品",
+      "d": ""
+     }
+    ],
+    "city": true,
+    "closed": [
+     1,
+     2
+    ],
+    "closedWhat": "M+ 或故宮"
+   },
+   "h7": {
+    "title": "長洲島",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "中環 5 號碼頭搭船",
+      "d": "普通船約 55 分鐘。"
+     },
+     {
+      "w": "中午",
+      "t": "海鮮與大魚蛋",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "張保仔洞與東灣",
+      "d": "島上沒有汽車，租腳踏車逛。"
+     },
+     {
+      "w": "晚上",
+      "t": "回中環",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "h8": {
+    "title": "龍脊、石澳與赤柱",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "龍脊步道",
+      "d": "約 2 小時，好走，帶水。"
+     },
+     {
+      "w": "中午",
+      "t": "石澳海灘午餐",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "淺水灣與赤柱市集",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "銅鑼灣晚餐",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "h9": {
+    "title": "西貢地質公園",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "西貢市中心",
+      "d": ""
+     },
+     {
+      "w": "上午",
+      "t": "萬宜水庫東壩",
+      "d": "六角岩柱，平日只能搭計程車進去。"
+     },
+     {
+      "w": "下午",
+      "t": "西貢海鮮街",
+      "d": "先問時價。"
+     },
+     {
+      "w": "晚上",
+      "t": "回市區",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "h10": {
+    "title": "海洋公園",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "海洋公園",
+      "d": "門票約 500 港幣，看熊貓。"
+     },
+     {
+      "w": "下午",
+      "t": "機動遊戲與登山纜車",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "灣仔或堅尼地城酒吧街",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "h11": {
+    "title": "南丫島",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "中環 4 號碼頭搭船到榕樹灣",
+      "d": "約 30 分鐘。"
+     },
+     {
+      "w": "中午",
+      "t": "家樂徑健行到索罟灣",
+      "d": "約 1.5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "海鮮或豆腐花",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回中環",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "h12": {
+    "title": "元朗與新界",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "志蓮淨苑與南蓮園池",
+      "d": "唐式木構建築，免費。"
+     },
+     {
+      "w": "中午",
+      "t": "元朗吃盆菜或 B 仔涼粉",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "南生圍或大埔林村許願樹",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回市區",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "mcd": {
+    "title": "澳門一日",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "噴射飛航或金巴到澳門",
+      "d": "船約 1 小時，帶護照。"
+     },
+     {
+      "w": "中午",
+      "t": "大三巴與議事亭前地",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "官也街吃葡撻、豬扒包",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "路氹夜景，回香港",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "mc1": {
+    "title": "到澳門住一晚",
+    "stay": "澳門",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭船到澳門",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "大三巴、大炮台與媽閣廟",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "路氹酒店區",
+      "d": "看噴泉和燈光。"
+     }
+    ]
+   },
+   "mc2": {
+    "title": "路環與氹仔，回香港",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "路環安德魯葡撻",
+      "d": "早上第一爐。"
+     },
+     {
+      "w": "下午",
+      "t": "官也街與龍環葡韻",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回香港",
+      "d": ""
+     }
+    ]
+   },
+   "sz": {
+    "title": "深圳一日",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "高鐵到福田",
+      "d": "14 分鐘。要有台胞證，沒有就跳過這天。"
+     },
+     {
+      "w": "中午",
+      "t": "潮汕牛肉火鍋",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "南頭古城或海上世界",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回香港",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "gz1": {
+    "title": "廣州早茶與沙面",
+    "stay": "廣州",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "高鐵到廣州南",
+      "d": "約 1 小時，要有台胞證。"
+     },
+     {
+      "w": "中午",
+      "t": "飲茶",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "陳家祠與永慶坊",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "珠江夜遊",
+      "d": ""
+     }
+    ]
+   },
+   "gz2": {
+    "title": "廣州老城，回香港",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "沙面島散步",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "北京路或博物館",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "高鐵回香港",
+      "d": ""
+     }
+    ]
+   },
+   "hz": {
+    "title": "最後採買，去機場",
+    "stay": "香港",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "茶餐廳早餐",
+      "d": "菠蘿油配奶茶。"
+     },
+     {
+      "w": "中午",
+      "t": "買曲奇和蝴蝶酥",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "市區預辦登機後去機場",
+      "d": "香港站、九龍站可先託運行李，適用航空先查。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "經典快閃",
+    "days": [
+     "h1",
+     "h2",
+     "hz"
+    ]
+   },
+   "4": {
+    "t": "加旺角深水埗",
+    "days": [
+     "h1",
+     "h2",
+     "h4",
+     "hz"
+    ]
+   },
+   "5": {
+    "t": "第一次來最剛好",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "hz"
+    ]
+   },
+   "6": {
+    "t": "加西九博物館",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h6",
+     "hz"
+    ]
+   },
+   "7": {
+    "t": "一週，加澳門",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h6",
+     "mcd",
+     "hz"
+    ]
+   },
+   "8": {
+    "t": "加迪士尼",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "mcd",
+     "hz"
+    ]
+   },
+   "9": {
+    "t": "加龍脊與赤柱",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h8",
+     "mcd",
+     "hz"
+    ]
+   },
+   "10": {
+    "t": "加長洲",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "mcd",
+     "hz"
+    ]
+   },
+   "11": {
+    "t": "加西貢",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "mcd",
+     "hz"
+    ]
+   },
+   "12": {
+    "t": "加海洋公園",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "mcd",
+     "hz"
+    ]
+   },
+   "13": {
+    "t": "加南丫島",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "h11",
+     "mcd",
+     "hz"
+    ]
+   },
+   "14": {
+    "t": "兩週，澳門住一晚",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "h11",
+     "mc1",
+     "mc2",
+     "hz"
+    ]
+   },
+   "15": {
+    "t": "加深圳、廣州",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "sz",
+     "gz1",
+     "gz2",
+     "mc1",
+     "mc2",
+     "hz"
+    ]
+   },
+   "16": {
+    "t": "再加海洋公園",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "sz",
+     "gz1",
+     "gz2",
+     "mc1",
+     "mc2",
+     "hz"
+    ]
+   },
+   "17": {
+    "t": "再加南丫島",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "h11",
+     "sz",
+     "gz1",
+     "gz2",
+     "mc1",
+     "mc2",
+     "hz"
+    ]
+   },
+   "18": {
+    "t": "港澳廣深完整版",
+    "days": [
+     "h1",
+     "h2",
+     "h3",
+     "h4",
+     "h5",
+     "h6",
+     "h7",
+     "h8",
+     "h9",
+     "h10",
+     "h11",
+     "h12",
+     "sz",
+     "gz1",
+     "gz2",
+     "mc1",
+     "mc2",
+     "hz"
+    ]
+   }
+  },
+  "tips": [
+   "山頂排在天氣最好的那天傍晚。",
+   "西九的兩間博物館，一間週一休、一間週二休。",
+   "迪士尼避開中國長假和週末。",
+   "長洲、西貢、大嶼山週末人很多，盡量排平日。",
+   "最後一天用市區預辦登機，行李先走。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣人去香港要先上網辦免費的「預辦入境登記」，或拿有效的台胞證。這一步沒做會上不了飛機。",
+  "entry": [
+   {
+    "t": "台灣居民預辦入境登記",
+    "d": "免費，通常馬上有結果。兩個月內可入境兩次，每次最多 30 天。印出通知書並親筆簽名，護照效期要六個月以上。",
+    "url": "https://www.immd.gov.hk/hkt/services/visas/pre-arrival_registration_for_taiwan_residents.html",
+    "link": "入境事務處登記頁"
+   },
+   {
+    "t": "或用台胞證入境",
+    "d": "有效的台胞證也能進香港，要去深圳、廣州就一定要有。"
+   },
+   {
+    "t": "澳門",
+    "d": "台灣護照可免簽停留 30 天，不用先登記。"
+   },
+   {
+    "t": "看旅遊警示、登錄行程",
+    "d": "港澳目前是橙色警示，建議避免非必要旅行。出發前到陸委會看最新燈號並完成登錄。",
+    "url": "https://www.mac.gov.tw/",
+    "link": "陸委會"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到香港",
+    "rows": [
+     [
+      "桃園、台中、高雄直飛",
+      "約 1 小時 45 分到 2 小時",
+      "國泰、華航、長榮、星宇和廉航"
+     ],
+     [
+      "機場",
+      "赤鱲角",
+      "在大嶼山"
+     ]
+    ]
+   },
+   {
+    "t": "機場到市區",
+    "rows": [
+     [
+      "機場快線到香港站",
+      "單程 115 港幣，八達通 110 港幣",
+      "約 24 分"
+     ],
+     [
+      "機場快線到九龍站",
+      "單程 105 港幣，八達通 100 港幣",
+      "約 22 分"
+     ],
+     [
+      "A21 巴士到尖沙咀",
+      "約 35 港幣",
+      "60–75 分"
+     ],
+     [
+      "計程車到九龍",
+      "約 250–300 港幣",
+      "約 40 分"
+     ]
+    ]
+   },
+   {
+    "t": "市區移動",
+    "rows": [
+     [
+      "港鐵",
+      "約 5–25 港幣",
+      "06:00–01:00"
+     ],
+     [
+      "電車",
+      "約 3–4 港幣",
+      "只在港島"
+     ],
+     [
+      "天星小輪",
+      "約 5–7 港幣",
+      "15 分內"
+     ],
+     [
+      "計程車",
+      "起跳約 29 港幣",
+      "過海隧道費另加"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "一張八達通走遍地鐵、巴士、渡輪和超商。計程車多半還是要現金，近年也開始收電子付款。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "預辦入境登記通知書紙本",
+   "台胞證（要去深圳、廣州）",
+   "八達通（手機或實體）",
+   "港幣現金（小店用）",
+   "信用卡",
+   "eSIM",
+   "英式三腳轉接頭",
+   "薄外套（冷氣）",
+   "折疊傘",
+   "好走的鞋",
+   "牙刷牙膏等盥洗用品",
+   "個人處方藥",
+   "旅遊平安險"
+  ],
+  "phraseNote": "國語多半能通，繁體字也看得懂。會幾句廣東話，茶餐廳阿姨會對你好一點。中文諧音只供參考。",
+  "phrases": [
+   [
+    "謝謝（別人幫忙時）",
+    "唔該",
+    "恩勾依"
+   ],
+   [
+    "謝謝（收到東西時）",
+    "多謝",
+    "多節"
+   ],
+   [
+    "多少錢？",
+    "幾多錢？",
+    "給多慶"
+   ],
+   [
+    "我要這個",
+    "我要呢個",
+    "哦邀泥個"
+   ],
+   [
+    "不要冰",
+    "走冰",
+    "走兵"
+   ],
+   [
+    "少甜",
+    "少甜",
+    "修廳"
+   ],
+   [
+    "買單",
+    "埋單",
+    "埋單"
+   ],
+   [
+    "好吃",
+    "好好食",
+    "吼吼席"
+   ],
+   [
+    "廁所在哪？",
+    "洗手間喺邊？",
+    "曬搜乾嗨冰"
+   ],
+   [
+    "有落！（小巴下車）",
+    "有落",
+    "有落"
+   ],
+   [
+    "救命",
+    "救命",
+    "狗面"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警、救護車、消防",
+    "n": "999"
+   },
+   {
+    "t": "警察非緊急熱線",
+    "n": "25277177",
+    "show": "2527 7177"
+   },
+   {
+    "t": "陸委會香港辦事處，24 小時急難",
+    "n": "+85261439012",
+    "show": "+852 6143 9012",
+    "d": "駐地名稱是台北經濟文化辦事處"
+   },
+   {
+    "t": "陸委會澳門辦事處，24 小時急難",
+    "n": "+85366872557",
+    "show": "+853 6687 2557"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "和台灣相同"
+   ],
+   [
+    "電壓插座",
+    "220V，英式三腳方頭"
+   ],
+   [
+    "飲水",
+    "自來水煮開再喝"
+   ],
+   [
+    "付款",
+    "八達通最通用，老店用現金"
+   ],
+   [
+    "小費",
+    "餐廳多半已含一成服務費"
+   ],
+   [
+    "語言",
+    "廣東話、英文，國語多半可通"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "米芝蓮香港澳門 2026 完整名單",
+   "https://guide.michelin.com/hk/zh_HK/article/michelin-guide-ceremony/hong-kong-macau-full-list"
+  ],
+  [
+   "必比登名單",
+   "https://www.hk01.com/%E7%A4%BE%E6%9C%83%E6%96%B0%E8%81%9E/60329800/"
+  ],
+  [
+   "台灣居民預辦入境登記",
+   "https://www.immd.gov.hk/hkt/services/visas/pre-arrival_registration_for_taiwan_residents.html"
+  ],
+  [
+   "山頂纜車票價",
+   "https://www.urbanwise.hk/living/peak-tram-ticket-fare/"
+  ],
+  [
+   "昂坪 360 票價",
+   "https://hk.trip.com/blog/ngong-ping-360-hong-kong-hk/"
+  ],
+  [
+   "陸委會旅遊警示與急難電話",
+   "https://udn.com/news/story/7331/9303882"
+  ],
+  [
+   "電子煙禁令",
+   "https://www.info.gov.hk/gia/general/202604/29/P2026042900460.htm"
+  ],
+  [
+   "機場快線票價",
+   "https://debbiechien.com/hong-kong-travel/"
+  ],
+  [
+   "香港氣候平均值",
+   "https://en.wikipedia.org/wiki/Geography_of_Hong_Kong"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "sky",
+   "t": "維港夜景",
+   "view": "play"
+  },
+  {
+   "photo": "dimsum",
+   "t": "飲茶",
+   "view": "eat"
+  },
+  {
+   "photo": "tram",
+   "t": "叮叮車",
+   "view": "play"
+  },
+  {
+   "photo": "goose",
+   "t": "燒鵝飯",
+   "view": "eat"
+  },
+  {
+   "photo": "np",
+   "t": "昂坪 360",
+   "view": "play"
+  },
+  {
+   "photo": "manmo",
+   "t": "文武廟",
+   "view": "play"
+  },
+  {
+   "photo": "taio",
+   "t": "大澳",
+   "view": "play"
+  },
+  {
+   "photo": "macau",
+   "t": "澳門大三巴",
+   "view": "play"
+  }
+ ],
+ "photos": {
+  "sky": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg/500px-Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg",
+   "by": "Daniel Case",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg/960px-Hong_Kong_Central_skyline_by_night_from_Tsim_Sha_Tsui.jpg"
+  },
+  "ferry": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/500px-Tsim_Sha_Tsui_Ferry_Pier.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tsim_Sha_Tsui_Ferry_Pier.jpg",
+   "by": "Baycrest",
+   "lic": "CC BY-SA 2.5",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tsim_Sha_Tsui_Ferry_Pier.jpg/960px-Tsim_Sha_Tsui_Ferry_Pier.jpg"
+  },
+  "temple": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/500px-GateOfTempleInHongKong.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GateOfTempleInHongKong.jpg",
+   "by": "hkgalbert",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/GateOfTempleInHongKong.jpg/960px-GateOfTempleInHongKong.jpg"
+  },
+  "taio": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/500px-1_tai_o_hong_kong_2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_tai_o_hong_kong_2013.jpg",
+   "by": "chensiyuan",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/1_tai_o_hong_kong_2013.jpg/960px-1_tai_o_hong_kong_2013.jpg"
+  },
+  "peak": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CWA_6th_Generation_Peak_Tram.jpg/500px-CWA_6th_Generation_Peak_Tram.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CWA_6th_Generation_Peak_Tram.jpg",
+   "by": "Samson Ng",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CWA_6th_Generation_Peak_Tram.jpg/960px-CWA_6th_Generation_Peak_Tram.jpg"
+  },
+  "buddha": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/500px-Tian_Tan_Buddha_2023081302.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tian_Tan_Buddha_2023081302.jpg",
+   "by": "Huangdan2060",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Tian_Tan_Buddha_2023081302.jpg/960px-Tian_Tan_Buddha_2023081302.jpg"
+  },
+  "np": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/500px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg",
+   "by": "Sparktour",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/960px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg"
+  },
+  "wts": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/500px-HK_WongTaiSinTemple.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_WongTaiSinTemple.JPG",
+   "by": "Chong Fat",
+   "lic": "公有領域",
+   "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/HK_WongTaiSinTemple.JPG/960px-HK_WongTaiSinTemple.JPG"
+  },
+  "tram": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/500px-Hong_Kong_Tramways_in_2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Tramways_in_2017.jpg",
+   "by": "Exploringlife",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Hong_Kong_Tramways_in_2017.jpg/960px-Hong_Kong_Tramways_in_2017.jpg"
+  },
+  "ladies": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tung_Choi_Street_201705.JPG/500px-Tung_Choi_Street_201705.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tung_Choi_Street_201705.JPG",
+   "by": "Wpcpey",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Tung_Choi_Street_201705.JPG/960px-Tung_Choi_Street_201705.JPG"
+  },
+  "mplus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/WKCD_M%2B,_2021.11.jpg/500px-WKCD_M%2B,_2021.11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:WKCD_M%2B,_2021.11.jpg",
+   "by": "Lord Jaraxxus",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/WKCD_M%2B,_2021.11.jpg/960px-WKCD_M%2B,_2021.11.jpg"
+  },
+  "palace": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hong_Kong_Palace_Museum_2022.jpg/500px-Hong_Kong_Palace_Museum_2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg",
+   "by": "xiquinhosilva",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Hong_Kong_Palace_Museum_2022.jpg/960px-Hong_Kong_Palace_Museum_2022.jpg"
+  },
+  "manmo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Burning_incense_coils_in_the_Man_Mo_temple_(Hong_Kong).jpg/500px-Burning_incense_coils_in_the_Man_Mo_temple_(Hong_Kong).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burning_incense_coils_in_the_Man_Mo_temple_(Hong_Kong).jpg",
+   "by": "Aethelfirth",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Burning_incense_coils_in_the_Man_Mo_temple_(Hong_Kong).jpg/960px-Burning_incense_coils_in_the_Man_Mo_temple_(Hong_Kong).jpg"
+  },
+  "chilin": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chi_Lin_Nunnery_(2037672635).jpg/500px-Chi_Lin_Nunnery_(2037672635).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chi_Lin_Nunnery_(2037672635).jpg",
+   "by": "Rob Young",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Chi_Lin_Nunnery_(2037672635).jpg/960px-Chi_Lin_Nunnery_(2037672635).jpg"
+  },
+  "cheung": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/500px-Blick_%C3%BCber_Cheung_Chau.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Cheung_Chau.JPG",
+   "by": "Man77",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Blick_%C3%BCber_Cheung_Chau.JPG/960px-Blick_%C3%BCber_Cheung_Chau.JPG"
+  },
+  "saikung": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sai_Kung_Town_Aerial_View_201706.jpg/500px-Sai_Kung_Town_Aerial_View_201706.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sai_Kung_Town_Aerial_View_201706.jpg",
+   "by": "Wpcpey",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Sai_Kung_Town_Aerial_View_201706.jpg/960px-Sai_Kung_Town_Aerial_View_201706.jpg"
+  },
+  "reservoir": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/High_Island_Reservoir_3.jpg/500px-High_Island_Reservoir_3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:High_Island_Reservoir_3.jpg",
+   "by": "Minghong",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/High_Island_Reservoir_3.jpg/960px-High_Island_Reservoir_3.jpg"
+  },
+  "disney": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/500px-Hong_Kong_Disneyland_Castle.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Disneyland_Castle.jpg",
+   "by": "Ashwin Kumar",
+   "lic": "CC BY-SA 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Hong_Kong_Disneyland_Castle.jpg/960px-Hong_Kong_Disneyland_Castle.jpg"
+  },
+  "macau": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg/500px-%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg",
+   "by": "GG001213",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg/960px-%E5%A4%A7%E4%B8%89%E5%B7%B4%E7%89%8C%E5%9D%8A.jpg"
+  },
+  "dimsum": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chinese_DimSum_(9023590541).jpg/500px-Chinese_DimSum_(9023590541).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chinese_DimSum_(9023590541).jpg",
+   "by": "LeonardKong",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chinese_DimSum_(9023590541).jpg/960px-Chinese_DimSum_(9023590541).jpg"
+  },
+  "wonton": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/HK_Sai_Ying_Pun_Centre_Street_%E9%9B%B2%E5%90%9E_Wonton_noodle_July-2012.JPG/500px-HK_Sai_Ying_Pun_Centre_Street_%E9%9B%B2%E5%90%9E_Wonton_noodle_July-2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_Sai_Ying_Pun_Centre_Street_%E9%9B%B2%E5%90%9E_Wonton_noodle_July-2012.JPG",
+   "by": "Angeimoarm",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/HK_Sai_Ying_Pun_Centre_Street_%E9%9B%B2%E5%90%9E_Wonton_noodle_July-2012.JPG/960px-HK_Sai_Ying_Pun_Centre_Street_%E9%9B%B2%E5%90%9E_Wonton_noodle_July-2012.JPG"
+  },
+  "tart": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HK_food_sweet_egg_tart_%E5%8A%A0%E5%88%A9%E5%B9%B4_Catherine_Bakery_May-2012.JPG/500px-HK_food_sweet_egg_tart_%E5%8A%A0%E5%88%A9%E5%B9%B4_Catherine_Bakery_May-2012.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:HK_food_sweet_egg_tart_%E5%8A%A0%E5%88%A9%E5%B9%B4_Catherine_Bakery_May-2012.JPG",
+   "by": "Cathiniamoa",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/HK_food_sweet_egg_tart_%E5%8A%A0%E5%88%A9%E5%B9%B4_Catherine_Bakery_May-2012.JPG/960px-HK_food_sweet_egg_tart_%E5%8A%A0%E5%88%A9%E5%B9%B4_Catherine_Bakery_May-2012.JPG"
+  },
+  "bun": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pineapple_buns.jpg/500px-Pineapple_buns.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg",
+   "by": "Party Lin",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Pineapple_buns.jpg/960px-Pineapple_buns.jpg"
+  },
+  "tea": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hong_Kong_Milk_Tea,_Cha_Chaan_Teng-style_with_Black_and_White_cup.jpg/500px-Hong_Kong_Milk_Tea,_Cha_Chaan_Teng-style_with_Black_and_White_cup.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Milk_Tea,_Cha_Chaan_Teng-style_with_Black_and_White_cup.jpg",
+   "by": "Nikoletic126",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Hong_Kong_Milk_Tea,_Cha_Chaan_Teng-style_with_Black_and_White_cup.jpg/960px-Hong_Kong_Milk_Tea,_Cha_Chaan_Teng-style_with_Black_and_White_cup.jpg"
+  },
+  "goose": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Roast_Goose_Rice.JPG/500px-Roast_Goose_Rice.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Roast_Goose_Rice.JPG",
+   "by": "Ceeseven",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Roast_Goose_Rice.JPG/960px-Roast_Goose_Rice.JPG"
+  },
+  "clay": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Claypot_Chicken_Rice,_Singapore.JPG/500px-Claypot_Chicken_Rice,_Singapore.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Claypot_Chicken_Rice,_Singapore.JPG",
+   "by": "Banej",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Claypot_Chicken_Rice,_Singapore.JPG/960px-Claypot_Chicken_Rice,_Singapore.JPG"
+  },
+  "waffle": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Egg_waffle_-_sarah_stierch.jpg/500px-Egg_waffle_-_sarah_stierch.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Egg_waffle_-_sarah_stierch.jpg",
+   "by": "SarahStierch",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Egg_waffle_-_sarah_stierch.jpg/960px-Egg_waffle_-_sarah_stierch.jpg"
+  }
+ }
+}

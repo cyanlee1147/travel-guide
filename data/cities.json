@@ -52,6 +52,19 @@
       ]
     },
     {
+      "name": "香港",
+      "cities": [
+        {
+          "id": "hongkong",
+          "name": "香港",
+          "local": "Hong Kong",
+          "ready": true,
+          "desc": "飲茶、夜景、離島",
+          "shutter": "#8a1538"
+        }
+      ]
+    },
+    {
       "name": "菲律賓",
       "cities": [
         {
@@ -61,6 +74,14 @@
           "ready": true,
           "desc": "王城、海灣夕陽、梯田",
           "shutter": "#1d4a68"
+        },
+        {
+          "id": "cebu",
+          "name": "宿霧",
+          "local": "Cebu",
+          "ready": true,
+          "desc": "沙丁魚、薄荷島、烤乳豬",
+          "shutter": "#6b2a10"
         }
       ]
     },
@@ -108,6 +129,14 @@
           "ready": true,
           "desc": "道頓堀、京都、奈良",
           "shutter": "#23365c"
+        },
+        {
+          "id": "okinawa",
+          "name": "沖繩",
+          "local": "沖縄",
+          "ready": true,
+          "desc": "水族館、海島、自駕",
+          "shutter": "#9c2f1c"
         }
       ]
     },

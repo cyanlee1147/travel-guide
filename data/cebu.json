@@ -1,0 +1,2448 @@
+{
+ "id": "cebu",
+ "name": "宿霧",
+ "local": "Cebu",
+ "country": "菲律賓",
+ "intro": "離台灣三小時的海島。岸邊浮潛就能看到幾十萬隻沙丁魚，隔壁薄荷島還有巧克力山和眼鏡猴。",
+ "checked": "2026-12-26",
+ "lat": 10.31,
+ "lon": 123.9,
+ "tz": "Asia/Manila",
+ "lang": "en",
+ "speech": "fil-PH",
+ "theme": {
+  "wall": "#7ccdd6",
+  "shutter": "#6b2a10",
+  "accent": "#a8341a",
+  "eave": "#f3b72f",
+  "eave2": "#b07c10",
+  "panel": "light-dark(#e6f6f8,#1d2f32)"
+ },
+ "art": "cebu",
+ "currency": {
+  "code": "PHP",
+  "name": "披索",
+  "unit": "披索",
+  "scale": 1,
+  "fallbackPerTWD": 1.94,
+  "amounts": [
+   50,
+   100,
+   500,
+   1000,
+   5000
+  ]
+ },
+ "weather": {
+  "note": "全年 30 度上下，雨多半是午後一陣。宿霧四周有島擋著，颱風比馬尼拉少，但還是會影響船班。",
+  "best": "最適合玩水的是 2 月到 5 月，乾燥、海面平靜。10 月到隔年 1 月雨比較多。",
+  "spots": [
+   {
+    "id": "cb",
+    "name": "宿霧",
+    "lat": 10.31,
+    "lon": 123.9,
+    "months": [
+     {
+      "hi": 29.7,
+      "lo": 24,
+      "rain": 135,
+      "days": 12,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "第三個週日是聖嬰節 Sinulog，全城大遊行，住宿半年前就滿。"
+     },
+     {
+      "hi": 30,
+      "lo": 24,
+      "rain": 89,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾季開始，海況好，很推薦。"
+     },
+     {
+      "hi": 31,
+      "lo": 24.6,
+      "rain": 61,
+      "days": 7,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾燥晴朗，海水清。"
+     },
+     {
+      "hi": 32.2,
+      "lo": 25.5,
+      "rain": 56,
+      "days": 5,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "最好的下水月份之一。復活節週很多店休息。"
+     },
+     {
+      "hi": 32.8,
+      "lo": 26,
+      "rain": 94,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "最熱，海面平靜，適合潛水。"
+     },
+     {
+      "hi": 32.3,
+      "lo": 25.5,
+      "rain": 181,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "開始有午後雷雨。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 25.1,
+      "rain": 211,
+      "days": 15,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，但多半下一陣就停。"
+     },
+     {
+      "hi": 31.9,
+      "lo": 25.2,
+      "rain": 158,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，颱風可能影響船班。"
+     },
+     {
+      "hi": 31.9,
+      "lo": 25,
+      "rain": 190,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，機票便宜。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 24.9,
+      "rain": 208,
+      "days": 15,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨量最多的月份之一，船班留彈性。"
+     },
+     {
+      "hi": 31,
+      "lo": 25,
+      "rain": 131,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨慢慢變少，還是要看颱風。"
+     },
+     {
+      "hi": 30.3,
+      "lo": 24.6,
+      "rain": 172,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "聖誕氣氛最濃，前段常下雨，跨年很貴。"
+     }
+    ]
+   },
+   {
+    "id": "bh",
+    "name": "薄荷島",
+    "lat": 9.6,
+    "lon": 123.82,
+    "months": [
+     {
+      "hi": 29,
+      "lo": 23.5,
+      "rain": 100,
+      "days": 12,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "第三個週日是聖嬰節 Sinulog，全城大遊行，住宿半年前就滿。"
+     },
+     {
+      "hi": 29.4,
+      "lo": 23.5,
+      "rain": 83,
+      "days": 10,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "乾季開始，海況好，很推薦。"
+     },
+     {
+      "hi": 30.3,
+      "lo": 23.8,
+      "rain": 80,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾燥晴朗，海水清。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 24.6,
+      "rain": 67,
+      "days": 7,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "最好的下水月份之一。復活節週很多店休息。"
+     },
+     {
+      "hi": 32.4,
+      "lo": 25,
+      "rain": 83,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "最熱，海面平靜，適合潛水。"
+     },
+     {
+      "hi": 31.8,
+      "lo": 24.8,
+      "rain": 139,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "開始有午後雷雨。"
+     },
+     {
+      "hi": 31.3,
+      "lo": 24.5,
+      "rain": 141,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，但多半下一陣就停。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 24.5,
+      "rain": 117,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，颱風可能影響船班。"
+     },
+     {
+      "hi": 31.5,
+      "lo": 24.4,
+      "rain": 139,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，機票便宜。"
+     },
+     {
+      "hi": 31,
+      "lo": 24.2,
+      "rain": 189,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨量最多的月份之一，船班留彈性。"
+     },
+     {
+      "hi": 30.5,
+      "lo": 24,
+      "rain": 190,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨慢慢變少，還是要看颱風。"
+     },
+     {
+      "hi": 29.6,
+      "lo": 23.8,
+      "rain": 139,
+      "days": 15,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "聖誕氣氛最濃，前段常下雨，跨年很貴。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雨雲和颱風位置",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},8"
+   },
+   {
+    "name": "PAGASA 菲律賓氣象局",
+    "desc": "官方颱風警報，英文",
+    "url": "https://www.pagasa.dost.gov.ph/"
+   },
+   {
+    "name": "PHIVOLCS 火山地震所",
+    "desc": "去大雅台前看塔爾火山警戒",
+    "url": "https://www.phivolcs.dost.gov.ph/"
+   }
+  ]
+ },
+ "food": {
+  "note": "宿霧最出名的是烤乳豬，皮脆到會響。配三角形的椰葉飯 puso，用手吃也很正常。米其林另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "宿霧烤乳豬",
+    "local": "Lechon Cebu",
+    "desc": "肚子塞香茅和大蒜，烤到皮脆，不用沾醬。",
+    "photo": "lechon"
+   },
+   {
+    "name": "醋醃生魚",
+    "local": "Kinilaw",
+    "desc": "生魚用椰子醋、薑和辣椒醃，菲律賓版生魚沙拉。腸胃弱的人少吃。",
+    "photo": "kinilaw"
+   },
+   {
+    "name": "哈囉哈囉",
+    "local": "Halo-halo",
+    "desc": "碎冰、紫薯冰淇淋、布丁和豆子一起攪。",
+    "photo": "halo"
+   },
+   {
+    "name": "椰葉飯",
+    "local": "Puso",
+    "desc": "用椰葉編成菱形的飯糰，烤肉必配。"
+   },
+   {
+    "name": "烤肉串",
+    "local": "BBQ / Sugba",
+    "desc": "指攤位上的肉串，現場烤，Larsian 一整條街。"
+   },
+   {
+    "name": "酸辣魚湯",
+    "local": "Larang",
+    "desc": "酸辣濃湯燉魚，工人早餐。"
+   },
+   {
+    "name": "炸物攤",
+    "local": "Pungko-pungko",
+    "desc": "坐小板凳，自己拿炸春捲和炸豬腸，吃幾個算幾個。"
+   },
+   {
+    "name": "芒果",
+    "local": "Mangga",
+    "desc": "3 到 6 月當季，甜到不用加糖。",
+    "photo": "mango",
+    "sample": true
+   }
+  ],
+  "places": [
+   {
+    "id": "cp-rico",
+    "name": "Rico’s Lechon",
+    "addr": "宿霧市、麥克坦、機場",
+    "dish": "烤乳豬",
+    "desc": "分店多，辣味版最受歡迎。",
+    "price": "約 300–600 披索／人",
+    "photo": "lechon",
+    "sample": true,
+    "map": "Rico's Lechon Mactan"
+   },
+   {
+    "id": "cp-cnt",
+    "name": "CnT Lechon",
+    "addr": "SM City Cebu 對面",
+    "dish": "烤乳豬",
+    "desc": "當地人的平價選擇，賣完就收。",
+    "price": "約 200–400 披索",
+    "photo": "lechon",
+    "sample": true,
+    "map": "CnT Lechon Cebu"
+   },
+   {
+    "id": "cp-lars",
+    "name": "Larsian sa Fuente",
+    "addr": "Fuente Osmeña 圓環",
+    "dish": "烤肉串",
+    "desc": "幾十攤擠在一起，先問價錢。",
+    "price": "約 150–300 披索",
+    "map": "Larsian BBQ Cebu"
+   },
+   {
+    "id": "cp-sugbo",
+    "name": "Sugbo Mercado",
+    "addr": "IT Park",
+    "dish": "夜市小吃",
+    "desc": "乾淨好逛，晚上 5 點後，營業日先查。",
+    "price": "約 150–400 披索",
+    "map": "Sugbo Mercado IT Park"
+   },
+   {
+    "id": "cp-lantaw",
+    "name": "Lantaw Floating Restaurant",
+    "addr": "Cordova",
+    "dish": "海鮮、菲律賓菜",
+    "desc": "漂在海上的木屋，看日落。",
+    "price": "約 400–800 披索",
+    "map": "Lantaw Native Restaurant Cordova"
+   },
+   {
+    "id": "cp-gold",
+    "name": "Gold Mango、Bo’s Coffee",
+    "addr": "各商場",
+    "dish": "芒果甜點、咖啡",
+    "desc": "走累了吹冷氣。",
+    "price": "約 120–250 披索",
+    "map": "Bo's Coffee Ayala Center Cebu"
+   },
+   {
+    "id": "cp-bee",
+    "name": "Bohol Bee Farm",
+    "addr": "薄荷島邦勞",
+    "dish": "有機花沙拉、冰淇淋",
+    "desc": "懸崖海景，冰淇淋的甜筒是木薯做的。",
+    "price": "約 300–700 披索",
+    "map": "Bohol Bee Farm"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "2027 年版（馬尼拉與近郊、宿霧），2026 年 10 月 29 日公布",
+  "tag": "入選餐廳是米其林覺得好吃但沒有給星。價格還沒查到的沒有寫。",
+  "newLabel": "2027 新增或晉升",
+  "summary": "宿霧還沒有星級餐廳，但有 7 家必比登和 13 家入選，全部列在這裡。烤乳豬和 100 多披索的魚湯都上榜。",
+  "url": "https://guide.michelin.com/th/en/article/michelin-guide-ceremony/philippines-bib-gourmand-2027",
+  "linkText": "看米其林官方必比登名單",
+  "stars": [
+   {
+    "id": "cs0",
+    "name": "House of Lechon",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "宿霧烤乳豬",
+    "map": "House of Lechon Cebu",
+    "addr": "宿霧市 Acacia 街",
+    "desc": "第一次吃烤乳豬選這家，有冷氣、有辣味版。"
+   },
+   {
+    "id": "cs1",
+    "name": "Abli",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "菲律賓菜",
+    "map": "Abli Cebu",
+    "addr": "宿霧市 A. Climaco 街"
+   },
+   {
+    "id": "cs2",
+    "name": "Maya",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "墨西哥菜",
+    "map": "Maya Cebu",
+    "addr": "Banilad，Crossroads"
+   },
+   {
+    "id": "cs3",
+    "name": "Socarrat",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "西班牙海鮮飯",
+    "map": "Socarrat Cebu",
+    "addr": "宿霧市 Bonifacio District"
+   },
+   {
+    "id": "cs4",
+    "name": "Sialo",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "菲律賓菜",
+    "map": "Sialo Cebu",
+    "addr": "宿霧市 Pres. Laurel 街"
+   },
+   {
+    "id": "cs5",
+    "name": "Kamakura",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "日本料理",
+    "map": "Kamakura Cebu",
+    "addr": "曼達維市"
+   },
+   {
+    "id": "cs6",
+    "name": "Enye by Chele Gonzalez",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "西班牙菜",
+    "map": "Enye by Chele Gonzalez Cebu",
+    "addr": "麥克坦 Crimson 度假村",
+    "desc": "主廚在馬尼拉有一星餐廳 Gallery by Chele。"
+   },
+   {
+    "id": "cs7",
+    "name": "DIP",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "海鮮",
+    "map": "DIP Cebu",
+    "addr": "麥克坦 Sheraton 度假村"
+   },
+   {
+    "id": "cs8",
+    "name": "COCO",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "度假村餐廳",
+    "map": "COCO Cebu",
+    "addr": "麥克坦 Punta Engaño"
+   },
+   {
+    "id": "cs9",
+    "name": "Lantaw",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "海景菲律賓菜",
+    "map": "Lantaw Cebu",
+    "addr": "Compostela"
+   },
+   {
+    "id": "cs10",
+    "name": "Kokeek’s Manokan",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "烤雞",
+    "map": "Kokeek’s Manokan Cebu",
+    "addr": "宿霧市",
+    "isNew": true
+   },
+   {
+    "id": "cs11",
+    "name": "Kumedor",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "菲律賓菜",
+    "map": "Kumedor Cebu",
+    "addr": "麥克坦 Red Coco Town",
+    "isNew": true
+   },
+   {
+    "id": "cs12",
+    "name": "Playa",
+    "tier": "米其林入選餐廳（沒有星級），13 家",
+    "dish": "主廚料理",
+    "map": "Playa Cebu",
+    "isNew": true
+   }
+  ],
+  "bib": [
+   {
+    "id": "cb0",
+    "name": "Tatang’s Lechon",
+    "cat": "必比登",
+    "dish": "去骨烤乳豬",
+    "map": "Tatang’s Lechon Cebu",
+    "addr": "Lahug，Apas，Wilson 街",
+    "desc": "宿霧第一家拿到必比登的烤乳豬店。",
+    "isNew": true
+   },
+   {
+    "id": "cb1",
+    "name": "Esmen",
+    "cat": "必比登",
+    "dish": "酸辣魚湯 larang",
+    "map": "Esmen Cebu",
+    "addr": "Pasil，F. Rallos 街",
+    "desc": "當地人的早餐，市場旁的小店，白天去。"
+   },
+   {
+    "id": "cb2",
+    "name": "ATO-AH",
+    "cat": "必比登",
+    "dish": "宿霧家常菜",
+    "map": "ATO-AH Cebu",
+    "addr": "IT Park，38 Park Avenue",
+    "desc": "從入選升上來的。",
+    "isNew": true
+   },
+   {
+    "id": "cb3",
+    "name": "Kalipay!",
+    "cat": "必比登",
+    "dish": "菲律賓菜",
+    "map": "Kalipay! Cebu",
+    "addr": "Banawa，R. Duterte 街",
+    "isNew": true
+   },
+   {
+    "id": "cb4",
+    "name": "Lasa",
+    "cat": "必比登",
+    "dish": "山上景觀菲律賓菜",
+    "map": "Lasa Cebu",
+    "addr": "Busay",
+    "desc": "看宿霧夜景，早一點去有夕陽。"
+   },
+   {
+    "id": "cb5",
+    "name": "Abaseria Deli & Cafe",
+    "cat": "必比登",
+    "dish": "家庭味菲律賓菜",
+    "map": "Abaseria Deli & Cafe Cebu",
+    "addr": "Kasambagan",
+    "desc": "老屋餐廳，也賣手工藝品。"
+   },
+   {
+    "id": "cb6",
+    "name": "The Pig & Palm",
+    "cat": "必比登",
+    "dish": "西班牙小酒館",
+    "map": "The Pig & Palm Cebu",
+    "addr": "宿霧商業區 MSY Tower"
+   }
+  ],
+  "facts": [
+   {
+    "t": "先吃必比登",
+    "d": "烤乳豬去 Tatang’s，在地早餐去 Esmen。"
+   },
+   {
+    "t": "想吃星級",
+    "d": "要到馬尼拉，另一頁有完整名單。"
+   },
+   {
+    "t": "度假村餐廳要訂",
+    "d": "Enye、DIP、COCO 都在麥克坦的飯店裡。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "宿霧市一天就夠，精華在海裡。南部、薄荷島和北部小島方向都不同，不要排在同一天。",
+  "indoor": [
+   {
+    "id": "c-nino",
+    "name": "聖嬰聖殿",
+    "area": "宿霧市與麥克坦",
+    "local": "Basilica del Santo Niño",
+    "addr": "宿霧市中心",
+    "hours": "約 06:00–19:00",
+    "price": "免費",
+    "time": "40 分鐘",
+    "desc": "1565 年建立，菲律賓最老的教堂，供奉麥哲倫帶來的聖嬰像。",
+    "photo": "nino",
+    "map": "Basilica Minore del Santo Niño Cebu"
+   },
+   {
+    "id": "c-goro",
+    "name": "Casa Gorordo 博物館",
+    "area": "宿霧市與麥克坦",
+    "local": "Casa Gorordo",
+    "addr": "Parian 區",
+    "hours": "約 09:00–17:00，週一休",
+    "price": "約 150 披索",
+    "time": "1 小時",
+    "desc": "1850 年代的石木大宅，看西班牙時代的有錢人怎麼生活。",
+    "photo": "gorordo",
+    "map": "Casa Gorordo Museum"
+   },
+   {
+    "id": "c-sm",
+    "name": "SM Seaside 與 Ayala Center",
+    "area": "宿霧市與麥克坦",
+    "local": "SM Seaside City",
+    "addr": "宿霧市",
+    "hours": "約 10:00–21:00",
+    "price": "免費",
+    "time": "2 小時",
+    "desc": "躲太陽、換匯和買伴手禮。",
+    "map": "SM Seaside City Cebu"
+   },
+   {
+    "id": "c-ocean",
+    "name": "宿霧海洋公園",
+    "area": "宿霧市與麥克坦",
+    "local": "Cebu Ocean Park",
+    "addr": "SM Seaside 旁",
+    "hours": "約 10:00–18:00",
+    "price": "約 600–800 披索",
+    "time": "2 小時",
+    "desc": "下雨天帶小孩的備案。",
+    "map": "Cebu Ocean Park"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "c-cross",
+    "name": "麥哲倫十字架",
+    "area": "宿霧市與麥克坦",
+    "local": "Magellan’s Cross",
+    "addr": "宿霧市中心",
+    "hours": "約 08:00–19:00",
+    "price": "免費",
+    "time": "20 分鐘",
+    "desc": "1521 年立下的十字架，外面包著木殼保護。",
+    "photo": "cross",
+    "map": "Magellan's Cross"
+   },
+   {
+    "id": "c-fort",
+    "name": "聖佩德羅堡",
+    "area": "宿霧市與麥克坦",
+    "local": "Fort San Pedro",
+    "addr": "港口旁",
+    "hours": "約 08:00–20:00",
+    "price": "約 30 披索",
+    "time": "40 分鐘",
+    "desc": "全菲律賓最小最老的三角形堡壘。",
+    "photo": "fort",
+    "map": "Fort San Pedro Cebu"
+   },
+   {
+    "id": "c-leah",
+    "name": "Temple of Leah",
+    "area": "宿霧市與麥克坦",
+    "local": "Temple of Leah",
+    "addr": "Busay 山上",
+    "hours": "約 06:00–23:00",
+    "price": "約 150 披索",
+    "time": "1 小時",
+    "desc": "丈夫為亡妻蓋的羅馬式神殿，看得到全城。",
+    "photo": "leah",
+    "map": "Temple of Leah"
+   },
+   {
+    "id": "c-tao",
+    "name": "道教觀音廟",
+    "area": "宿霧市與麥克坦",
+    "local": "Cebu Taoist Temple",
+    "addr": "Beverly Hills",
+    "hours": "約 06:00–17:00",
+    "price": "免費",
+    "time": "40 分鐘",
+    "desc": "華人社區 1972 年蓋的，81 階代表道德經 81 章。",
+    "photo": "taoist",
+    "map": "Cebu Taoist Temple"
+   },
+   {
+    "id": "c-herit",
+    "name": "宿霧遺產紀念碑",
+    "area": "宿霧市與麥克坦",
+    "local": "Heritage of Cebu Monument",
+    "addr": "Parian",
+    "hours": "全天",
+    "price": "免費",
+    "time": "20 分鐘",
+    "desc": "用混凝土和鋼雕出整段宿霧歷史。",
+    "photo": "heritage",
+    "map": "Heritage of Cebu Monument"
+   },
+   {
+    "id": "c-lapu",
+    "name": "麥克坦紀念公園",
+    "area": "宿霧市與麥克坦",
+    "local": "Liberty Shrine",
+    "addr": "麥克坦",
+    "hours": "約 08:00–18:00",
+    "price": "免費",
+    "time": "30 分鐘",
+    "desc": "1521 年酋長拉普拉普在附近擊敗麥哲倫。",
+    "photo": "mactan",
+    "map": "Mactan Shrine"
+   },
+   {
+    "id": "c-moal",
+    "name": "墨寶沙丁魚風暴",
+    "area": "南宿霧",
+    "local": "Moalboal Sardine Run",
+    "addr": "墨寶 Panagsama 海灘",
+    "hours": "白天",
+    "price": "約 100 披索，裝備另租",
+    "time": "2 小時",
+    "desc": "不用搭船，從岸邊游出去就看到整片魚牆。",
+    "warn": "水深突然變深，不會游泳的人穿救生衣、請嚮導。",
+    "photo": "moal",
+    "map": "Panagsama Beach Moalboal"
+   },
+   {
+    "id": "c-kawa",
+    "name": "嘉華山瀑布",
+    "area": "南宿霧",
+    "local": "Kawasan Falls",
+    "addr": "Badian",
+    "hours": "約 06:00–17:00",
+    "price": "約 200 披索，溯溪約 2,100 披索",
+    "time": "半天",
+    "desc": "土耳其藍的瀑布，可以溯溪跳水。",
+    "warn": "大雨後不要去，溯溪只找有執照的業者。",
+    "photo": "kawasan",
+    "map": "Kawasan Falls"
+   },
+   {
+    "id": "c-oslob",
+    "name": "歐斯陸鯨鯊",
+    "area": "南宿霧",
+    "local": "Oslob Whale Sharks",
+    "addr": "Tan-awan",
+    "hours": "約 06:00–11:00",
+    "price": "外國人約 1,000 披索",
+    "time": "2 小時",
+    "desc": "一定看得到，因為當地人每天餵。生態團體不鼓勵。",
+    "warn": "保持四公尺以上，不能碰、不能擦防曬下水。",
+    "photo": "shark",
+    "map": "Oslob Whale Shark Watching"
+   },
+   {
+    "id": "c-sumi",
+    "name": "Sumilon 島",
+    "area": "南宿霧",
+    "local": "Sumilon Island",
+    "addr": "歐斯陸外海",
+    "hours": "約 06:00–16:00",
+    "price": "船加入場約 1,500–2,000 披索",
+    "time": "半天",
+    "desc": "會移動的白色沙洲，菲律賓第一個海洋保護區。",
+    "photo": "sumilon",
+    "map": "Sumilon Island"
+   },
+   {
+    "id": "c-hills",
+    "name": "巧克力山",
+    "area": "薄荷島",
+    "local": "Chocolate Hills",
+    "addr": "薄荷島 Carmen",
+    "hours": "約 06:00–18:00",
+    "price": "約 150 披索",
+    "time": "1 小時",
+    "desc": "一千兩百多座圓錐小山，乾季草枯了才是巧克力色。",
+    "photo": "hills",
+    "map": "Chocolate Hills Complex"
+   },
+   {
+    "id": "c-tars",
+    "name": "眼鏡猴保護區",
+    "area": "薄荷島",
+    "local": "Philippine Tarsier Sanctuary",
+    "addr": "Corella",
+    "hours": "約 09:00–16:00",
+    "price": "約 170 披索",
+    "time": "40 分鐘",
+    "desc": "手掌大的夜行動物，壓力大會傷害自己。",
+    "warn": "去 Corella 這間保護區，不要去能摸、能抱的地方。",
+    "photo": "tarsier",
+    "map": "Philippine Tarsier Sanctuary Corella"
+   },
+   {
+    "id": "c-alona",
+    "name": "Alona 海灘",
+    "area": "薄荷島",
+    "local": "Alona Beach",
+    "addr": "邦勞島",
+    "hours": "全天",
+    "price": "免費",
+    "time": "半天",
+    "desc": "餐廳、潛店和酒吧都在這裡。",
+    "photo": "alona",
+    "map": "Alona Beach"
+   },
+   {
+    "id": "c-bacl",
+    "name": "巴卡容教堂",
+    "area": "薄荷島",
+    "local": "Baclayon Church",
+    "addr": "薄荷島",
+    "hours": "約 08:00–17:00",
+    "price": "教堂免費，博物館約 150 披索",
+    "time": "40 分鐘",
+    "desc": "用珊瑚石砌成，2013 年地震後修復。",
+    "photo": "baclayon",
+    "map": "Baclayon Church"
+   },
+   {
+    "id": "c-mala",
+    "name": "馬拉帕斯加島",
+    "area": "北部小島",
+    "local": "Malapascua",
+    "addr": "宿霧最北邊",
+    "price": "船約 200–300 披索",
+    "time": "2–3 天",
+    "desc": "全世界最容易看到長尾鯊的地方。",
+    "photo": "mala",
+    "map": "Malapascua Island"
+   },
+   {
+    "id": "c-bant",
+    "name": "班塔延島",
+    "area": "北部小島",
+    "local": "Bantayan Island",
+    "addr": "宿霧西北",
+    "price": "渡輪約 300 披索",
+    "time": "2–3 天",
+    "desc": "安靜的白沙灘，適合什麼都不做。",
+    "photo": "banta",
+    "map": "Bantayan Island"
+   }
+  ],
+  "trips": [
+   {
+    "name": "馬尼拉",
+    "local": "Manila",
+    "far": "飛機約 1 小時 20 分",
+    "desc": "另外有一整頁馬尼拉指南，從選單切換。"
+   },
+   {
+    "name": "錫基霍爾島",
+    "local": "Siquijor",
+    "far": "從薄荷島搭船約 1.5–2 小時",
+    "desc": "傳說中的女巫島，瀑布和螢火蟲。"
+   },
+   {
+    "name": "杜馬蓋地、阿波島",
+    "local": "Dumaguete, Apo Island",
+    "far": "從歐斯陸搭船約 30 分",
+    "desc": "跟野生海龜一起浮潛。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "芒果乾在宿霧做，工廠和超市最便宜，機場貴很多。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "cg-mango",
+      "name": "芒果乾",
+      "local": "Dried Mango, 7D",
+      "where": "超市、7D 工廠",
+      "price": "約 80–200 披索",
+      "desc": "7D 就是宿霧牌子，也有巧克力和未熟芒果口味。",
+      "photo": "mango",
+      "map": "7D Food International Cebu"
+     },
+     {
+      "id": "cg-otap",
+      "name": "奧塔餅乾",
+      "local": "Otap",
+      "where": "超市、Shamrock",
+      "price": "約 50–120 披索",
+      "desc": "一層層灑糖的橢圓酥餅，會掉屑。",
+      "art": "mungcake",
+      "map": "Shamrock Cebu"
+     },
+     {
+      "id": "cg-rosq",
+      "name": "蘿絲奎洛斯圈餅",
+      "local": "Rosquillos, Titay’s",
+      "where": "超市",
+      "price": "約 60–150 披索",
+      "desc": "1907 年傳到現在的花邊餅乾。",
+      "art": "bag",
+      "map": "Titay's Liloan"
+     },
+     {
+      "id": "cg-taba",
+      "name": "手工巧克力塊",
+      "local": "Tablea, Ralfe Gourmet",
+      "where": "The Chocolate Chamber",
+      "price": "約 150–400 披索",
+      "desc": "可可磨成的圓片，煮成熱巧克力。",
+      "art": "chocolate",
+      "map": "The Chocolate Chamber Cebu"
+     }
+    ]
+   },
+   {
+    "group": "手工藝",
+    "items": [
+     {
+      "id": "cg-guitar",
+      "name": "手工吉他與烏克麗麗",
+      "local": "Alegre Guitar",
+      "where": "麥克坦 Abuno",
+      "price": "約 2,500 披索起",
+      "desc": "整個村子都在做，小的烏克麗麗好帶。",
+      "art": "lacquer",
+      "map": "Alegre Guitar Factory"
+     },
+     {
+      "id": "cg-bag",
+      "name": "草編包",
+      "local": "Woven Bags",
+      "where": "Ayala、市集",
+      "price": "約 200–1,500 披索",
+      "desc": "拍掉灰塵，確認沒有蟲卵。",
+      "art": "bag",
+      "map": "Island Souvenirs Cebu"
+     },
+     {
+      "id": "cg-pearl",
+      "name": "珍珠飾品",
+      "local": "Pearl",
+      "where": "麥克坦",
+      "price": "約 300 披索起",
+      "desc": "海邊兜售的多半是仿的，喜歡就好，別當真珍珠買。",
+      "art": "pearl",
+      "map": "Island Souvenirs Mactan"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "炸豬皮 chicharon、香腸 longganisa、鹹牛肉罐頭、肉鬆麵包、吃剩的炸雞都不能帶。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "新鮮水果不行",
+    "d": "芒果、山竹、椰子都不能帶，加工過的芒果乾可以。沒把握就走紅線先申報。"
+   },
+   {
+    "t": "子彈造型的東西不要買",
+    "d": "用真彈殼做的鑰匙圈在機場安檢會惹上大麻煩，外交部也特別提醒過。"
+   },
+   {
+    "t": "貝殼、珊瑚、玳瑁",
+    "d": "玳瑁、硨磲和珊瑚屬於保育類，買賣和帶出境都可能違法。"
+   },
+   {
+    "t": "帶現金的上限",
+    "d": "披索最多帶 5 萬進出境，外幣超過 1 萬美元要申報。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "菲律賓的歷史課本從宿霧開始。麥哲倫在這裡登陸、受洗了國王，三個禮拜後死在對面的小島。",
+  "events": [
+   {
+    "y": "1521 年以前",
+    "t": "拉惹國與貿易港",
+    "d": "跟中國、東南亞交易瓷器和黃金。",
+    "see": "宿霧遺產紀念碑",
+    "photo": "heritage"
+   },
+   {
+    "y": "1521 年 4 月",
+    "t": "麥哲倫抵達",
+    "d": "立下十字架，國王胡馬邦受洗。",
+    "see": "麥哲倫十字架",
+    "photo": "cross"
+   },
+   {
+    "y": "1521 年 4 月 27 日",
+    "t": "麥克坦之戰",
+    "d": "酋長拉普拉普擊敗西班牙人，麥哲倫戰死。",
+    "see": "麥克坦紀念公園",
+    "photo": "mactan"
+   },
+   {
+    "y": "1565",
+    "t": "第一個西班牙殖民地",
+    "d": "黎牙實比建城，比馬尼拉還早六年。",
+    "see": "聖佩德羅堡",
+    "photo": "fort"
+   },
+   {
+    "y": "1565",
+    "t": "找到聖嬰像",
+    "d": "士兵在燒毀的房子裡發現木雕，蓋了教堂。",
+    "see": "聖嬰聖殿",
+    "photo": "nino"
+   },
+   {
+    "y": "1860",
+    "t": "開放國際貿易",
+    "d": "蔗糖和麻讓港口繁榮。",
+    "see": "Casa Gorordo",
+    "photo": "gorordo"
+   },
+   {
+    "y": "1898",
+    "t": "宿霧起義",
+    "d": "趕走西班牙人，接著是美國統治。",
+    "see": "Tres de Abril 街"
+   },
+   {
+    "y": "1942–1945",
+    "t": "日本占領",
+    "d": "市區大半毀於戰火。"
+   },
+   {
+    "y": "1980",
+    "t": "Sinulog 節開始",
+    "d": "每年一月第三個週日跳舞祈禱。",
+    "see": "聖嬰聖殿",
+    "photo": "sinulog"
+   },
+   {
+    "y": "2013",
+    "t": "薄荷島地震",
+    "d": "規模 7.2，多座老教堂倒塌。",
+    "see": "巴卡容教堂",
+    "photo": "baclayon"
+   },
+   {
+    "y": "2022",
+    "t": "CCLEX 跨海大橋",
+    "d": "8.9 公里，晚上會亮燈。",
+    "see": "宿霧市南邊",
+    "photo": "cclex"
+   },
+   {
+    "y": "2025",
+    "t": "北宿霧地震",
+    "d": "9 月 30 日規模 6.9，北部受災最重。",
+    "see": "博戈一帶"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "宿霧人不說他加祿語",
+     "d": "他們說宿霧語，謝謝一樣是 Salamat，但「好吃」要說 Lami。"
+    },
+    {
+     "t": "最長的聖誕節",
+     "d": "9 月就開始放聖誕歌，一路到一月的 Sinulog。"
+    },
+    {
+     "t": "巧克力山怎麼來",
+     "d": "地質學家說是珊瑚石灰岩被雨水侵蝕，傳說是巨人的眼淚。"
+    },
+    {
+     "t": "眼鏡猴的眼睛",
+     "d": "一顆眼睛比牠的腦還重，不能轉動，所以頭能轉 180 度。"
+    },
+    {
+     "t": "叫人用噓聲",
+     "d": "服務生會被「pssst」叫，外國人說 Sir、Ma’am 就好。"
+    }
+   ]
+  },
+  {
+   "group": "安全與健康",
+   "items": [
+    {
+     "t": "看旅遊警示",
+     "d": "菲律賓各區燈號不同，出發前看領事局的分區說明，並登錄行程。"
+    },
+    {
+     "t": "地震與海嘯",
+     "d": "2025 年北宿霧大地震後，北部部分設施還在修。在海邊感到強震就往高處跑。"
+    },
+    {
+     "t": "不喝生水",
+     "d": "冰塊選圓筒中空的。腸胃藥一定要帶。"
+    },
+    {
+     "t": "狂犬病",
+     "d": "流浪狗貓不要摸。被咬先用肥皂和清水沖 15 分鐘，當天去打疫苗。"
+    },
+    {
+     "t": "水上活動",
+     "d": "下水穿救生衣。潛水後 18 到 24 小時不搭飛機。"
+    },
+    {
+     "t": "晚上的 Colon 街",
+     "d": "扒手多，貴重物品不要放後口袋。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "飯店沙灘要錢",
+     "d": "麥克坦的海灘多半屬於度假村，一日券約 1,000–3,500 披索。"
+    },
+    {
+     "t": "換錢",
+     "d": "機場先換一點，其他去 Ayala 或 SM 的換匯所。離島要帶夠現金。"
+    },
+    {
+     "t": "叫車",
+     "d": "用 Grab，路邊計程車要求跳表。"
+    },
+    {
+     "t": "渡輪時間",
+     "d": "最後一班多半在傍晚前，回國前一天要住宿霧。"
+    },
+    {
+     "t": "選業者",
+     "d": "跳島團問清楚含不含保育費、午餐和裝備，不要付全額訂金給海灘上的陌生人。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以宿霧進出設計。海況會改變行程，海上活動往前排、市區往後排。抵達太晚就把第一天減半。",
+  "default": 6,
+  "library": {
+   "a1": {
+    "title": "抵達麥克坦島",
+    "stay": "麥克坦",
+    "stops": [
+     {
+      "w": "下午",
+      "t": "機場叫 Grab 到飯店",
+      "d": "度假村 15 到 30 分鐘。"
+     },
+     {
+      "w": "傍晚",
+      "t": "海邊散步",
+      "d": "很多沙灘是飯店私有，外人要付入場費。"
+     },
+     {
+      "w": "晚上",
+      "t": "市區吃烤乳豬",
+      "d": "宿霧的皮最脆。"
+     }
+    ]
+   },
+   "a2": {
+    "title": "宿霧市區歷史散步",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "麥哲倫十字架與聖嬰聖殿",
+      "d": "週日人非常多。"
+     },
+     {
+      "w": "上午",
+      "t": "聖佩德羅堡",
+      "d": "門票約 30 披索。"
+     },
+     {
+      "w": "下午",
+      "t": "Temple of Leah 與山頂 Tops",
+      "d": "叫 Grab 或包車上山。"
+     },
+     {
+      "w": "晚上",
+      "t": "IT Park 的 Sugbo Mercado 夜市",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "a3": {
+    "title": "麥克坦跳島浮潛",
+    "stay": "麥克坦",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭螃蟹船出海",
+      "d": "資生堂島、Nalusuan 等，約 2,000–3,000 披索。"
+     },
+     {
+      "w": "中午",
+      "t": "島上烤魚午餐",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "浮潛或躺沙灘",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "按摩",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "s1": {
+    "title": "墨寶沙丁魚風暴",
+    "stay": "墨寶",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "包車或巴士到墨寶",
+      "d": "約 3 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "岸邊浮潛看沙丁魚",
+      "d": "離岸 20 公尺就是幾十萬隻，費用約 100 披索。"
+     },
+     {
+      "w": "晚上",
+      "t": "Panagsama 街吃飯",
+      "d": ""
+     }
+    ]
+   },
+   "s2": {
+    "title": "嘉華山瀑布與海龜",
+    "stay": "墨寶",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "嘉華山瀑布",
+      "d": "只看瀑布約 200 披索，溯溪團約 2,100 披索。路線常調整，先問開放到哪一段。"
+     },
+     {
+      "w": "下午",
+      "t": "Pescador 島或白沙灘",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "墨寶",
+      "d": ""
+     }
+    ]
+   },
+   "s3": {
+    "title": "南部海岸，回宿霧市",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "歐斯陸看鯨鯊或 Sumilon 沙洲",
+      "d": "鯨鯊外國人約 1,000 披索。這裡靠餵食，介意的人直接去沙洲。"
+     },
+     {
+      "w": "下午",
+      "t": "Tumalog 瀑布",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回宿霧市",
+      "d": "約 3 到 4 小時。"
+     }
+    ]
+   },
+   "b1": {
+    "title": "渡輪到薄荷島",
+    "stay": "薄荷島",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "一號碼頭搭渡輪",
+      "d": "約 2 小時，約 600–800 披索，船上很冷。"
+     },
+     {
+      "w": "下午",
+      "t": "Alona 海灘",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "海灘燒烤",
+      "d": "先看秤和標價。"
+     }
+    ]
+   },
+   "b2": {
+    "title": "巧克力山與眼鏡猴",
+    "stay": "薄荷島",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "巧克力山",
+      "d": "約 150 披索，春天乾季才會變巧克力色。"
+     },
+     {
+      "w": "中午",
+      "t": "羅博河竹筏午餐",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "眼鏡猴保護區",
+      "d": "約 170 披索。不能碰、不能用閃光燈、不能大聲。"
+     },
+     {
+      "w": "晚上",
+      "t": "邦勞島",
+      "d": ""
+     }
+    ]
+   },
+   "b3": {
+    "title": "巴里卡薩島，回宿霧",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "清晨",
+      "t": "賞海豚與巴里卡薩大斷層",
+      "d": "浮潛名額有限，先訂。"
+     },
+     {
+      "w": "下午",
+      "t": "渡輪回宿霧",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "Ayala Center",
+      "d": ""
+     }
+    ]
+   },
+   "mp1": {
+    "title": "到馬拉帕斯加島",
+    "stay": "馬拉帕斯加",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "巴士到 Maya 碼頭",
+      "d": "約 4 到 5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "小船到島上",
+      "d": "約 30 分鐘。"
+     },
+     {
+      "w": "晚上",
+      "t": "Bounty Beach",
+      "d": ""
+     }
+    ]
+   },
+   "mp2": {
+    "title": "長尾鯊潛水",
+    "stay": "馬拉帕斯加",
+    "stops": [
+     {
+      "w": "清晨",
+      "t": "Kimud Shoal 看長尾鯊",
+      "d": "要有進階潛水證照，沒有就浮潛珊瑚花園。"
+     },
+     {
+      "w": "下午",
+      "t": "環島散步",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "海鮮",
+      "d": ""
+     }
+    ]
+   },
+   "mp3": {
+    "title": "馬拉帕斯加回宿霧",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "最後一次下水",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "船加巴士回宿霧",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "bt1": {
+    "title": "班塔延島",
+    "stay": "班塔延",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "巴士加渡輪",
+      "d": "約 5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "Kota 沙灘",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "吃海鮮",
+      "d": ""
+     }
+    ]
+   },
+   "bt2": {
+    "title": "處女島與班塔延環島",
+    "stay": "班塔延",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "處女島跳島",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "騎腳踏車看老教堂",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "夕陽",
+      "d": ""
+     }
+    ]
+   },
+   "bt3": {
+    "title": "班塔延回宿霧",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "海灘早餐",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "回宿霧",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "cm1": {
+    "title": "卡莫特斯群島",
+    "stay": "卡莫特斯",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "從 Danao 搭渡輪",
+      "d": "約 2 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "Timubo 洞穴泳池",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "Santiago 灣",
+      "d": ""
+     }
+    ]
+   },
+   "cm2": {
+    "title": "湖與跳水懸崖，回宿霧",
+    "stay": "宿霧市",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "Lake Danao 划船",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "Buho Rock，搭船回宿霧",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "zz": {
+    "title": "最後採買，去機場",
+    "stay": "宿霧",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "SM Seaside 或 Island Central",
+      "d": "芒果乾、奧塔餅乾。"
+     },
+     {
+      "w": "中午",
+      "t": "最後一份烤乳豬",
+      "d": "不能帶回台灣。"
+     },
+     {
+      "w": "下午",
+      "t": "去機場",
+      "d": "尖峰跨橋會塞，抓 1.5 小時。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "麥克坦海島快閃",
+    "days": [
+     "a1",
+     "a3",
+     "zz"
+    ]
+   },
+   "4": {
+    "t": "加市區歷史",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "zz"
+    ]
+   },
+   "5": {
+    "t": "宿霧加薄荷島",
+    "days": [
+     "a1",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "6": {
+    "t": "第一次來最剛好",
+    "days": [
+     "a1",
+     "a3",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "7": {
+    "t": "一週，加市區",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "8": {
+    "t": "南部加薄荷島",
+    "days": [
+     "a1",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "9": {
+    "t": "加麥克坦跳島",
+    "days": [
+     "a1",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "10": {
+    "t": "再加市區",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "zz"
+    ]
+   },
+   "11": {
+    "t": "加卡莫特斯",
+    "days": [
+     "a1",
+     "a2",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   },
+   "12": {
+    "t": "再加跳島",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   },
+   "13": {
+    "t": "加馬拉帕斯加",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "zz"
+    ]
+   },
+   "14": {
+    "t": "兩週島嶼全餐",
+    "days": [
+     "a1",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   },
+   "15": {
+    "t": "再加市區",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   },
+   "16": {
+    "t": "加班塔延島",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "bt1",
+     "bt2",
+     "bt3",
+     "zz"
+    ]
+   },
+   "17": {
+    "t": "北部三島加南部",
+    "days": [
+     "a1",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "bt1",
+     "bt2",
+     "bt3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   },
+   "18": {
+    "t": "維薩亞斯完整版",
+    "days": [
+     "a1",
+     "a2",
+     "a3",
+     "s1",
+     "s2",
+     "s3",
+     "b1",
+     "b2",
+     "b3",
+     "mp1",
+     "mp2",
+     "mp3",
+     "bt1",
+     "bt2",
+     "bt3",
+     "cm1",
+     "cm2",
+     "zz"
+    ]
+   }
+  },
+  "tips": [
+   "離開薄荷島和北部小島後，隔天再搭國際線。",
+   "週日的市中心因為彌撒會塞車。",
+   "一月第三個週日的 Sinulog，沒訂到房就避開。",
+   "鯨鯊、溯溪都要早起，前一晚住附近比較輕鬆。",
+   "潛水排前面，最後一天不要下水。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣護照目前免簽 14 天。出發前最常漏掉的是 eTravel 登記，沒有 QR code 會在櫃台卡住。",
+  "entry": [
+   {
+    "t": "免簽 14 天，到 2027 年 6 月 30 日",
+    "d": "觀光可停留 14 天，不能延長也不能轉換身分。護照效期要比離境日多六個月以上，並準備回程機票、住宿和財力證明。"
+   },
+   {
+    "t": "15 到 30 天要辦 ETA",
+    "d": "向馬尼拉經濟文化辦事處線上申請，15 歲以上適用。超過 30 天要辦簽證。",
+    "url": "https://www.meco.org.tw/",
+    "link": "馬尼拉經濟文化辦事處"
+   },
+   {
+    "t": "出發前 72 小時內填 eTravel",
+    "d": "每個人都要填，免費，完成後截圖 QR code。要你付錢的都是假網站。",
+    "url": "https://etravel.gov.ph/",
+    "link": "eTravel 官網"
+   },
+   {
+    "t": "看旅遊警示、登錄行程",
+    "d": "外交部對菲律賓是第一級灰色提醒，各地區可能不同，出發前再看一次。",
+    "url": "https://www.boca.gov.tw/sp-trwa-list-1.html",
+    "link": "領事事務局"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到宿霧",
+    "rows": [
+     [
+      "桃園直飛",
+      "約 2 小時 50 分到 3 小時",
+      "長榮、星宇、華航、菲航等，依季節不同"
+     ],
+     [
+      "馬尼拉轉機",
+      "約 1 小時 20 分",
+      "轉機要先入境"
+     ],
+     [
+      "機場",
+      "麥克坦宿霧機場 MCIA",
+      "國際線在第二航廈"
+     ]
+    ]
+   },
+   {
+    "t": "機場出發",
+    "rows": [
+     [
+      "Grab 到麥克坦度假村",
+      "約 200–400 披索",
+      "15–30 分"
+     ],
+     [
+      "Grab 到宿霧市",
+      "約 250–500 披索",
+      "40–90 分"
+     ],
+     [
+      "MyBus 到 SM",
+      "約 50 披索",
+      "約 60 分"
+     ]
+    ]
+   },
+   {
+    "t": "去南部和離島",
+    "rows": [
+     [
+      "宿霧到薄荷島渡輪",
+      "約 600–800 披索",
+      "約 2 小時"
+     ],
+     [
+      "巴士到墨寶",
+      "約 200–250 披索",
+      "約 3–4 小時"
+     ],
+     [
+      "巴士到歐斯陸",
+      "約 250–300 披索",
+      "約 3–4 小時"
+     ],
+     [
+      "包車一天",
+      "約 4,000–6,000 披索",
+      "適合兩人以上"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "市區用 Grab 最省事。渡輪買 OceanJet 或 SuperCat 等大公司，風浪大會停航，回程前一天一定要回到宿霧。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "回程機票與住宿證明",
+   "eTravel 的 QR code 截圖",
+   "美金現鈔、信用卡",
+   "eSIM 或當地 SIM 卡",
+   "Grab App 先綁好手機號碼",
+   "折疊傘或輕便雨衣",
+   "防蚊液",
+   "防曬與帽子",
+   "轉接頭（兩腳扁插通用）",
+   "腸胃藥與個人處方藥",
+   "旅遊平安險，含旅程延誤",
+   "泳衣、水母衣、水鞋",
+   "浮潛面鏡",
+   "防水袋",
+   "薄外套（渡輪冷氣）",
+   "暈船藥",
+   "不傷珊瑚的防曬"
+  ],
+  "phraseNote": "英文到處都通。宿霧講的是宿霧語，跟馬尼拉的他加祿語不一樣，會兩句當地人會很驚喜。中文諧音只供參考。",
+  "phrases": [
+   [
+    "你好嗎",
+    "Kumusta ka?",
+    "庫木斯塔卡"
+   ],
+   [
+    "謝謝",
+    "Salamat",
+    "薩拉馬"
+   ],
+   [
+    "多少錢？",
+    "Tagpila?",
+    "塔皮拉"
+   ],
+   [
+    "太貴了",
+    "Mahal kaayo",
+    "馬哈嘎阿喲"
+   ],
+   [
+    "便宜一點",
+    "Pwede hangyo?",
+    "普維德杭悠"
+   ],
+   [
+    "不要冰",
+    "Walay yelo",
+    "瓦萊耶囉"
+   ],
+   [
+    "好吃",
+    "Lami kaayo",
+    "拉米嘎阿喲"
+   ],
+   [
+    "買單",
+    "Bill out",
+    "比奧"
+   ],
+   [
+    "廁所在哪？",
+    "Asa ang CR?",
+    "阿薩昂西啊"
+   ],
+   [
+    "下車（吉普尼）",
+    "Lugar lang",
+    "盧嘎朗"
+   ],
+   [
+    "救命",
+    "Tabang!",
+    "塔棒"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警、消防、救護車",
+    "n": "911"
+   },
+   {
+    "t": "駐菲律賓代表處（急難專用）",
+    "n": "+639178194597",
+    "show": "+63 917 819 4597",
+    "d": "只限車禍、搶劫等危急狀況"
+   },
+   {
+    "t": "駐菲律賓代表處（上班時間）",
+    "n": "+63288876688",
+    "show": "+63 2 8887 6688",
+    "d": "馬卡蒂 6819 Ayala Ave，RCBC Plaza 一號樓 41 樓"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "和台灣相同"
+   ],
+   [
+    "電壓插座",
+    "220V，兩腳扁插頭通用，吹風機要確認電壓"
+   ],
+   [
+    "飲水",
+    "不要生飲，買瓶裝水"
+   ],
+   [
+    "貨幣",
+    "菲律賓披索，小店和車資用現金"
+   ],
+   [
+    "語言",
+    "菲律賓語和英語，招牌多半是英文"
+   ],
+   [
+    "小費",
+    "帳單沒含服務費時留 5% 到 10%"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "宿霧米其林 2027 名單",
+   "https://www.rencalago.com/michelin-guide-cebu-2027"
+  ],
+  [
+   "必比登 2027 公布",
+   "https://guide.michelin.com/th/en/article/michelin-guide-ceremony/philippines-bib-gourmand-2027"
+  ],
+  [
+   "景點費用 2026",
+   "https://suroy.ph/cebu-bohol-siquijor-dumaguete-tourism-fees/"
+  ],
+  [
+   "免簽與渡輪",
+   "https://shin.tw/travel-guide-cebu-philippines/"
+  ],
+  [
+   "嘉華山瀑布現況",
+   "https://mentallypacking.com/cebu-travel-guide/"
+  ],
+  [
+   "歐斯陸鯨鯊的爭議",
+   "https://islavisit.com/oslob-whale-shark-watching/"
+  ],
+  [
+   "宿霧氣候平均值（菲律賓氣象局）",
+   "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/cad/CLIMATOLOGICAL%20NORMALS%20%281991-2020%29/MACTAN.pdf"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "moal",
+   "t": "墨寶海岸",
+   "view": "play"
+  },
+  {
+   "photo": "hills",
+   "t": "巧克力山",
+   "view": "play"
+  },
+  {
+   "photo": "lechon",
+   "t": "烤乳豬",
+   "view": "eat"
+  },
+  {
+   "photo": "kawasan",
+   "t": "嘉華山瀑布",
+   "view": "play"
+  },
+  {
+   "photo": "tarsier",
+   "t": "眼鏡猴",
+   "view": "play"
+  },
+  {
+   "photo": "oslob",
+   "t": "歐斯陸海邊",
+   "view": "play"
+  },
+  {
+   "photo": "alona",
+   "t": "Alona 海灘",
+   "view": "play"
+  },
+  {
+   "photo": "halo",
+   "t": "哈囉哈囉",
+   "view": "eat"
+  }
+ ],
+ "photos": {
+  "cross": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Magellan%27s_Cross_2024-07-05.jpg/500px-Magellan%27s_Cross_2024-07-05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magellan%27s_Cross_2024-07-05.jpg",
+   "by": "LMP 2001",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Magellan%27s_Cross_2024-07-05.jpg/960px-Magellan%27s_Cross_2024-07-05.jpg"
+  },
+  "nino": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg/500px-Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg",
+   "by": "LMP 2001",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg/960px-Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg"
+  },
+  "fort": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fort_San_Pedro,_Cebu-City_(49063919082).jpg/500px-Fort_San_Pedro,_Cebu-City_(49063919082).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_San_Pedro,_Cebu-City_(49063919082).jpg",
+   "by": "xiquinhosilva",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fort_San_Pedro,_Cebu-City_(49063919082).jpg/960px-Fort_San_Pedro,_Cebu-City_(49063919082).jpg"
+  },
+  "leah": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Temple_of_Leah_2025-08-24_014.jpg/500px-Temple_of_Leah_2025-08-24_014.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Leah_2025-08-24_014.jpg",
+   "by": "Martin Michlmayr",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Temple_of_Leah_2025-08-24_014.jpg/960px-Temple_of_Leah_2025-08-24_014.jpg"
+  },
+  "taoist": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Taoist_Temple,_Cebu.jpg/500px-Taoist_Temple,_Cebu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taoist_Temple,_Cebu.jpg",
+   "by": "Neigo Genetiano",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Taoist_Temple,_Cebu.jpg/960px-Taoist_Temple,_Cebu.jpg"
+  },
+  "gorordo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Casa_Gorordo_Cebu.jpg/500px-Casa_Gorordo_Cebu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Casa_Gorordo_Cebu.jpg",
+   "by": "CharMel Creations",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Casa_Gorordo_Cebu.jpg/960px-Casa_Gorordo_Cebu.jpg"
+  },
+  "heritage": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Heritage_of_Cebu_monument.jpg/500px-Heritage_of_Cebu_monument.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heritage_of_Cebu_monument.jpg",
+   "by": "Headshop5",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Heritage_of_Cebu_monument.jpg/960px-Heritage_of_Cebu_monument.jpg"
+  },
+  "mactan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magellan_Monument_in_2026.jpg/500px-Magellan_Monument_in_2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Magellan_Monument_in_2026.jpg",
+   "by": "A.C.T. Alejandre",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Magellan_Monument_in_2026.jpg/960px-Magellan_Monument_in_2026.jpg"
+  },
+  "cclex": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/CCLEX_Bridge_drone_2_(Cebu_City;_01-19-2026).jpg/500px-CCLEX_Bridge_drone_2_(Cebu_City;_01-19-2026).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CCLEX_Bridge_drone_2_(Cebu_City;_01-19-2026).jpg",
+   "by": "Patrickroque01",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/CCLEX_Bridge_drone_2_(Cebu_City;_01-19-2026).jpg/960px-CCLEX_Bridge_drone_2_(Cebu_City;_01-19-2026).jpg"
+  },
+  "moal": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Moalboal_2025-07-05_021.jpg/500px-Moalboal_2025-07-05_021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moalboal_2025-07-05_021.jpg",
+   "by": "Martin Michlmayr",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Moalboal_2025-07-05_021.jpg/960px-Moalboal_2025-07-05_021.jpg"
+  },
+  "kawasan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kawasan_Falls_Level_1,_Badian,_Cebu_in_2026.jpg/500px-Kawasan_Falls_Level_1,_Badian,_Cebu_in_2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasan_Falls_Level_1,_Badian,_Cebu_in_2026.jpg",
+   "by": "A.C.T. Alejandre",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kawasan_Falls_Level_1,_Badian,_Cebu_in_2026.jpg/960px-Kawasan_Falls_Level_1,_Badian,_Cebu_in_2026.jpg"
+  },
+  "oslob": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/On_the_shores_of_Tan-awan.jpg/500px-On_the_shores_of_Tan-awan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:On_the_shores_of_Tan-awan.jpg",
+   "by": "Warrendering",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/On_the_shores_of_Tan-awan.jpg/960px-On_the_shores_of_Tan-awan.jpg"
+  },
+  "shark": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/500px-Similan_Dive_Center_-_great_whale_shark.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Similan_Dive_Center_-_great_whale_shark.jpg",
+   "by": "Abe Khao Lak",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Similan_Dive_Center_-_great_whale_shark.jpg/960px-Similan_Dive_Center_-_great_whale_shark.jpg"
+  },
+  "sumilon": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sumilon_Island_sandbar.jpg/500px-Sumilon_Island_sandbar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sumilon_Island_sandbar.jpg",
+   "by": "Warrendering",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Sumilon_Island_sandbar.jpg/960px-Sumilon_Island_sandbar.jpg"
+  },
+  "hills": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Chocolate_Hills_Bohol.JPG/500px-Chocolate_Hills_Bohol.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol.JPG",
+   "by": "P199",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Chocolate_Hills_Bohol.JPG/960px-Chocolate_Hills_Bohol.JPG"
+  },
+  "tarsier": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg/500px-Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg",
+   "by": "Charles J. Sharp",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg/960px-Philippine_tarsier_(Carlito_syrichta_fraterculus)_Bohol.jpg"
+  },
+  "alona": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alona_Beach_Overview.jpg/500px-Alona_Beach_Overview.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Alona_Beach_Overview.jpg",
+   "by": "Magalhães",
+   "lic": "公有領域",
+   "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Alona_Beach_Overview.jpg/960px-Alona_Beach_Overview.jpg"
+  },
+  "baclayon": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Baclayon_Immaculate_Concepcion_Church_(Tagbilaran_East_Road,_Baclayon,_Bohol;_01-12-2023).jpg/500px-Baclayon_Immaculate_Concepcion_Church_(Tagbilaran_East_Road,_Baclayon,_Bohol;_01-12-2023).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Baclayon_Immaculate_Concepcion_Church_(Tagbilaran_East_Road,_Baclayon,_Bohol;_01-12-2023).jpg",
+   "by": "Patrickroque01",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Baclayon_Immaculate_Concepcion_Church_(Tagbilaran_East_Road,_Baclayon,_Bohol;_01-12-2023).jpg/960px-Baclayon_Immaculate_Concepcion_Church_(Tagbilaran_East_Road,_Baclayon,_Bohol;_01-12-2023).jpg"
+  },
+  "mala": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Malapascua_(island),_Tropical_lagoon,_Pure_tropical_bliss,_Philippines.jpg/500px-Malapascua_(island),_Tropical_lagoon,_Pure_tropical_bliss,_Philippines.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malapascua_(island),_Tropical_lagoon,_Pure_tropical_bliss,_Philippines.jpg",
+   "by": "Vyacheslav Argenberg",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Malapascua_(island),_Tropical_lagoon,_Pure_tropical_bliss,_Philippines.jpg/960px-Malapascua_(island),_Tropical_lagoon,_Pure_tropical_bliss,_Philippines.jpg"
+  },
+  "banta": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bantigue_shore.jpg/500px-Bantigue_shore.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bantigue_shore.jpg",
+   "by": "John Martin PERRY",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bantigue_shore.jpg/960px-Bantigue_shore.jpg"
+  },
+  "sinulog": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Viva_for_Ni%C3%B1o.jpg/500px-Viva_for_Ni%C3%B1o.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Viva_for_Ni%C3%B1o.jpg",
+   "by": "Herbert Kikoy",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Viva_for_Ni%C3%B1o.jpg/960px-Viva_for_Ni%C3%B1o.jpg"
+  },
+  "lechon": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lechon_Cebu_2.jpg/500px-Lechon_Cebu_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lechon_Cebu_2.jpg",
+   "by": "Bim24",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Lechon_Cebu_2.jpg/960px-Lechon_Cebu_2.jpg"
+  },
+  "kinilaw": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Kinilaw_of_Northern_Mindanao.jpg/500px-Kinilaw_of_Northern_Mindanao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinilaw_of_Northern_Mindanao.jpg",
+   "by": "Lokalpedia",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Kinilaw_of_Northern_Mindanao.jpg/960px-Kinilaw_of_Northern_Mindanao.jpg"
+  },
+  "halo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/500px-Halo-Halo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg",
+   "by": "Herbertkikoy",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/960px-Halo-Halo.jpg"
+  },
+  "mango": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg/500px-%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg",
+   "by": "Pannet",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg/960px-%D0%9C%D0%B0%D0%BD%D0%B3%D0%BE_%D1%81%D1%83%D1%88%D0%B5%D0%BD%D0%BE%D0%B5.jpg"
+  }
+ }
+}

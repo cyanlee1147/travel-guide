@@ -243,9 +243,9 @@ let land = '全部';
 function world() {
   const L = cities.countries.filter(c => c.cities.some(x => x.ready)), n = L.flatMap(c => c.cities.filter(x => x.ready)).length;
   if (!L.some(c => c.name === land)) land = '全部';
-  main.innerHTML = `<div class="wrap world"><h1>你想去哪個國家？</h1><p>${L.length} 個國家、${n} 個城市。先選國家，再推開一扇窗。</p>
-    <div class="chips lands">${['全部', ...L.map(c => c.name)].map(v => { const i = cities.countries.findIndex(c => c.name === v); return `<button type="button" class="${i < 0 ? '' : 'c' + i % 7}" data-land="${esc(v)}" aria-pressed="${v === land}">${esc(v)}</button>` }).join('')}</div>
-    ${L.filter(c => land === '全部' || c.name === land).map(c => `<section class="land c${cities.countries.indexOf(c) % 7}"><h2>${esc(c.name)}</h2><div class="wins">${c.cities.filter(x => x.ready).map(x => `<a href="?city=${esc(x.id)}#home" style="--shutter:${esc(x.shutter)}"><div class="win"><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(CITY_SCENE[x.id] || {}).play || SCENE.play}</svg><i></i></div><span>${esc(x.name)}<small>${esc(x.desc || '')}</small></span></a>`).join('')}</div></section>`).join('')}</div>`;
+  main.innerHTML = `<div class="wrap world"><h1>你想去哪裡？</h1><p>${L.length} 個國家和地區、${n} 個城市。先選國家，再推開一扇窗。</p>
+    <div class="chips lands">${['全部', ...L.map(c => c.name)].map(v => { const i = cities.countries.findIndex(c => c.name === v); return `<button type="button" class="${i < 0 ? '' : 'c' + i % 8}" data-land="${esc(v)}" aria-pressed="${v === land}">${esc(v)}</button>` }).join('')}</div>
+    ${L.filter(c => land === '全部' || c.name === land).map(c => `<section class="land c${cities.countries.indexOf(c) % 8}"><h2>${esc(c.name)}</h2><div class="wins">${c.cities.filter(x => x.ready).map(x => `<a href="?city=${esc(x.id)}#home" style="--shutter:${esc(x.shutter)}"><div class="win"><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(CITY_SCENE[x.id] || {}).play || SCENE.play}</svg><i></i></div><span>${esc(x.name)}<small>${esc(x.desc || '')}</small></span></a>`).join('')}</div></section>`).join('')}</div>`;
 }
 /* 首頁最下方：其他城市 */
 function others() {
@@ -257,7 +257,7 @@ const json = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw n
   try {
     cities = await json('data/cities.json');
     const all = cities.countries.flatMap(c => c.cities), want = new URLSearchParams(location.search).get('city');
-    $('#citylist').innerHTML = cities.countries.map((c, i) => `<h3 class="c${i % 7}">${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('') + '<a class="all" href="?">看所有國家</a>';
+    $('#citylist').innerHTML = cities.countries.map((c, i) => `<h3 class="c${i % 8}">${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('') + '<a class="all" href="?">看所有國家</a>';
     if (!all.some(c => c.id === want && c.ready) && ['', '#', '#home', '#main'].includes(location.hash)) { $('#cityname').textContent = '選城市'; $('.savedlink').hidden = true; $('#tabs').hidden = true; $('#foot').innerHTML = '<p>選好城市後，天氣、美食、景點、行程和行前準備都在裡面。</p>'; return world() }
     const id = (all.find(c => c.id === want && c.ready) || all.find(c => c.id === cities.default)).id;
     C = await json(`data/${id}.json`);
