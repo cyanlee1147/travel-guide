@@ -1,6 +1,6 @@
 # 推窗旅行
 
-城市旅遊指南網站，目前收錄河內、雲南、成都、馬尼拉。純 HTML、CSS、JavaScript，不需要安裝或編譯，也不需要 API key。
+城市旅遊指南網站，目前收錄河內、峴港、胡志明市、雲南、成都、馬尼拉、檳城、曼谷、大阪、首爾。純 HTML、CSS、JavaScript，不需要安裝或編譯，也不需要 API key。
 
 ## 上架到 GitHub Pages
 
@@ -30,6 +30,7 @@
     data/yunnan.json    雲南的所有內容
     data/chengdu.json   成都的所有內容
     data/manila.json    馬尼拉的所有內容
+    data/danang.json、hochiminh.json、penang.json  其他城市
     images/             自己的照片（選用）
 
 ## 改內容
@@ -53,29 +54,9 @@
 
 ## 新增城市
 
-1. 複製最像的城市檔案，例如峴港就複製 `data/hanoi.json`，改名成 `data/danang.json`。
+1. 複製最像的城市檔案，例如新增清邁就複製 `data/tokyo.json`（或任何一個城市），改名成 `data/chiangmai.json`。
 2. 改掉 `id`、`name`、`local`、`lat`、`lon`、`tz`、`theme`（牆、百葉窗、強調色）與所有內容。每個 `id` 在同一個城市裡不能重複。
-3. 在 `data/cities.json` 把峴港的 `ready` 改成 `true`。
-4. 網址是 `?city=danang`，右上角選單會自動出現。
+3. 在 `data/cities.json` 加一筆，`ready` 設 `true`，`shutter` 是首頁窗戶的顏色，`desc` 是首頁的小字。國家照順序自動配色。
+4. 網址是 `?city=chiangmai`。不帶城市的網址會開選國家的首頁。
 
 其他國家在 `cities.json` 的 `countries` 加一組即可，記得同時改 `currency`、簽證、緊急電話。匯率會依 `currency.code` 自動換算。穿搭圖示可用：`tee` `shirt` `knit` `jacket` `coat` `shorts` `pants` `sandals` `sneakers` `umbrella` `hat` `scarf`。
-
-穿搭圖示另外有 `puffer`（羽絨外套）。
-
-選用欄位（不寫就用預設值）：
-
-    weather.spots       一個地方有多個天氣地點，例如雲南的昆明、大理、麗江
-    area                寫在景點或餐廳上，會自動出現地區篩選
-    mapUrl              換地圖服務，{q} 會換成店名（中國用高德地圖）
-    labels.michelin     改「米其林」這個單元的名稱（雲南叫黑珍珠）
-    michelin.stars[].tier  分三星、二星、一星
-    prepare.words       用詞對照表，取代會話
-    lang                設 zh 就不顯示越南語播放按鈕
-    art                 使用 `assets/art.js` 裡 `CITY_SCENE`、`CITY_STREET` 的專屬插圖
-    closedAlt           某天休館又排不開時，顯示的替代安排
-
-## 即時資料來源
-
-- 天氣與空氣品質：[Open-Meteo](https://open-meteo.com/)，免費方案限非商業用途。
-- 照片：[維基共享資源](https://commons.wikimedia.org/)，各張授權見網站內的照片來源頁。
-- 匯率：[ExchangeRate-API](https://www.exchangerate-api.com/) 開放端點，需保留頁面上的來源連結。

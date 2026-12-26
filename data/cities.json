@@ -9,19 +9,24 @@
           "name": "河內",
           "local": "Hà Nội",
           "ready": true,
-          "desc": "河粉、老城區、下龍灣"
+          "desc": "河粉、老城區、下龍灣",
+          "shutter": "#1d5c50"
         },
         {
           "id": "danang",
           "name": "峴港",
           "local": "Đà Nẵng",
-          "ready": false
+          "ready": true,
+          "desc": "沙灘、佛手橋、會安",
+          "shutter": "#13505c"
         },
         {
           "id": "hochiminh",
           "name": "胡志明市",
-          "local": "Hồ Chí Minh",
-          "ready": false
+          "local": "Sài Gòn",
+          "ready": true,
+          "desc": "咖啡、老郵局、湄公河",
+          "shutter": "#1f5546"
         }
       ]
     },
@@ -33,14 +38,16 @@
           "name": "雲南",
           "local": "云南",
           "ready": true,
-          "desc": "雪山、古城、雨林"
+          "desc": "雪山、古城、雨林",
+          "shutter": "#20456b"
         },
         {
           "id": "chengdu",
           "name": "成都",
           "local": "Chengdu",
           "ready": true,
-          "desc": "熊貓、火鍋、九寨溝"
+          "desc": "熊貓、火鍋、九寨溝",
+          "shutter": "#6e1f1b"
         }
       ]
     },
@@ -52,7 +59,60 @@
           "name": "馬尼拉",
           "local": "Manila",
           "ready": true,
-          "desc": "王城、海灣夕陽、梯田"
+          "desc": "王城、海灣夕陽、梯田",
+          "shutter": "#1d4a68"
+        }
+      ]
+    },
+    {
+      "name": "馬來西亞",
+      "cities": [
+        {
+          "id": "penang",
+          "name": "檳城",
+          "local": "Penang",
+          "ready": true,
+          "desc": "壁畫老街、炒粿條",
+          "shutter": "#27407f"
+        }
+      ]
+    },
+    {
+      "name": "泰國",
+      "cities": [
+        {
+          "id": "bangkok",
+          "name": "曼谷",
+          "local": "Bangkok",
+          "ready": true,
+          "desc": "金色寺廟、夜市、按摩",
+          "shutter": "#542a80"
+        }
+      ]
+    },
+    {
+      "name": "日本",
+      "cities": [
+        {
+          "id": "osaka",
+          "name": "大阪",
+          "local": "大阪",
+          "ready": true,
+          "desc": "道頓堀、京都、奈良",
+          "shutter": "#23365c"
+        }
+      ]
+    },
+    {
+      "name": "韓國",
+      "cities": [
+        {
+          "id": "seoul",
+          "name": "首爾",
+          "local": "서울",
+          "ready": true,
+          "desc": "宮殿、咖啡店、烤肉",
+          "shutter": "#74203a"
         }
       ]
     }

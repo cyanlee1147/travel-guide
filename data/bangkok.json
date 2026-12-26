@@ -1,0 +1,3112 @@
+{
+ "id": "bangkok",
+ "name": "曼谷",
+ "local": "Bangkok",
+ "country": "泰國",
+ "intro": "早上在金光閃閃的寺廟，中午躲進冷氣商場，晚上坐在路邊吃海鮮。便宜、熱鬧，按摩每天都可以排。",
+ "checked": "2026-12-26",
+ "lat": 13.75,
+ "lon": 100.5,
+ "tz": "Asia/Bangkok",
+ "lang": "th",
+ "speech": "th-TH",
+ "theme": {
+  "wall": "#f8b968",
+  "shutter": "#542a80",
+  "accent": "#b52450",
+  "eave": "#2f7a5a",
+  "eave2": "#1d543c",
+  "panel": "light-dark(#fef1dd,#30261c)"
+ },
+ "art": "bangkok",
+ "currency": {
+  "code": "THB",
+  "name": "泰銖",
+  "unit": "泰銖",
+  "scale": 1,
+  "fallbackPerTWD": 1.03,
+  "amounts": [
+   50,
+   100,
+   500,
+   1000,
+   5000
+  ]
+ },
+ "weather": {
+  "note": "全年都熱，最高溫幾乎天天 32 度以上。商場、BTS 冷氣很強，隨身帶薄外套。",
+  "best": "最舒服的是 11 月到 2 月。4 月最熱但有潑水節。雨季多半只下傍晚一陣。",
+  "spots": [
+   {
+    "id": "bk",
+    "name": "曼谷",
+    "lat": 13.75,
+    "lon": 100.5,
+    "months": [
+     {
+      "hi": 32.7,
+      "lo": 23.4,
+      "rain": 24,
+      "days": 2,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼季，全年最舒服的月份之一。空氣品質偶爾不好，看 AQI。"
+     },
+     {
+      "hi": 33.7,
+      "lo": 24.8,
+      "rain": 21,
+      "days": 2,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾燥，月底開始變熱。中國城過年很熱鬧。"
+     },
+     {
+      "hi": 34.7,
+      "lo": 26.4,
+      "rain": 51,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "熱季，戶外排早上和傍晚。"
+     },
+     {
+      "hi": 35.7,
+      "lo": 27.2,
+      "rain": 93,
+      "days": 5,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "全年最熱。13 到 15 日潑水節，手機要套防水袋。"
+     },
+     {
+      "hi": 35.1,
+      "lo": 26.9,
+      "rain": 217,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季開始，多半是傍晚一場大雨。"
+     },
+     {
+      "hi": 34.1,
+      "lo": 26.4,
+      "rain": 199,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雷雨多，商場躲一下就好。"
+     },
+     {
+      "hi": 33.5,
+      "lo": 26.1,
+      "rain": 190,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，飯店便宜。"
+     },
+     {
+      "hi": 33.3,
+      "lo": 25.9,
+      "rain": 227,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，出門帶傘。"
+     },
+     {
+      "hi": 33.2,
+      "lo": 25.4,
+      "rain": 336,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多，部分路段會淹水。"
+     },
+     {
+      "hi": 33.3,
+      "lo": 25.2,
+      "rain": 289,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨還多，月底好轉。"
+     },
+     {
+      "hi": 33.1,
+      "lo": 24.7,
+      "rain": 45,
+      "days": 4,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼季開始，水燈節多在這個月。"
+     },
+     {
+      "hi": 32.3,
+      "lo": 23.2,
+      "rain": 12,
+      "days": 1,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾爽，早晚舒服，旅館最貴。"
+     }
+    ]
+   },
+   {
+    "id": "pt",
+    "name": "芭達雅",
+    "lat": 12.93,
+    "lon": 100.88,
+    "months": [
+     {
+      "hi": 31.7,
+      "lo": 22.5,
+      "rain": 15,
+      "days": 2,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼季，全年最舒服的月份之一。空氣品質偶爾不好，看 AQI。"
+     },
+     {
+      "hi": 32,
+      "lo": 24.2,
+      "rain": 15,
+      "days": 2,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾燥晴朗，海況好。"
+     },
+     {
+      "hi": 32.6,
+      "lo": 25.6,
+      "rain": 50,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "熱季，戶外排早上和傍晚。"
+     },
+     {
+      "hi": 33.5,
+      "lo": 26.6,
+      "rain": 70,
+      "days": 5,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "全年最熱。芭達雅的潑水節比曼谷晚幾天。"
+     },
+     {
+      "hi": 32.9,
+      "lo": 26.6,
+      "rain": 150,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季開始，多半是傍晚一場大雨。"
+     },
+     {
+      "hi": 32.2,
+      "lo": 26.6,
+      "rain": 120,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雷雨多，商場躲一下就好。"
+     },
+     {
+      "hi": 31.8,
+      "lo": 26.2,
+      "rain": 100,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，飯店便宜。"
+     },
+     {
+      "hi": 31.7,
+      "lo": 26.1,
+      "rain": 100,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，出門帶傘。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 25.2,
+      "rain": 220,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，風浪大時渡輪會停。"
+     },
+     {
+      "hi": 31.5,
+      "lo": 24.4,
+      "rain": 230,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨還多，月底好轉。"
+     },
+     {
+      "hi": 31.8,
+      "lo": 23.7,
+      "rain": 60,
+      "days": 4,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼季開始，水燈節多在這個月。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 22.3,
+      "rain": 8,
+      "days": 1,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾爽，早晚舒服，旅館最貴。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雨雲和颱風",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},8"
+   },
+   {
+    "name": "泰國氣象局 TMD",
+    "desc": "官方警報，英文",
+    "url": "https://www.tmd.go.th/en"
+   }
+  ]
+ },
+ "food": {
+  "note": "酸、辣、甜、鹹都很重。點菜先說「不辣」Mai phet，實際上還是會有一點辣。米其林和必比登另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "泰式炒河粉",
+    "local": "Pad Thai",
+    "desc": "羅望子醬炒米粉，擠檸檬、撒花生，不辣。",
+    "photo": "padthai"
+   },
+   {
+    "name": "酸辣蝦湯",
+    "local": "Tom Yum Kung",
+    "desc": "香茅、南薑和檸檬葉。這些香料是提味的，不用吃下去。",
+    "photo": "tomyum"
+   },
+   {
+    "name": "打拋豬飯",
+    "local": "Pad Kaprao",
+    "desc": "打拋葉炒肉加煎蛋，泰國人的便當。",
+    "photo": "krapao",
+    "sample": true
+   },
+   {
+    "name": "涼拌青木瓜",
+    "local": "Som Tam",
+    "desc": "現搗的酸辣沙拉，說「一根辣椒」就好。",
+    "photo": "somtam"
+   },
+   {
+    "name": "船麵",
+    "local": "Kuai Tiao Ruea",
+    "desc": "小碗濃湯麵，傳統湯頭加豬血，一人吃五碗很正常。",
+    "photo": "boat"
+   },
+   {
+    "name": "豬腳飯",
+    "local": "Khao Kha Mu",
+    "desc": "滷到軟的豬腳配酸菜和蒜頭。",
+    "photo": "kamoo"
+   },
+   {
+    "name": "綠咖哩",
+    "local": "Kaeng Khiao Wan",
+    "desc": "椰奶咖哩，看起來溫和，其實比紅咖哩辣。",
+    "photo": "curry"
+   },
+   {
+    "name": "芒果糯米",
+    "local": "Khao Niao Mamuang",
+    "desc": "椰奶糯米配熟芒果，3 到 6 月最甜。",
+    "photo": "mango"
+   },
+   {
+    "name": "泰式奶茶",
+    "local": "Cha Yen",
+    "desc": "橘色濃茶加煉乳，可以說少甜 wan noi。",
+    "photo": "tea"
+   }
+  ],
+  "places": [
+   {
+    "id": "b-thip",
+    "name": "Thipsamai 鬼門炒河粉",
+    "addr": "舊城，313 Maha Chai Road",
+    "dish": "蛋包炒河粉",
+    "desc": "用蛋皮包起來的招牌款，配現榨橘子汁。",
+    "price": "約 90–250 泰銖",
+    "hours": "約 09:00–24:00，出發前再查",
+    "photo": "padthai",
+    "sample": true,
+    "map": "Thipsamai Pad Thai"
+   },
+   {
+    "id": "b-jeho",
+    "name": "Jeh O Chula",
+    "addr": "Banthat Thong 路",
+    "dish": "冬陰功泡麵鍋",
+    "desc": "晚上才開的宵夜名店，用 App 先抽號碼牌。",
+    "price": "約 300–500 泰銖",
+    "photo": "tomyum",
+    "sample": true,
+    "map": "Jeh O Chula"
+   },
+   {
+    "id": "b-goang",
+    "name": "Go-Ang 水門雞飯",
+    "addr": "Pratunam",
+    "dish": "海南雞飯",
+    "desc": "穿粉紅制服的那家，一早就開。",
+    "price": "約 50–100 泰銖",
+    "map": "Go-Ang Kaomunkai Pratunam"
+   },
+   {
+    "id": "b-boat",
+    "name": "勝利紀念碑船麵街",
+    "addr": "Victory Monument",
+    "dish": "船麵",
+    "desc": "一碗二十幾泰銖，疊碗比賽。",
+    "photo": "boat",
+    "sample": true,
+    "map": "Boat Noodle Alley Victory Monument"
+   },
+   {
+    "id": "b-yaowarat",
+    "name": "耀華力路夜市",
+    "addr": "中國城",
+    "dish": "海鮮、粿汁、甜湯",
+    "desc": "週一很多攤休息，6 點後最熱鬧。",
+    "map": "Yaowarat Road Chinatown Bangkok"
+   },
+   {
+    "id": "b-mbk",
+    "name": "MBK 美食街",
+    "addr": "BTS National Stadium",
+    "dish": "各種泰國小吃",
+    "desc": "有冷氣、有圖片、價格清楚，第一天最適合。",
+    "map": "MBK Center food court"
+   },
+   {
+    "id": "b-somboon",
+    "name": "建興酒家 Somboon Seafood",
+    "addr": "多家分店",
+    "dish": "咖哩炒蟹",
+    "desc": "認明 Somboon Seafood，司機會載你去名字很像的假店。",
+    "price": "約 500–1,000 泰銖／人",
+    "map": "Somboon Seafood"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "2027 年版泰國米其林，2026 年 11 月 10 日公布",
+  "tag": "價格多半另加服務費和稅，沒寫的是還沒查到。",
+  "newLabel": "2027 新增或升星",
+  "summary": "曼谷有 2 家三星、9 家二星、35 家一星，還有 39 家必比登，從路邊粥攤到老別墅都有。",
+  "url": "https://guide.michelin.com/th/en/bangkok-region/bangkok/restaurants",
+  "linkText": "看米其林官網曼谷頁",
+  "stars": [
+   {
+    "id": "bs0",
+    "name": "Sorn",
+    "tier": "三星餐廳",
+    "dish": "泰南菜",
+    "map": "Sorn Bangkok",
+    "addr": "Sukhumvit 26",
+    "price": "晚餐約 7,800 泰銖起／人",
+    "desc": "很難訂，出發前一到兩個月就要搶位。"
+   },
+   {
+    "id": "bs1",
+    "name": "Sühring",
+    "tier": "三星餐廳",
+    "dish": "現代德國菜",
+    "map": "Sühring Bangkok",
+    "addr": "Yen Akat",
+    "price": "晚餐約 7,800 泰銖起／人",
+    "desc": "雙胞胎主廚的老別墅。"
+   },
+   {
+    "id": "bs2",
+    "name": "Mia",
+    "tier": "二星餐廳",
+    "dish": "現代歐洲菜",
+    "map": "Mia Bangkok",
+    "addr": "Khlong Toei",
+    "desc": "今年從一星升上來。",
+    "isNew": true
+   },
+   {
+    "id": "bs3",
+    "name": "Blue by Alain Ducasse",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "Blue by Alain Ducasse Bangkok",
+    "addr": "ICONSIAM",
+    "isNew": true
+   },
+   {
+    "id": "bs4",
+    "name": "Le Normandie by Anne-Sophie Pic",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "Le Normandie by Anne-Sophie Pic Bangkok",
+    "addr": "Mandarin Oriental",
+    "price": "晚餐約 9,000 泰銖起／人"
+   },
+   {
+    "id": "bs5",
+    "name": "INDDEE",
+    "tier": "二星餐廳",
+    "dish": "印度菜",
+    "map": "INDDEE Bangkok",
+    "addr": "Soi Lang Suan"
+   },
+   {
+    "id": "bs6",
+    "name": "Gaa",
+    "tier": "二星餐廳",
+    "dish": "印度菜配泰國食材",
+    "map": "Gaa Bangkok",
+    "addr": "Sukhumvit 53",
+    "price": "晚餐約 6,200 泰銖起／人"
+   },
+   {
+    "id": "bs7",
+    "name": "Baan Tepa",
+    "tier": "二星餐廳",
+    "dish": "從農場到餐桌的泰菜",
+    "map": "Baan Tepa Bangkok",
+    "addr": "Ramkhamhaeng",
+    "price": "晚餐約 8,000 泰銖／人"
+   },
+   {
+    "id": "bs8",
+    "name": "Côte by Mauro Colagreco",
+    "tier": "二星餐廳",
+    "dish": "地中海菜",
+    "map": "Côte by Mauro Colagreco Bangkok",
+    "addr": "Capella，石龍軍路",
+    "price": "晚餐約 8,000 泰銖起／人"
+   },
+   {
+    "id": "bs9",
+    "name": "Chef’s Table",
+    "tier": "二星餐廳",
+    "dish": "法國菜",
+    "map": "Chef’s Table Bangkok",
+    "addr": "State Tower",
+    "price": "晚餐約 6,800 泰銖起／人"
+   },
+   {
+    "id": "bs10",
+    "name": "Mezzaluna",
+    "tier": "二星餐廳",
+    "dish": "法式，日籍主廚",
+    "map": "Mezzaluna Bangkok",
+    "addr": "State Tower",
+    "price": "晚餐約 8,000 泰銖起／人"
+   },
+   {
+    "id": "bs11",
+    "name": "Raan Jay Fai",
+    "tier": "一星餐廳，35 家",
+    "dish": "街頭蟹肉蛋捲",
+    "map": "Raan Jay Fai Bangkok",
+    "addr": "舊城 Maha Chai Road",
+    "desc": "全曼谷唯一的星級路邊攤，戴護目鏡的老奶奶。要很早去登記。"
+   },
+   {
+    "id": "bs12",
+    "name": "Nusara",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Nusara Bangkok",
+    "addr": "臥佛寺對面",
+    "price": "晚餐約 5,990 泰銖起／人"
+   },
+   {
+    "id": "bs13",
+    "name": "Le Du",
+    "tier": "一星餐廳，35 家",
+    "dish": "現代泰菜",
+    "map": "Le Du Bangkok",
+    "addr": "Silom"
+   },
+   {
+    "id": "bs14",
+    "name": "POTONG",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰華料理",
+    "map": "POTONG Bangkok",
+    "addr": "中國城",
+    "price": "晚餐約 6,700 泰銖起／人",
+    "desc": "開在百年中藥行老樓裡。"
+   },
+   {
+    "id": "bs15",
+    "name": "Nahm",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Nahm Bangkok",
+    "addr": "COMO Metropolitan",
+    "price": "晚餐約 3,900 泰銖起／人"
+   },
+   {
+    "id": "bs16",
+    "name": "Saneh Jaan",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Saneh Jaan Bangkok",
+    "addr": "Wireless Road",
+    "price": "晚餐約 3,200 泰銖起／人",
+    "desc": "星級裡價位較親民。"
+   },
+   {
+    "id": "bs17",
+    "name": "Aksorn",
+    "tier": "一星餐廳，35 家",
+    "dish": "復古食譜泰菜",
+    "map": "Aksorn Bangkok",
+    "addr": "石龍軍路",
+    "price": "晚餐約 4,150 泰銖起／人"
+   },
+   {
+    "id": "bs18",
+    "name": "80/20",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "80/20 Bangkok",
+    "addr": "石龍軍路",
+    "price": "晚餐約 4,500 泰銖起／人"
+   },
+   {
+    "id": "bs19",
+    "name": "Bo.lan",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Bo.lan Bangkok",
+    "addr": "Sukhumvit 53",
+    "price": "晚餐約 4,600 泰銖起／人"
+   },
+   {
+    "id": "bs20",
+    "name": "R-Haan",
+    "tier": "一星餐廳，35 家",
+    "dish": "宮廷泰菜",
+    "map": "R-Haan Bangkok",
+    "addr": "Thong Lo",
+    "price": "晚餐約 6,999 泰銖起／人"
+   },
+   {
+    "id": "bs21",
+    "name": "Gaggan",
+    "tier": "一星餐廳，35 家",
+    "dish": "創意料理",
+    "map": "Gaggan Bangkok",
+    "addr": "Sukhumvit 31",
+    "price": "約 16,000 泰銖／人，含搭酒"
+   },
+   {
+    "id": "bs22",
+    "name": "MACHRI",
+    "tier": "一星餐廳，35 家",
+    "dish": "五世王食譜宮廷菜",
+    "map": "MACHRI Bangkok",
+    "addr": "Pullman King Power",
+    "isNew": true
+   },
+   {
+    "id": "bs23",
+    "name": "THARN",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "THARN Bangkok",
+    "addr": "Khlong San",
+    "isNew": true
+   },
+   {
+    "id": "bs24",
+    "name": "Liana",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Liana Bangkok",
+    "addr": "Talat Noi",
+    "isNew": true
+   },
+   {
+    "id": "bs25",
+    "name": "The China House by Chef Fei",
+    "tier": "一星餐廳，35 家",
+    "dish": "粵菜",
+    "map": "The China House by Chef Fei Bangkok",
+    "addr": "Mandarin Oriental",
+    "isNew": true
+   },
+   {
+    "id": "bs26",
+    "name": "Duet by David Toutain",
+    "tier": "一星餐廳，35 家",
+    "dish": "法式套餐",
+    "map": "Duet by David Toutain Bangkok",
+    "addr": "Ritz-Carlton",
+    "isNew": true
+   },
+   {
+    "id": "bs27",
+    "name": "I-SANG",
+    "tier": "一星餐廳，35 家",
+    "dish": "韓菜配泰國食材",
+    "map": "I-SANG Bangkok",
+    "addr": "Lang Suan",
+    "isNew": true
+   },
+   {
+    "id": "bs28",
+    "name": "Sartoria by Paulo Airaudo",
+    "tier": "一星餐廳，35 家",
+    "dish": "現代義大利菜",
+    "map": "Sartoria by Paulo Airaudo Bangkok",
+    "addr": "The Empire 56 樓",
+    "isNew": true
+   },
+   {
+    "id": "bs29",
+    "name": "Chim by Siam Wisdom",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Chim by Siam Wisdom Bangkok"
+   },
+   {
+    "id": "bs30",
+    "name": "Coda",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Coda Bangkok",
+    "addr": "Wireless Road"
+   },
+   {
+    "id": "bs31",
+    "name": "etcha",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "etcha Bangkok"
+   },
+   {
+    "id": "bs32",
+    "name": "Juksunchae",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Juksunchae Bangkok"
+   },
+   {
+    "id": "bs33",
+    "name": "Samrub Samrub Thai",
+    "tier": "一星餐廳，35 家",
+    "dish": "泰菜",
+    "map": "Samrub Samrub Thai Bangkok"
+   },
+   {
+    "id": "bs34",
+    "name": "Wana Yook",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Wana Yook Bangkok"
+   },
+   {
+    "id": "bs35",
+    "name": "NAWA",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "NAWA Bangkok"
+   },
+   {
+    "id": "bs36",
+    "name": "GOAT",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "GOAT Bangkok"
+   },
+   {
+    "id": "bs37",
+    "name": "Haoma",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Haoma Bangkok"
+   },
+   {
+    "id": "bs38",
+    "name": "Signature",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Signature Bangkok",
+    "addr": "VIE Hotel"
+   },
+   {
+    "id": "bs39",
+    "name": "Elements, Inspired by Ciel Bleu",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Elements, Inspired by Ciel Bleu Bangkok",
+    "addr": "Wireless Road"
+   },
+   {
+    "id": "bs40",
+    "name": "IGNIV",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "IGNIV Bangkok"
+   },
+   {
+    "id": "bs41",
+    "name": "Maison Dunand",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Maison Dunand Bangkok",
+    "addr": "Sathon Soi 10"
+   },
+   {
+    "id": "bs42",
+    "name": "AVANT",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "AVANT Bangkok"
+   },
+   {
+    "id": "bs43",
+    "name": "Resonance",
+    "tier": "一星餐廳，35 家",
+    "dish": "主廚料理",
+    "map": "Resonance Bangkok"
+   },
+   {
+    "id": "bs44",
+    "name": "Sushi Saito",
+    "tier": "一星餐廳，35 家",
+    "dish": "壽司",
+    "map": "Sushi Saito Bangkok"
+   },
+   {
+    "id": "bs45",
+    "name": "Cannubi by Umberto Bombana",
+    "tier": "一星餐廳，35 家",
+    "dish": "義大利菜",
+    "map": "Cannubi by Umberto Bombana Bangkok"
+   }
+  ],
+  "bib": [
+   {
+    "id": "bb0",
+    "name": "Rung Rueang Tung Pork Noodle",
+    "cat": "麵與粥",
+    "dish": "豬肉麵",
+    "map": "Rung Rueang Tung Pork Noodle Bangkok",
+    "addr": "Sukhumvit 26",
+    "hours": "只收現金",
+    "desc": "乾湯都好吃，走路可以接逛街。"
+   },
+   {
+    "id": "bb1",
+    "name": "Pad Thai Fai Ta Lu",
+    "cat": "麵與粥",
+    "dish": "泰式炒河粉",
+    "map": "Pad Thai Fai Ta Lu Bangkok",
+    "addr": "Dinso Road，舊城",
+    "hours": "到午夜",
+    "desc": "炭燒豬肉版本最有名。",
+    "photo": "padthai",
+    "sample": true
+   },
+   {
+    "id": "bb2",
+    "name": "Bunloet",
+    "cat": "麵與粥",
+    "dish": "叉燒蛋麵",
+    "map": "Bunloet Bangkok",
+    "addr": "Pom Prap",
+    "hours": "約 10:00–17:00"
+   },
+   {
+    "id": "bb3",
+    "name": "Kolun.h",
+    "cat": "麵與粥",
+    "dish": "海南米粉",
+    "map": "Kolun.h Bangkok",
+    "addr": "Phra Nakhon",
+    "hours": "到 15:00"
+   },
+   {
+    "id": "bb4",
+    "name": "No Name Noodle",
+    "cat": "麵與粥",
+    "dish": "日式拉麵",
+    "map": "No Name Noodle Bangkok",
+    "addr": "Sukhumvit 26",
+    "hours": "週三至週日 11:00–16:30"
+   },
+   {
+    "id": "bb5",
+    "name": "Ten Suns",
+    "cat": "麵與粥",
+    "dish": "紅燒牛肉麵",
+    "map": "Ten Suns Bangkok",
+    "addr": "Phra Nakhon",
+    "hours": "週一休，只收現金"
+   },
+   {
+    "id": "bb6",
+    "name": "Gim Nguan Noodle",
+    "cat": "麵與粥",
+    "dish": "魚丸麵",
+    "map": "Gim Nguan Noodle Bangkok",
+    "addr": "Chom Thong",
+    "hours": "週日休"
+   },
+   {
+    "id": "bb7",
+    "name": "Hia Wan Khao Tom Pla",
+    "cat": "麵與粥",
+    "dish": "白鯧魚粥",
+    "map": "Hia Wan Khao Tom Pla Bangkok",
+    "addr": "Chan Road",
+    "hours": "約 16:00–23:00，現金"
+   },
+   {
+    "id": "bb8",
+    "name": "Pae Brass Pot Porridge 38 Years",
+    "cat": "麵與粥",
+    "dish": "銅鍋粥",
+    "map": "Pae Brass Pot Porridge 38 Years Bangkok",
+    "addr": "Bang Sue",
+    "hours": "06:00 起，現金"
+   },
+   {
+    "id": "bb9",
+    "name": "Duck Noodle House",
+    "cat": "麵與粥",
+    "dish": "滷鴨鵝麵",
+    "map": "Duck Noodle House Bangkok",
+    "addr": "Talat Noi",
+    "hours": "週一至週六到 15:30，現金",
+    "desc": "逛中國城前先來。",
+    "isNew": true
+   },
+   {
+    "id": "bb10",
+    "name": "Jay Ngor Beef Noodle",
+    "cat": "麵與粥",
+    "dish": "燉牛肉麵",
+    "map": "Jay Ngor Beef Noodle Bangkok",
+    "addr": "Dusit",
+    "hours": "06:00 起，現金",
+    "isNew": true
+   },
+   {
+    "id": "bb11",
+    "name": "KAO SOY PRIN",
+    "cat": "麵與粥",
+    "dish": "泰北咖哩麵",
+    "map": "KAO SOY PRIN Bangkok",
+    "addr": "Dusit Central Park",
+    "hours": "可刷卡",
+    "desc": "在商場裡，最好找。",
+    "isNew": true
+   },
+   {
+    "id": "bb12",
+    "name": "Gokfayuen",
+    "cat": "麵與粥",
+    "dish": "蝦子雲吞麵",
+    "map": "Gokfayuen Bangkok",
+    "addr": "Thong Lo",
+    "hours": "約 07:00–22:00",
+    "isNew": true
+   },
+   {
+    "id": "bb13",
+    "name": "Kamkinsuk",
+    "cat": "麵與粥",
+    "dish": "泰北清湯米線",
+    "map": "Kamkinsuk Bangkok",
+    "addr": "Huai Khwang",
+    "hours": "週二休",
+    "isNew": true
+   },
+   {
+    "id": "bb14",
+    "name": "Mae Thum Padthai Kheng",
+    "cat": "麵與粥",
+    "dish": "泰式炒河粉",
+    "map": "Mae Thum Padthai Kheng Bangkok",
+    "addr": "市政廳附近",
+    "hours": "週日休，現金",
+    "isNew": true,
+    "photo": "padthai",
+    "sample": true
+   },
+   {
+    "id": "bb15",
+    "name": "Krua Apsorn (Dusit)",
+    "cat": "泰菜與海鮮",
+    "dish": "黃咖哩炒蟹",
+    "map": "Krua Apsorn (Dusit) Bangkok",
+    "addr": "Sam Sen，Dusit",
+    "hours": "約 10:00–20:00",
+    "desc": "得獎的是 Dusit 店，不是民主紀念碑旁那家。"
+   },
+   {
+    "id": "bb16",
+    "name": "Samlor",
+    "cat": "泰菜與海鮮",
+    "dish": "泰式歐姆蛋",
+    "map": "Samlor Bangkok",
+    "addr": "石龍軍路",
+    "hours": "週二休，先訂位",
+    "desc": "歐姆蛋約 380 泰銖。"
+   },
+   {
+    "id": "bb17",
+    "name": "Baan Pee Lek",
+    "cat": "泰菜與海鮮",
+    "dish": "酸肉湯",
+    "map": "Baan Pee Lek Bangkok",
+    "addr": "Prawet"
+   },
+   {
+    "id": "bb18",
+    "name": "Maan Muang",
+    "cat": "泰菜與海鮮",
+    "dish": "泰北竹筍湯",
+    "map": "Maan Muang Bangkok",
+    "addr": "Saphan Sung"
+   },
+   {
+    "id": "bb19",
+    "name": "Plu",
+    "cat": "泰菜與海鮮",
+    "dish": "五香燉五花",
+    "map": "Plu Bangkok",
+    "addr": "Sathon"
+   },
+   {
+    "id": "bb20",
+    "name": "Keawloon",
+    "cat": "泰菜與海鮮",
+    "dish": "泰南菜",
+    "map": "Keawloon Bangkok",
+    "addr": "Khlong Toei",
+    "hours": "只有兩三桌，要訂"
+   },
+   {
+    "id": "bb21",
+    "name": "Lucky Seafood",
+    "cat": "泰菜與海鮮",
+    "dish": "辣炒蟹",
+    "map": "Lucky Seafood Bangkok",
+    "addr": "Taling Chan",
+    "hours": "週三至週日晚餐"
+   },
+   {
+    "id": "bb22",
+    "name": "Somsak Pu Ob",
+    "cat": "泰菜與海鮮",
+    "dish": "螃蟹粉絲煲",
+    "map": "Somsak Pu Ob Bangkok",
+    "addr": "Khlong San",
+    "hours": "週二至週日 16:00 起",
+    "desc": "便宜好吃，排隊久。"
+   },
+   {
+    "id": "bb23",
+    "name": "Janhom",
+    "cat": "泰菜與海鮮",
+    "dish": "泰南酸辣咖哩",
+    "map": "Janhom Bangkok",
+    "addr": "Wang Thonglang"
+   },
+   {
+    "id": "bb24",
+    "name": "Kin Kub Koi",
+    "cat": "泰菜與海鮮",
+    "dish": "檸檬蒸魚",
+    "map": "Kin Kub Koi Bangkok",
+    "addr": "Thawi Watthana"
+   },
+   {
+    "id": "bb25",
+    "name": "Ann Tha Din Daeng",
+    "cat": "泰菜與海鮮",
+    "dish": "椒鹽蝦",
+    "map": "Ann Tha Din Daeng Bangkok",
+    "addr": "Khlong San",
+    "hours": "週三至週日"
+   },
+   {
+    "id": "bb26",
+    "name": "Aunglo by Yangrak",
+    "cat": "泰菜與海鮮",
+    "dish": "炭烤丼飯",
+    "map": "Aunglo by Yangrak Bangkok",
+    "addr": "Bang Rak",
+    "desc": "冬陰功炒飯約 180 泰銖。"
+   },
+   {
+    "id": "bb27",
+    "name": "Phed Phed Bistro",
+    "cat": "泰菜與海鮮",
+    "dish": "涼拌青木瓜",
+    "map": "Phed Phed Bistro Bangkok",
+    "addr": "Taling Chan",
+    "photo": "somtam",
+    "sample": true
+   },
+   {
+    "id": "bb28",
+    "name": "Thai Niyom",
+    "cat": "泰菜與海鮮",
+    "dish": "普吉燉五花",
+    "map": "Thai Niyom Bangkok",
+    "addr": "Phloen Chit"
+   },
+   {
+    "id": "bb29",
+    "name": "Beer Hima",
+    "cat": "泰菜與海鮮",
+    "dish": "石斑酸咖哩",
+    "map": "Beer Hima Bangkok",
+    "addr": "Chatuchak"
+   },
+   {
+    "id": "bb30",
+    "name": "Thai Tham",
+    "cat": "泰菜與海鮮",
+    "dish": "豬腦湯",
+    "map": "Thai Tham Bangkok",
+    "addr": "Phra Nakhon",
+    "hours": "週一至週六到 14:00"
+   },
+   {
+    "id": "bb31",
+    "name": "Prik-Yuak",
+    "cat": "泰菜與海鮮",
+    "dish": "黃椒炒花枝",
+    "map": "Prik-Yuak Bangkok",
+    "addr": "Phaya Thai",
+    "hours": "週一休，現金"
+   },
+   {
+    "id": "bb32",
+    "name": "SANE",
+    "cat": "泰菜與海鮮",
+    "dish": "泰中與泰南咖哩",
+    "map": "SANE Bangkok",
+    "addr": "Taling Chan",
+    "isNew": true
+   },
+   {
+    "id": "bb33",
+    "name": "Rue Poh",
+    "cat": "泰菜與海鮮",
+    "dish": "海鮮快炒",
+    "map": "Rue Poh Bangkok",
+    "addr": "Prawet",
+    "isNew": true
+   },
+   {
+    "id": "bb34",
+    "name": "K. Panich",
+    "cat": "甜點與異國",
+    "dish": "芒果糯米",
+    "map": "K. Panich Bangkok",
+    "addr": "Tanao Road，舊城",
+    "hours": "週一至週六 07:00–17:00",
+    "desc": "1930 年代的老店，逛完大皇宮可以去。",
+    "photo": "mango",
+    "sample": true
+   },
+   {
+    "id": "bb35",
+    "name": "Bokkia Tha Din Daeng",
+    "cat": "甜點與異國",
+    "dish": "冰甜湯",
+    "map": "Bokkia Tha Din Daeng Bangkok",
+    "addr": "Khlong San",
+    "hours": "週五休"
+   },
+   {
+    "id": "bb36",
+    "name": "Mae Prapha Crispy Pancake",
+    "cat": "甜點與異國",
+    "dish": "泰式脆餅",
+    "map": "Mae Prapha Crispy Pancake Bangkok",
+    "addr": "近考山路",
+    "hours": "約 09:00–18:00，現金",
+    "isNew": true
+   },
+   {
+    "id": "bb37",
+    "name": "Urai Braised Goose",
+    "cat": "甜點與異國",
+    "dish": "滷鵝",
+    "map": "Urai Braised Goose Bangkok",
+    "addr": "宋旺路，中國城",
+    "hours": "現金"
+   },
+   {
+    "id": "bb38",
+    "name": "Thien Duong",
+    "cat": "甜點與異國",
+    "dish": "越南菜",
+    "map": "Thien Duong Bangkok",
+    "addr": "Dusit Thani"
+   }
+  ],
+  "facts": [
+   {
+    "t": "想吃 Jay Fai",
+    "d": "早上 8 點前去現場登記，等到下午很正常，一份蟹肉蛋捲要一千多泰銖。"
+   },
+   {
+    "t": "必比登常只收現金",
+    "d": "身上放 500 泰銖小鈔，千元鈔店家找不開。"
+   },
+   {
+    "t": "午餐比較便宜",
+    "d": "很多星級餐廳午餐套餐是晚餐的一半價錢。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "舊城的寺廟排早上，中午躲商場。進寺廟和皇宮都要遮住肩膀和膝蓋。",
+  "indoor": [
+   {
+    "id": "b-jim",
+    "name": "金湯普森博物館",
+    "area": "暹羅與市中心",
+    "local": "Jim Thompson House",
+    "addr": "Soi Kasemsan 2",
+    "hours": "約 10:00–18:00",
+    "price": "約 200 泰銖",
+    "time": "1 小時",
+    "desc": "美國商人把六棟柚木老屋拼起來，有中文導覽場次可以問。",
+    "photo": "jim",
+    "map": "Jim Thompson House Museum"
+   },
+   {
+    "id": "b-natmus",
+    "name": "曼谷國家博物館",
+    "area": "舊城與河岸",
+    "local": "Bangkok National Museum",
+    "addr": "Na Phra That Road",
+    "hours": "週三至週日 08:30–16:00",
+    "price": "約 200 泰銖",
+    "time": "2 小時",
+    "desc": "泰國最完整的佛像和皇室收藏，週三、週四有免費英文導覽。",
+    "photo": "natmus",
+    "map": "Bangkok National Museum"
+   },
+   {
+    "id": "b-icon",
+    "name": "ICONSIAM",
+    "area": "舊城與河岸",
+    "local": "ICONSIAM",
+    "addr": "昭披耶河西岸",
+    "hours": "約 10:00–22:00",
+    "price": "免費",
+    "time": "2–3 小時",
+    "desc": "地下是室內水上市場，外面有水舞。沙吞碼頭有免費接駁船。",
+    "map": "ICONSIAM"
+   },
+   {
+    "id": "b-siam",
+    "name": "暹羅商圈",
+    "area": "暹羅與市中心",
+    "local": "Siam Square",
+    "addr": "BTS Siam",
+    "hours": "約 10:00–22:00",
+    "price": "免費",
+    "time": "半天",
+    "desc": "Siam Paragon、CentralWorld、MBK 用空橋接在一起，下雨也能逛。",
+    "map": "Siam Paragon"
+   },
+   {
+    "id": "b-sky",
+    "name": "王權 Mahanakhon 觀景台",
+    "area": "暹羅與市中心",
+    "local": "Mahanakhon SkyWalk",
+    "addr": "BTS Chong Nonsi",
+    "hours": "約 10:00–19:00",
+    "price": "約 1,000 泰銖起",
+    "time": "1.5 小時",
+    "desc": "314 公尺高的透明地板，怕高的人站旁邊就好。",
+    "map": "Mahanakhon SkyWalk"
+   },
+   {
+    "id": "b-spa",
+    "name": "泰式按摩",
+    "area": "暹羅與市中心",
+    "local": "Nuat Thai",
+    "addr": "到處都有",
+    "hours": "多半 10:00–24:00",
+    "price": "腳底約 250–400 泰銖／小時",
+    "time": "1–2 小時",
+    "desc": "太痛就說 bao bao（輕一點）。小費約 50–100 泰銖。",
+    "warn": "懷孕、血栓、骨質疏鬆或剛開刀的人，先問醫師，不要做傳統泰式。",
+    "map": "Wat Pho Thai Massage School"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "b-palace",
+    "name": "大皇宮與玉佛寺",
+    "area": "舊城與河岸",
+    "local": "Grand Palace, Wat Phra Kaew",
+    "addr": "Na Phra Lan Road",
+    "hours": "08:30–15:30 售票",
+    "price": "500 泰銖",
+    "time": "2–3 小時",
+    "desc": "泰國最神聖的地方，牆上每片玻璃都在發光。",
+    "warn": "門口說「今天關門，帶你去別的地方」的都是騙子。",
+    "photo": "palace",
+    "map": "Grand Palace Bangkok"
+   },
+   {
+    "id": "b-pho",
+    "name": "臥佛寺",
+    "area": "舊城與河岸",
+    "local": "Wat Pho",
+    "addr": "大皇宮南邊",
+    "hours": "約 08:00–18:30",
+    "price": "約 300 泰銖",
+    "time": "1 小時",
+    "desc": "46 公尺長的臥佛，腳底鑲滿貝殼。也是泰式按摩的發源地。",
+    "photo": "pho",
+    "map": "Wat Pho"
+   },
+   {
+    "id": "b-arun",
+    "name": "鄭王廟",
+    "area": "舊城與河岸",
+    "local": "Wat Arun",
+    "addr": "河對岸，Tha Tien 碼頭過去",
+    "hours": "約 08:00–18:00",
+    "price": "約 200 泰銖",
+    "time": "1 小時",
+    "desc": "用中國瓷器碎片貼出來的高塔，階梯很陡。",
+    "photo": "arun",
+    "map": "Wat Arun"
+   },
+   {
+    "id": "b-paknam",
+    "name": "水門寺大佛",
+    "area": "舊城與河岸",
+    "local": "Wat Paknam",
+    "addr": "MRT Bang Phai",
+    "hours": "約 08:00–18:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "69 公尺高的金色坐佛和翡翠色玻璃佛塔。",
+    "photo": "paknam",
+    "map": "Wat Paknam Phasi Charoen"
+   },
+   {
+    "id": "b-marble",
+    "name": "雲石寺",
+    "area": "舊城與河岸",
+    "local": "Wat Benchamabophit",
+    "addr": "Dusit",
+    "hours": "約 08:30–17:30",
+    "price": "約 50 泰銖",
+    "time": "40 分鐘",
+    "desc": "用義大利大理石蓋的寺廟，人少很好拍。",
+    "photo": "marble",
+    "map": "Wat Benchamabophit"
+   },
+   {
+    "id": "b-erawan",
+    "name": "四面佛",
+    "area": "暹羅與市中心",
+    "local": "Erawan Shrine",
+    "addr": "BTS Chit Lom",
+    "hours": "約 06:00–23:00",
+    "price": "免費",
+    "time": "20 分鐘",
+    "desc": "從正面開始順時針拜。供品看清楚標價再買。",
+    "photo": "erawan",
+    "map": "Erawan Shrine"
+   },
+   {
+    "id": "b-lump",
+    "name": "倫披尼公園",
+    "area": "暹羅與市中心",
+    "local": "Lumphini Park",
+    "addr": "BTS Sala Daeng",
+    "hours": "約 04:30–22:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "市中心的綠肺，早上有人打太極，水邊有巨蜥。",
+    "photo": "lumphini",
+    "map": "Lumphini Park"
+   },
+   {
+    "id": "b-chatu",
+    "name": "洽圖恰週末市集",
+    "area": "暹羅與市中心",
+    "local": "Chatuchak Market",
+    "addr": "BTS Mo Chit",
+    "hours": "週六、週日約 09:00–18:00",
+    "price": "免費",
+    "time": "半天",
+    "desc": "一萬五千個攤位，記得拍下攤位編號。",
+    "photo": "chatu",
+    "map": "Chatuchak Weekend Market"
+   },
+   {
+    "id": "b-asia",
+    "name": "河濱夜市 Asiatique",
+    "area": "舊城與河岸",
+    "local": "Asiatique",
+    "addr": "沙吞碼頭有接駁船",
+    "hours": "約 11:00–24:00",
+    "price": "免費",
+    "time": "2 小時",
+    "desc": "有摩天輪的觀光夜市，乾淨好逛。",
+    "photo": "asiatique",
+    "map": "Asiatique The Riverfront"
+   },
+   {
+    "id": "b-rail",
+    "name": "美功鐵道市場",
+    "area": "近郊一日",
+    "local": "Talat Rom Hup",
+    "addr": "夜功府，約 80 公里",
+    "hours": "火車一天約 8 班",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "火車貼著菜攤開過去。聽到廣播就退到線後面。",
+    "photo": "rail",
+    "map": "Maeklong Railway Market"
+   },
+   {
+    "id": "b-float",
+    "name": "丹嫩莎朵水上市場",
+    "area": "近郊一日",
+    "local": "Damnoen Saduak",
+    "addr": "叻丕府，約 100 公里",
+    "hours": "約 07:00–15:00",
+    "price": "船資約 200–600 泰銖，先講價",
+    "time": "1.5 小時",
+    "desc": "最多人去的水上市場。想要在地一點就週末去安帕瓦。",
+    "photo": "float",
+    "map": "Damnoen Saduak Floating Market"
+   },
+   {
+    "id": "b-ayut",
+    "name": "大城歷史公園",
+    "area": "近郊一日",
+    "local": "Ayutthaya",
+    "addr": "北方約 80 公里",
+    "hours": "約 08:00–18:00",
+    "price": "單點約 80 泰銖，套票約 300 泰銖",
+    "time": "一天",
+    "desc": "被緬甸軍隊燒毀的古都，1991 年列入世界遺產。",
+    "photo": "ayut",
+    "map": "Ayutthaya Historical Park"
+   },
+   {
+    "id": "b-truth",
+    "name": "芭達雅真理寺",
+    "area": "再遠一點",
+    "local": "Sanctuary of Truth",
+    "addr": "芭達雅",
+    "hours": "約 08:00–18:00",
+    "price": "約 500 泰銖",
+    "time": "2 小時",
+    "desc": "不用一根鐵釘的巨大木雕聖殿，到現在還在蓋。",
+    "photo": "truth",
+    "map": "Sanctuary of Truth"
+   },
+   {
+    "id": "b-kolan",
+    "name": "格蘭島",
+    "area": "再遠一點",
+    "local": "Ko Lan",
+    "addr": "芭達雅外海",
+    "hours": "渡輪約 07:00–18:30",
+    "price": "渡輪 30 泰銖",
+    "time": "一天",
+    "desc": "離曼谷最近的清澈海水。",
+    "photo": "kolan",
+    "map": "Ko Lan"
+   },
+   {
+    "id": "b-falls",
+    "name": "愛侶灣瀑布",
+    "area": "再遠一點",
+    "local": "Erawan National Park",
+    "addr": "北碧府",
+    "hours": "約 08:00–16:30",
+    "price": "外國人約 300 泰銖",
+    "time": "半天",
+    "desc": "七層藍綠色的瀑布，可以下水，小魚會來啃腳。",
+    "photo": "falls",
+    "map": "Erawan National Park"
+   },
+   {
+    "id": "b-khao",
+    "name": "考艾國家公園",
+    "area": "再遠一點",
+    "local": "Khao Yai",
+    "addr": "東北約 180 公里",
+    "hours": "約 06:00–18:00",
+    "price": "外國人約 400 泰銖",
+    "time": "兩天",
+    "desc": "有野生大象的雨林，附近是酒莊和農場餐廳。",
+    "photo": "khaoyai",
+    "map": "Khao Yai National Park"
+   }
+  ],
+  "trips": [
+   {
+    "name": "清邁",
+    "local": "Chiang Mai",
+    "far": "飛機約 1 小時 15 分",
+    "desc": "古城、咖啡店和大象保育園，也可以從台灣直飛。3 月常有燒田霧霾。"
+   },
+   {
+    "name": "普吉島、甲米",
+    "local": "Phuket, Krabi",
+    "far": "飛機約 1 小時 20 分",
+    "desc": "看海首選，11 月到 4 月海況最好。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "零食和日用品去 Big C，市集買衣服和手工品。退稅要同一天同一家店滿 2,000 泰銖。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "bg-tea",
+      "name": "手標泰式奶茶",
+      "local": "ChaTraMue",
+      "where": "Big C、7-ELEVEN、專賣店",
+      "price": "約 50–150 泰銖",
+      "desc": "紅色包裝是原味茶葉，要自己加煉乳。",
+      "art": "lotustea",
+      "map": "Big C Ratchadamri"
+     },
+     {
+      "id": "bg-fruit",
+      "name": "果乾與榴槤乾",
+      "local": "Dried Fruit",
+      "where": "Big C、機場",
+      "price": "約 80–300 泰銖",
+      "desc": "冷凍乾燥的榴槤乾可以帶，新鮮的不行。",
+      "photo": "mango",
+      "sample": true,
+      "map": "Big C Ratchadamri"
+     },
+     {
+      "id": "bg-choco",
+      "name": "泰國巧克力",
+      "local": "Thai Chocolate",
+      "where": "Gourmet Market、Siam",
+      "price": "約 90–250 泰銖",
+      "desc": "Kad Kokoa、PARADAI 用泰國自己種的可可。",
+      "art": "chocolate",
+      "map": "Gourmet Market Siam Paragon"
+     },
+     {
+      "id": "bg-curry",
+      "name": "咖哩醬包",
+      "local": "Curry Paste",
+      "where": "超市",
+      "price": "約 25–60 泰銖",
+      "desc": "選沒有肉的醬包。含蝦膏的會有味道，密封託運。",
+      "art": "hotbase",
+      "map": "Big C Ratchadamri"
+     }
+    ]
+   },
+   {
+    "group": "日用與穿搭",
+    "items": [
+     {
+      "id": "bg-balm",
+      "name": "藥膏與鼻通",
+      "local": "Tiger Balm, Hong Thai",
+      "where": "7-ELEVEN、Boots",
+      "price": "約 25–120 泰銖",
+      "desc": "鼻通挑有藥字號的正規品牌。小孩和孕婦先問藥師。",
+      "photo": "tiger",
+      "sample": true,
+      "map": "Boots Siam Paragon"
+     },
+     {
+      "id": "bg-silk",
+      "name": "泰絲",
+      "local": "Thai Silk",
+      "where": "Jim Thompson 門市、暢貨中心",
+      "price": "圍巾約 1,500 泰銖起",
+      "desc": "暢貨中心在 Sukhumvit 93，過季款便宜很多。",
+      "photo": "silk",
+      "sample": true,
+      "map": "Jim Thompson Factory Sales Outlet"
+     },
+     {
+      "id": "bg-bag",
+      "name": "曼谷包與帆布袋",
+      "local": "NaRaYa",
+      "where": "CentralWorld、ICONSIAM",
+      "price": "約 100–800 泰銖",
+      "desc": "蝴蝶結那個牌子，輕又能洗。",
+      "art": "bag",
+      "map": "NaRaYa CentralWorld"
+     },
+     {
+      "id": "bg-spa",
+      "name": "香氛與精油",
+      "local": "Spa Products",
+      "where": "商場 Karmakamet、HARNN、THANN",
+      "price": "約 200–1,500 泰銖",
+      "desc": "玻璃瓶裝託運，手提不能超過 100 毫升。",
+      "art": "stamp",
+      "map": "Karmakamet Bangkok"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "肉乾、香腸、含肉的泡麵和零食都不能帶，真空包裝也一樣。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "新鮮水果不行",
+    "d": "水果、種子和帶土植物都不能帶回台灣。加工過的果乾可以。"
+   },
+   {
+    "t": "沒把握就申報",
+    "d": "下飛機走紅線請檢疫人員看，主動申報不會罰。"
+   },
+   {
+    "t": "佛像要小心",
+    "d": "佛像和佛頭出境要許可證，小型佛牌以外都不要買。"
+   },
+   {
+    "t": "電子煙千萬不要帶",
+    "d": "泰國全面禁止電子煙，持有可能重罰甚至拘留。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "曼谷其實很年輕，1782 年才成為首都。在那之前，河的上游有大城王朝四百多年的繁華。",
+  "events": [
+   {
+    "y": "1351",
+    "t": "大城建都",
+    "d": "烏通王在三條河交會處建立阿瑜陀耶王國，後來成為亞洲的大港。",
+    "see": "大城歷史公園",
+    "photo": "ayut"
+   },
+   {
+    "y": "1767",
+    "t": "大城被燒毀",
+    "d": "緬甸軍隊圍城一年多後攻破，佛像的頭大多被砍掉。",
+    "see": "大城瑪哈泰寺"
+   },
+   {
+    "y": "1767",
+    "t": "鄭信復國",
+    "d": "有潮州血統的鄭信趕走緬軍，把都城設在河西岸的吞武里。",
+    "see": "鄭王廟",
+    "photo": "arun"
+   },
+   {
+    "y": "1782",
+    "t": "拉瑪一世建曼谷",
+    "d": "把首都遷到河東岸，蓋大皇宮，請來玉佛。",
+    "see": "大皇宮",
+    "photo": "palace"
+   },
+   {
+    "y": "1855",
+    "t": "打開國門",
+    "d": "拉瑪四世和英國簽約通商，靠外交讓泰國沒有變成殖民地。"
+   },
+   {
+    "y": "1868–1910",
+    "t": "拉瑪五世改革",
+    "d": "廢除奴隸制、修鐵路，頭像現在還掛在很多店家。",
+    "see": "雲石寺",
+    "photo": "marble"
+   },
+   {
+    "y": "1932",
+    "t": "改成君主立憲",
+    "d": "不流血政變，國王從此受憲法約束。",
+    "see": "民主紀念碑"
+   },
+   {
+    "y": "1942–1945",
+    "t": "日軍修死亡鐵路",
+    "d": "上萬名戰俘和更多亞洲勞工死在工地。",
+    "see": "北碧桂河大橋"
+   },
+   {
+    "y": "1967",
+    "t": "金湯普森失蹤",
+    "d": "復興泰絲的美國商人在馬來西亞散步後再也沒回來。",
+    "see": "金湯普森博物館",
+    "photo": "jim"
+   },
+   {
+    "y": "1999",
+    "t": "BTS 空鐵通車",
+    "d": "曼谷第一次有不會塞車的交通工具。"
+   },
+   {
+    "y": "2016",
+    "t": "九世王逝世",
+    "d": "在位七十年，全國守喪一年。"
+   },
+   {
+    "y": "2017",
+    "t": "第一本曼谷米其林",
+    "d": "路邊攤 Jay Fai 拿到一星，震驚全世界。",
+    "see": "舊城 Maha Chai Road"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "曼谷全名超級長",
+     "d": "泰文正式名稱有一百六十多個字母，當地人只說 Krung Thep，意思是天使之城。"
+    },
+    {
+     "t": "每天都有代表色",
+     "d": "星期一黃、星期二粉紅、星期三綠。很多人會穿當天的顏色。"
+    },
+    {
+     "t": "8 點和 18 點要站好",
+     "d": "車站和公園會放國歌，大家都會停下來，跟著站就好。"
+    },
+    {
+     "t": "便利商店吐司很認真",
+     "d": "7-ELEVEN 的火腿起司吐司結帳時會幫你烤，是宵夜之王。"
+    },
+    {
+     "t": "泰文數字 5 念 ha",
+     "d": "所以網路上打 555 就是哈哈哈。"
+    }
+   ]
+  },
+  {
+   "group": "安全與健康",
+   "items": [
+    {
+     "t": "不要談論王室",
+     "d": "泰國有冒犯君主罪，外國人也適用。鈔票上有國王頭像，不要踩。"
+    },
+    {
+     "t": "大麻不是隨便能買",
+     "d": "2025 年起需要處方。帶回台灣是重罪，含大麻的餅乾飲料也算。"
+    },
+    {
+     "t": "邊境先避開",
+     "d": "泰柬邊境發生過武裝衝突，南部四府也有警示。出發前看領事局的分區說明。"
+    },
+    {
+     "t": "水和冰",
+     "d": "不喝自來水。圓柱中空的冰塊多半是工廠製。"
+    },
+    {
+     "t": "防蚊",
+     "d": "有登革熱，公園和北碧最多。回國兩週內發燒要告訴醫師去過泰國。"
+    },
+    {
+     "t": "水上摩托車詐騙",
+     "d": "租之前錄影車身，遇到索賠打觀光警察 1155。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "叫車用 App",
+     "d": "用 Grab 或 Bolt。路邊計程車堅持跳表，不跳就換下一台。"
+    },
+    {
+     "t": "頭和腳",
+     "d": "不要摸別人的頭，腳底不要對著佛像或人。"
+    },
+    {
+     "t": "女性不要碰僧侶",
+     "d": "東西也不能直接遞，放在旁邊的布上。"
+    },
+    {
+     "t": "酒類販售時間",
+     "d": "超商通常 11:00–14:00、17:00–24:00 才賣酒，佛日整天不賣。規定近年有鬆綁，以店家為準。"
+    },
+    {
+     "t": "尖峰別坐車",
+     "d": "07–09 點、17–20 點用 BTS、MRT 或船。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以曼谷進出設計，寺廟排早上，市區都搭捷運。抵達太晚就把第一天減半。",
+  "default": 5,
+  "library": {
+   "t1": {
+    "title": "抵達，四面佛與第一晚按摩",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "下午",
+      "t": "機場快線或叫車進市區",
+      "d": "素萬那普搭機場快線約 26 分鐘到 Phaya Thai。"
+     },
+     {
+      "w": "傍晚",
+      "t": "四面佛與暹羅商圈",
+      "d": "順時針拜四面，附近全是冷氣商場。"
+     },
+     {
+      "w": "晚上",
+      "t": "按摩",
+      "d": "腳底按摩一小時約 250–400 泰銖，店門口有價目表。"
+     }
+    ]
+   },
+   "t2": {
+    "title": "大皇宮、臥佛寺、鄭王廟",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "大皇宮與玉佛寺",
+      "d": "8:30 開門就進，門票 500 泰銖。不能穿短褲和無袖。"
+     },
+     {
+      "w": "中午",
+      "t": "臥佛寺",
+      "d": "門票約 300 泰銖，46 公尺長的金色臥佛。"
+     },
+     {
+      "w": "下午",
+      "t": "搭渡船到鄭王廟",
+      "d": "船票只要幾泰銖，租泰服拍照的都在這裡。"
+     },
+     {
+      "w": "傍晚",
+      "t": "對岸看夕陽",
+      "d": "河邊咖啡店看鄭王廟點燈。"
+     }
+    ],
+    "city": true
+   },
+   "t3": {
+    "title": "鐵道市場與水上市場",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "美功鐵道市場",
+      "d": "跟一日團最省事，約 400–800 泰銖。火車來時攤販收棚子。"
+     },
+     {
+      "w": "中午",
+      "t": "丹嫩莎朵水上市場",
+      "d": "船資先講好，攤販價可以對半殺。"
+     },
+     {
+      "w": "下午",
+      "t": "回曼谷",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "喬德夜市或河濱夜市",
+      "d": "海鮮和火山排骨。"
+     }
+    ],
+    "city": true
+   },
+   "t4": {
+    "title": "暹羅、金湯普森與倫披尼公園",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "金湯普森博物館",
+      "d": "泰絲大王的柚木老屋，只能跟導覽參觀。"
+     },
+     {
+      "w": "中午",
+      "t": "Siam 商圈美食街",
+      "d": "MBK 或 Siam Paragon 樓下。"
+     },
+     {
+      "w": "下午",
+      "t": "倫披尼公園",
+      "d": "看大蜥蜴散步，不要餵也不要靠近。"
+     },
+     {
+      "w": "晚上",
+      "t": "高空酒吧",
+      "d": "不能穿拖鞋和短褲，低消先查。"
+     }
+    ],
+    "city": true
+   },
+   "t5": {
+    "title": "洽圖恰週末市集",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "洽圖恰市集",
+      "d": "只有週六、週日開。平日改去隔壁的 Or Tor Kor 市場吃水果。"
+     },
+     {
+      "w": "下午",
+      "t": "Ari 咖啡店區",
+      "d": "BTS Ari 站，當地上班族愛去的巷子。"
+     },
+     {
+      "w": "晚上",
+      "t": "早點回去整理戰利品",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "t6": {
+    "title": "水門寺大佛、石龍軍路與中國城",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "水門寺",
+      "d": "69 公尺高的金色大佛和綠色玻璃塔，免費。"
+     },
+     {
+      "w": "下午",
+      "t": "Talat Noi 與宋旺路",
+      "d": "老倉庫改的咖啡店和街頭塗鴉。"
+     },
+     {
+      "w": "傍晚",
+      "t": "ICONSIAM",
+      "d": "室內水上市場，搭免費接駁船過河。"
+     },
+     {
+      "w": "晚上",
+      "t": "耀華力路中國城",
+      "d": "6 點後路邊攤才擺出來，必比登最密集。"
+     }
+    ],
+    "city": true
+   },
+   "ay": {
+    "title": "大城遺跡",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "火車到大城",
+      "d": "約 1.5 小時，普通車約 20 泰銖。"
+     },
+     {
+      "w": "上午",
+      "t": "瑪哈泰寺的樹中佛頭",
+      "d": "拍照要蹲下，頭不能高過佛頭。"
+     },
+     {
+      "w": "下午",
+      "t": "柴瓦塔那蘭寺",
+      "d": "河邊的高棉式塔群，黃昏最美。"
+     },
+     {
+      "w": "晚上",
+      "t": "回曼谷",
+      "d": "也可以搭嘟嘟車包半天，約 500–800 泰銖。"
+     }
+    ],
+    "city": true
+   },
+   "pt1": {
+    "title": "到芭達雅",
+    "stay": "芭達雅",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "東站搭巴士",
+      "d": "約 2 到 2.5 小時，約 130–170 泰銖。"
+     },
+     {
+      "w": "下午",
+      "t": "真理寺",
+      "d": "全木雕的海邊聖殿，約 500 泰銖。"
+     },
+     {
+      "w": "晚上",
+      "t": "海鮮",
+      "d": ""
+     }
+    ]
+   },
+   "pt2": {
+    "title": "格蘭島跳島",
+    "stay": "芭達雅",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "渡輪到格蘭島",
+      "d": "約 45 分鐘，30 泰銖。"
+     },
+     {
+      "w": "下午",
+      "t": "沙美海灘",
+      "d": "玩水上摩托車前先拍下車身原有刮痕，避免事後索賠。"
+     },
+     {
+      "w": "晚上",
+      "t": "夜市",
+      "d": ""
+     }
+    ]
+   },
+   "pt3": {
+    "title": "回曼谷",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "海邊早餐",
+      "d": ""
+     },
+     {
+      "w": "中午",
+      "t": "搭巴士回曼谷",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "商場採買",
+      "d": ""
+     }
+    ]
+   },
+   "kc1": {
+    "title": "北碧桂河大橋",
+    "stay": "北碧",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "小巴或火車到北碧",
+      "d": "約 2.5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "桂河大橋與死亡鐵路博物館",
+      "d": "二戰戰俘修的鐵路。"
+     },
+     {
+      "w": "晚上",
+      "t": "住河上木筏屋",
+      "d": "蚊子多，防蚊液必備。"
+     }
+    ]
+   },
+   "kc2": {
+    "title": "愛侶灣七層瀑布，回曼谷",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "愛侶灣瀑布",
+      "d": "外國人約 300 泰銖，帶泳衣。第四層以下最好走。"
+     },
+     {
+      "w": "下午",
+      "t": "回曼谷",
+      "d": "約 3.5 小時。"
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "ky1": {
+    "title": "考艾國家公園",
+    "stay": "考艾",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "包車到考艾",
+      "d": "約 2.5 到 3 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "國家公園與瀑布",
+      "d": "外國人約 400 泰銖，可能看到野生大象，保持距離。"
+     },
+     {
+      "w": "晚上",
+      "t": "農場餐廳",
+      "d": ""
+     }
+    ]
+   },
+   "ky2": {
+    "title": "考艾咖啡店，回曼谷",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "山景咖啡店",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "回曼谷",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "cm1": {
+    "title": "飛到清邁",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "飛清邁",
+      "d": "約 1 小時 15 分。"
+     },
+     {
+      "w": "下午",
+      "t": "古城寺廟",
+      "d": "契迪龍寺、帕辛寺走路就到。"
+     },
+     {
+      "w": "晚上",
+      "t": "夜市",
+      "d": "週六、週日有大型步行街。"
+     }
+    ]
+   },
+   "cm2": {
+    "title": "素帖山雙龍寺",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "素帖山",
+      "d": "共乘紅色雙條車上山。"
+     },
+     {
+      "w": "下午",
+      "t": "尼曼路咖啡店",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "泰北菜",
+      "d": "吃咖哩麵 khao soi。"
+     }
+    ]
+   },
+   "cm3": {
+    "title": "大象保育園或料理課",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "大象保育園",
+      "d": "選不騎象、不表演的園區。"
+     },
+     {
+      "w": "下午",
+      "t": "回市區按摩",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "塔佩門散步",
+      "d": ""
+     }
+    ]
+   },
+   "cm4": {
+    "title": "飛回曼谷",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "瓦洛洛市場買泰北香腸以外的伴手禮",
+      "d": "肉類不能帶回台灣。"
+     },
+     {
+      "w": "下午",
+      "t": "飛回曼谷",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "tz": {
+    "title": "最後採買，去機場",
+    "stay": "曼谷",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "Big C 或 Gourmet Market",
+      "d": "泡麵選沒有肉塊的，手標茶、果乾一次買齊。"
+     },
+     {
+      "w": "中午",
+      "t": "最後一份芒果糯米",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "去機場",
+      "d": "尖峰會塞，抓 1.5 到 2 小時。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "市區快閃",
+    "days": [
+     "t1",
+     "t2",
+     "tz"
+    ]
+   },
+   "4": {
+    "t": "加水上市場",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "tz"
+    ]
+   },
+   "5": {
+    "t": "第一次來最剛好",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "tz"
+    ]
+   },
+   "6": {
+    "t": "加中國城",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "tz"
+    ]
+   },
+   "7": {
+    "t": "一週，加大城",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "tz"
+    ]
+   },
+   "8": {
+    "t": "曼谷加芭達雅",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "pt1",
+     "pt2",
+     "pt3",
+     "tz"
+    ]
+   },
+   "9": {
+    "t": "芭達雅加中國城",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "pt1",
+     "pt2",
+     "pt3",
+     "tz"
+    ]
+   },
+   "10": {
+    "t": "再加大城",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "tz"
+    ]
+   },
+   "11": {
+    "t": "再加週末市集",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "tz"
+    ]
+   },
+   "12": {
+    "t": "加北碧瀑布",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "tz"
+    ]
+   },
+   "13": {
+    "t": "北碧加週末市集",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "tz"
+    ]
+   },
+   "14": {
+    "t": "兩週，山海都去",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "ky1",
+     "ky2",
+     "tz"
+    ]
+   },
+   "15": {
+    "t": "山海加週末市集",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "ky1",
+     "ky2",
+     "tz"
+    ]
+   },
+   "16": {
+    "t": "加清邁",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "cm4",
+     "tz"
+    ]
+   },
+   "17": {
+    "t": "清邁加週末市集",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t5",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "cm4",
+     "tz"
+    ]
+   },
+   "18": {
+    "t": "曼谷、清邁、考艾完整版",
+    "days": [
+     "t1",
+     "t2",
+     "t3",
+     "t4",
+     "t6",
+     "ay",
+     "pt1",
+     "pt2",
+     "pt3",
+     "kc1",
+     "kc2",
+     "ky1",
+     "ky2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "cm4",
+     "tz"
+    ]
+   }
+  },
+  "tips": [
+   "洽圖恰只有週末開，把那天對到星期六或日。",
+   "大皇宮遇到王室活動會臨時關閉，前一天查官網。",
+   "4 月 13 到 15 日潑水節整個市區都會濕，貴重物品收好。",
+   "芭達雅和北碧之間沒有直達車，回曼谷轉車最順。",
+   "最後一天住在機場快線旁邊最安心。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣護照免簽，但 2026 年 9 月 15 日起從 60 天縮短成 30 天。",
+  "entry": [
+   {
+    "t": "免簽 30 天",
+    "d": "護照效期六個月以上，準備 30 天內離境的機票和住宿證明。移民官可能抽查現金，每人 2 萬泰銖或等值外幣。"
+   },
+   {
+    "t": "抵達前 72 小時內填 TDAC",
+    "d": "泰國數位入境卡，免費，每個人都要填。要你付錢的都是假網站。",
+    "url": "https://tdac.immigration.go.th/",
+    "link": "TDAC 官網"
+   },
+   {
+    "t": "登錄出國資訊",
+    "d": "出發前看旅遊警示並登錄行程，發生事情時較容易聯絡上你。",
+    "url": "https://www.boca.gov.tw/",
+    "link": "領事事務局"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到曼谷",
+    "rows": [
+     [
+      "直飛",
+      "約 3 小時 40 分",
+      "桃園、台中、高雄都有航班"
+     ],
+     [
+      "素萬那普 BKK",
+      "多數傳統航空",
+      "東邊約 30 公里"
+     ],
+     [
+      "廊曼 DMK",
+      "多數廉航",
+      "北邊約 25 公里"
+     ]
+    ]
+   },
+   {
+    "t": "機場到市區",
+    "rows": [
+     [
+      "BKK 機場快線",
+      "約 15–45 泰銖",
+      "26 分到 Phaya Thai"
+     ],
+     [
+      "BKK 計程車",
+      "約 300–450 泰銖",
+      "40–80 分，另加 50 泰銖和過路費"
+     ],
+     [
+      "DMK 紅線電車",
+      "約 20–40 泰銖",
+      "約 20 分到 Bang Sue"
+     ],
+     [
+      "DMK A1、A2 巴士",
+      "約 30 泰銖",
+      "到 Mo Chit"
+     ]
+    ]
+   },
+   {
+    "t": "市區移動",
+    "rows": [
+     [
+      "BTS、MRT",
+      "約 17–65 泰銖",
+      "06:00–24:00"
+     ],
+     [
+      "昭披耶河船",
+      "約 15–40 泰銖",
+      "橘旗船最划算"
+     ],
+     [
+      "Grab 短程",
+      "約 80–200 泰銖",
+      "尖峰會貴"
+     ],
+     [
+      "嘟嘟車",
+      "先講價",
+      "短程約 100 泰銖以上"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "MRT 可以直接用感應信用卡進站，BTS 買單程票或 Rabbit 卡。跨河搭船最快也最好玩。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "TDAC 的 QR code",
+   "回程機票與住宿證明",
+   "泰銖或美金、台幣現金",
+   "感應信用卡",
+   "eSIM",
+   "Grab App",
+   "長褲或長裙（寺廟）",
+   "薄外套（冷氣）",
+   "防曬、帽子",
+   "防蚊液",
+   "折疊傘",
+   "腸胃藥與個人處方藥",
+   "旅遊平安險"
+  ],
+  "phraseNote": "觀光區英文可以通。男生句尾加 krap，女生加 ka 會更有禮貌。中文諧音只供參考，手機沒有泰語音時把字給店家看。",
+  "phrases": [
+   [
+    "你好",
+    "สวัสดี",
+    "薩瓦滴"
+   ],
+   [
+    "謝謝",
+    "ขอบคุณ",
+    "扣坤"
+   ],
+   [
+    "多少錢？",
+    "เท่าไหร่",
+    "陶賴"
+   ],
+   [
+    "便宜一點",
+    "ลดหน่อยได้ไหม",
+    "洛諾一代埋"
+   ],
+   [
+    "不要辣",
+    "ไม่เผ็ด",
+    "埋沛"
+   ],
+   [
+    "不要香菜",
+    "ไม่ใส่ผักชี",
+    "埋賽帕其"
+   ],
+   [
+    "好吃",
+    "อร่อย",
+    "阿洛一"
+   ],
+   [
+    "廁所在哪？",
+    "ห้องน้ำอยู่ที่ไหน",
+    "哄南有替奈"
+   ],
+   [
+    "輕一點（按摩）",
+    "เบาๆ",
+    "包包"
+   ],
+   [
+    "救命",
+    "ช่วยด้วย",
+    "除推"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警",
+    "n": "191"
+   },
+   {
+    "t": "觀光警察（英文）",
+    "n": "1155",
+    "d": "被騙、遺失物品都可以打"
+   },
+   {
+    "t": "救護車",
+    "n": "1669"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "比台灣慢 1 小時"
+   ],
+   [
+    "電壓插座",
+    "220V，多數插座可用台灣兩腳扁插頭"
+   ],
+   [
+    "飲水",
+    "不要生飲"
+   ],
+   [
+    "付款",
+    "夜市和必比登小店用現金，商場可刷卡"
+   ],
+   [
+    "小費",
+    "按摩 50–100 泰銖，餐廳含服務費就不用"
+   ],
+   [
+    "語言",
+    "泰文，觀光區英文可通"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "曼谷米其林 2027 名單與價格",
+   "https://www.visitthailandtoday.com/guides/michelin-restaurants-bangkok"
+  ],
+  [
+   "米其林 2027 泰國公布新聞",
+   "https://www.nationthailand.com/life/food/40073339"
+  ],
+  [
+   "免簽縮短為 30 天",
+   "https://discovered.tw/news/thailand-entry-requirements-2026"
+  ],
+  [
+   "入境現金與 TDAC",
+   "https://the-frequent-traveler.com.tw/thailand-visa-free-30-days-cash-requirement-2026/"
+  ],
+  [
+   "大皇宮票價",
+   "https://www.moneyhero.com.hk/zh/travel-insurance/blog/bangkok-travel-guide"
+  ],
+  [
+   "機場快線",
+   "https://www.funliday.com/posts/2026-bangkok-5daystrip-schedule/"
+  ],
+  [
+   "曼谷氣候平均值",
+   "https://en.wikipedia.org/wiki/Bangkok"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "arun",
+   "t": "鄭王廟",
+   "view": "play"
+  },
+  {
+   "photo": "padthai",
+   "t": "炒河粉",
+   "view": "eat"
+  },
+  {
+   "photo": "palace",
+   "t": "大皇宮",
+   "view": "play"
+  },
+  {
+   "photo": "mango",
+   "t": "芒果糯米",
+   "view": "eat"
+  },
+  {
+   "photo": "rail",
+   "t": "鐵道市場",
+   "view": "play"
+  },
+  {
+   "photo": "paknam",
+   "t": "水門寺",
+   "view": "play"
+  },
+  {
+   "photo": "ayut",
+   "t": "大城",
+   "view": "play"
+  },
+  {
+   "photo": "kolan",
+   "t": "格蘭島",
+   "view": "play"
+  }
+ ],
+ "photos": {
+  "palace": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/500px-0005574_-_Wat_Phra_Kaew_006.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:0005574_-_Wat_Phra_Kaew_006.jpg",
+   "by": "Preecha.MJ",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/0005574_-_Wat_Phra_Kaew_006.jpg/960px-0005574_-_Wat_Phra_Kaew_006.jpg"
+  },
+  "arun": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/500px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+   "by": "Mastertongapollo",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+  },
+  "pho": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/500px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg",
+   "by": "Mastertongapollo",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg/960px-%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9E%E0%B8%B8%E0%B8%97%E0%B8%98%E0%B9%84%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%AA%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%8A%E0%B8%95%E0%B8%B8%E0%B8%9E%E0%B8%99.jpg"
+  },
+  "chatu": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bangkok_-_Jatujak_Market_02.JPG/500px-Bangkok_-_Jatujak_Market_02.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bangkok_-_Jatujak_Market_02.JPG",
+   "by": "Azreey",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bangkok_-_Jatujak_Market_02.JPG/960px-Bangkok_-_Jatujak_Market_02.JPG"
+  },
+  "float": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Understanding_the_%22floating_market%22_(15801439261).jpg/500px-Understanding_the_%22floating_market%22_(15801439261).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Understanding_the_%22floating_market%22_(15801439261).jpg",
+   "by": "Roberto Faccenda",
+   "lic": "CC BY-SA 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Understanding_the_%22floating_market%22_(15801439261).jpg/960px-Understanding_the_%22floating_market%22_(15801439261).jpg"
+  },
+  "rail": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Talad_Rom_Hoop_(II).jpg/500px-Talad_Rom_Hoop_(II).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Talad_Rom_Hoop_(II).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Talad_Rom_Hoop_(II).jpg/960px-Talad_Rom_Hoop_(II).jpg"
+  },
+  "paknam": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg/500px-(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg",
+   "by": "กสิณธร ราชโอรส",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg/960px-(2023)_%E0%B8%84%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%94%E0%B9%88%E0%B8%B2%E0%B8%99_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_(2).jpg"
+  },
+  "erawan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Erawan_statue_restored.jpg/500px-Erawan_statue_restored.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erawan_statue_restored.jpg",
+   "by": "Lerdsuwa",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Erawan_statue_restored.jpg/960px-Erawan_statue_restored.jpg"
+  },
+  "marble": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wat_Benjamabophit1.jpg/500px-Wat_Benjamabophit1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Benjamabophit1.jpg",
+   "by": "Kriengsak Jirasirirojanakorn",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Wat_Benjamabophit1.jpg/960px-Wat_Benjamabophit1.jpg"
+  },
+  "ayut": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wat_Chaiwatthanaram_by_drone.jpg/500px-Wat_Chaiwatthanaram_by_drone.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Chaiwatthanaram_by_drone.jpg",
+   "by": "Average trinmo",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Wat_Chaiwatthanaram_by_drone.jpg/960px-Wat_Chaiwatthanaram_by_drone.jpg"
+  },
+  "khaoyai": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Haew_Suwat_Waterfall_Khao-Yai02.jpg/500px-Haew_Suwat_Waterfall_Khao-Yai02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Haew_Suwat_Waterfall_Khao-Yai02.jpg",
+   "by": "Nawit science",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Haew_Suwat_Waterfall_Khao-Yai02.jpg/960px-Haew_Suwat_Waterfall_Khao-Yai02.jpg"
+  },
+  "falls": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Erawan_Waterfall,_Kanchanaburi_Province,_Thailand_-_June_2004.jpg/500px-Erawan_Waterfall,_Kanchanaburi_Province,_Thailand_-_June_2004.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Erawan_Waterfall,_Kanchanaburi_Province,_Thailand_-_June_2004.jpg",
+   "by": "Diliff",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Erawan_Waterfall,_Kanchanaburi_Province,_Thailand_-_June_2004.jpg/960px-Erawan_Waterfall,_Kanchanaburi_Province,_Thailand_-_June_2004.jpg"
+  },
+  "truth": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/500px-Santuaryoftruth2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Santuaryoftruth2.jpg",
+   "by": "Marlinjuice",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Santuaryoftruth2.jpg/960px-Santuaryoftruth2.jpg"
+  },
+  "kolan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg/500px-Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg",
+   "by": "Don Ramey Logan",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg/960px-Koh_Larn_Island_from_the_Bird_and_Bees_resort_by_Don_Ramey_Logan.jpg"
+  },
+  "jim": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg/500px-Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg",
+   "by": "Don Ramey Logan",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg/960px-Main_House_of_Jim_Thompson_photo_Don_Ramey_Logan.jpg"
+  },
+  "padthai": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/500px-Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Phat_Thai_kung_Chang_Khien_street_stall.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/960px-Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+  },
+  "tomyum": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tom_yam_kung_maenam.jpg/500px-Tom_yam_kung_maenam.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tom_yam_kung_maenam.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tom_yam_kung_maenam.jpg/960px-Tom_yam_kung_maenam.jpg"
+  },
+  "mango": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_(3859549574).jpg/500px-Mango_sticy_rice_(3859549574).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg",
+   "by": "Dennis Wong",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_(3859549574).jpg/960px-Mango_sticy_rice_(3859549574).jpg"
+  },
+  "boat": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Boat_noodles.jpg/500px-Boat_noodles.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boat_noodles.jpg",
+   "by": "Alpha",
+   "lic": "CC BY-SA 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Boat_noodles.jpg/960px-Boat_noodles.jpg"
+  },
+  "kamoo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Khao_kha_mu_thailand.jpg/500px-Khao_kha_mu_thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khao_kha_mu_thailand.jpg",
+   "by": "Amin",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Khao_kha_mu_thailand.jpg/960px-Khao_kha_mu_thailand.jpg"
+  },
+  "tea": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cha_yen.JPG/500px-Cha_yen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cha_yen.JPG/960px-Cha_yen.JPG"
+  },
+  "somtam": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2013_Tam_Lao.jpg/500px-2013_Tam_Lao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2013_Tam_Lao.jpg/960px-2013_Tam_Lao.jpg"
+  },
+  "krapao": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg/500px-Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg",
+   "by": "Iudexvivorum",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg/960px-Basil_fried_crispy_pork_with_rice_-_Chiang_Mai_-_2017-07-11_(002).jpg"
+  },
+  "curry": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Thai_green_chicken_curry_and_roti.jpg/500px-Thai_green_chicken_curry_and_roti.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_green_chicken_curry_and_roti.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Thai_green_chicken_curry_and_roti.jpg/960px-Thai_green_chicken_curry_and_roti.jpg"
+  },
+  "silk": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg/500px-Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg",
+   "by": "JJ Harrison",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg/960px-Thai_Silk_Cloth_-_Ban_Tha_Sawang.jpg"
+  },
+  "tiger": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tigerbalm.jpg/500px-Tigerbalm.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tigerbalm.jpg",
+   "by": "Steffen Buus Kristensen",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Tigerbalm.jpg/960px-Tigerbalm.jpg"
+  },
+  "lumphini": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/500px-Aerial_view_of_Lumphini_Park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Lumphini_Park.jpg",
+   "by": "Terence Ong",
+   "lic": "CC BY 2.5",
+   "licUrl": "https://creativecommons.org/licenses/by/2.5",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Aerial_view_of_Lumphini_Park.jpg/960px-Aerial_view_of_Lumphini_Park.jpg"
+  },
+  "natmus": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Siwamok_Phiman_Hall_at_Noon.jpg/500px-Siwamok_Phiman_Hall_at_Noon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Siwamok_Phiman_Hall_at_Noon.jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Siwamok_Phiman_Hall_at_Noon.jpg/960px-Siwamok_Phiman_Hall_at_Noon.jpg"
+  },
+  "asiatique": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Asiatique_(II).jpg/500px-Asiatique_(II).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Asiatique_(II).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Asiatique_(II).jpg/960px-Asiatique_(II).jpg"
+  }
+ }
+}

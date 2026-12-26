@@ -206,9 +206,10 @@ function draw(top) {
   if (top) scrollTo(0, 0);
   addTwd(); fillNow(); fx();
 }
-addEventListener('hashchange', () => { if (location.hash === '#main') return; month = cityMonth(); draw(true) });
+addEventListener('hashchange', () => { if (location.hash === '#main') return; if (!C) return location.hash.length > 1 && V[location.hash.slice(1)] && location.reload(); month = cityMonth(); draw(true) });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!e.target.closest('#cities')) $('#cities').open = false;
+  if (b?.dataset.land) { land = b.dataset.land; world(); [...document.querySelectorAll('[data-land]')].find(x => x.dataset.land === land)?.focus({ preventScroll: true }); return }
   if (!b) return; const d = b.dataset;
   if (d.n) { planN = +d.n; store.set('plan-' + C.id, planN); const y = scrollY; draw(); scrollTo(0, y); $(`[data-n="${planN}"]`).focus({ preventScroll: true }) }
   else if (b.id === 'openall') { const a = [...document.querySelectorAll('.plan details')], o = a.some(x => !x.open); a.forEach(x => x.open = o); b.textContent = o ? '全部收合' : '全部展開' }
@@ -236,23 +237,33 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => { if (e.target.id === 'startd') { startD = e.target.value; store.set('start-' + C.id, startD); const y = scrollY; draw(); scrollTo(0, y); return } const p = e.target.dataset?.pack; if (p) { const k = 'pack-' + C.id, o = store.get(k, {}); o[p] = e.target.checked; store.set(k, o) } });
 
+/* 選國家的首頁：一個國家一棟房子，一扇窗是一個城市 */
+let land = '全部';
+function world() {
+  const L = cities.countries.filter(c => c.cities.some(x => x.ready)), n = L.flatMap(c => c.cities.filter(x => x.ready)).length;
+  if (!L.some(c => c.name === land)) land = '全部';
+  main.innerHTML = `<div class="wrap world"><h1>你想去哪個國家？</h1><p>${L.length} 個國家、${n} 個城市。先選國家，再推開一扇窗。</p>
+    <div class="chips lands">${['全部', ...L.map(c => c.name)].map(v => { const i = cities.countries.findIndex(c => c.name === v); return `<button type="button" class="${i < 0 ? '' : 'c' + i % 7}" data-land="${esc(v)}" aria-pressed="${v === land}">${esc(v)}</button>` }).join('')}</div>
+    ${L.filter(c => land === '全部' || c.name === land).map(c => `<section class="land c${cities.countries.indexOf(c) % 7}"><h2>${esc(c.name)}</h2><div class="wins">${c.cities.filter(x => x.ready).map(x => `<a href="?city=${esc(x.id)}#home" style="--shutter:${esc(x.shutter)}"><div class="win"><i></i><svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(CITY_SCENE[x.id] || {}).play || SCENE.play}</svg><i></i></div><span>${esc(x.name)}<small>${esc(x.desc || '')}</small></span></a>`).join('')}</div></section>`).join('')}</div>`;
+}
 /* 首頁最下方：其他城市 */
 function others() {
   const a = cities.countries.flatMap(c => c.cities.filter(x => x.ready && x.id !== C.id).map(x => ({ ...x, country: c.name })));
-  return a.length ? sec('換個地方', `<div class="links">${a.map(x => `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small>${esc(x.country)}${x.desc ? '，' + esc(x.desc) : ''}</small></a>`).join('')}</div>`) : '';
+  return a.length ? sec('換個地方', `<div class="links">${a.map(x => `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small>${esc(x.country)}${x.desc ? '，' + esc(x.desc) : ''}</small></a>`).join('')}</div><a class="more" href="?">回到選國家</a>`) : '';
 }
 const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json() });
 (async () => {
   try {
     cities = await json('data/cities.json');
     const all = cities.countries.flatMap(c => c.cities), want = new URLSearchParams(location.search).get('city');
+    $('#citylist').innerHTML = cities.countries.map((c, i) => `<h3 class="c${i % 7}">${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('') + '<a class="all" href="?">看所有國家</a>';
+    if (!all.some(c => c.id === want && c.ready) && ['', '#', '#home', '#main'].includes(location.hash)) { $('#cityname').textContent = '選城市'; $('.savedlink').hidden = true; $('#tabs').hidden = true; $('#foot').innerHTML = '<p>選好城市後，天氣、美食、景點、行程和行前準備都在裡面。</p>'; return world() }
     const id = (all.find(c => c.id === want && c.ready) || all.find(c => c.id === cities.default)).id;
     C = await json(`data/${id}.json`);
     saved = store.get('saved-' + id, {}); month = cityMonth(); rate = C.currency.fallbackPerTWD;
     planN = store.get('plan-' + id, 0); if (!C.plan.options[planN]) planN = C.plan.default; startD = store.get('start-' + id, ''); spotId = store.get('spot-' + id, ''); dressUp(C.art);
     for (const k in C.theme) document.documentElement.style.setProperty('--' + k, C.theme[k]);
     document.title = `${C.name}｜推窗旅行`; $('#cityname').textContent = C.name;
-    $('#citylist').innerHTML = cities.countries.map((c, i) => `<h3 class="c${i % 6}">${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('');
     $('#foot').innerHTML = `<p>資料查證日 ${esc(C.checked)}。票價、時間與規定會變，出發前請再確認一次。<a href="#credits">照片來源與授權</a></p><p id="fxfoot"></p><ul>${C.sources.map(s => `<li>${out(s[1], s[0])}</li>`).join('')}</ul>`;
     draw(); showRate(); loadRate();
   } catch (e) {

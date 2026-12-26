@@ -1,0 +1,2572 @@
+{
+ "id": "penang",
+ "name": "檳城",
+ "local": "Pulau Pinang",
+ "country": "馬來西亞",
+ "intro": "老街轉角是壁畫，騎樓下是炒粿條。華人、馬來人、印度人和娘惹文化擠在一座島上，中文還到處都通。",
+ "checked": "2026-12-26",
+ "lat": 5.41,
+ "lon": 100.33,
+ "tz": "Asia/Kuala_Lumpur",
+ "lang": "ms",
+ "speech": "ms-MY",
+ "theme": {
+  "wall": "#a6dcc0",
+  "shutter": "#27407f",
+  "accent": "#b8371f",
+  "eave": "#c26a3d",
+  "eave2": "#87421f",
+  "panel": "light-dark(#e8f6ee,#1f302a)"
+ },
+ "art": "penang",
+ "currency": {
+  "code": "MYR",
+  "name": "令吉",
+  "unit": "令吉",
+  "scale": 1,
+  "fallbackPerTWD": 0.128,
+  "amounts": [
+   10,
+   20,
+   50,
+   100,
+   500
+  ]
+ },
+ "weather": {
+  "note": "全年 24 到 33 度，沒有冬天。雨多半是午後一陣，9 到 11 月最多。室內冷氣很強，帶薄外套。",
+  "best": "雨最少的是 12 月到 2 月。想吃榴槤選 6 到 8 月。",
+  "spots": [
+   {
+    "id": "pg",
+    "name": "檳城",
+    "lat": 5.41,
+    "lon": 100.33,
+    "months": [
+     {
+      "hi": 31.9,
+      "lo": 24.6,
+      "rain": 80,
+      "days": 7,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "雨少，最舒服的月份之一。大寶森節多在 1 月底到 2 月初。"
+     },
+     {
+      "hi": 32.4,
+      "lo": 24.7,
+      "rain": 86,
+      "days": 6,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "雨最少。農曆年極樂寺會點上萬盞燈。"
+     },
+     {
+      "hi": 32.6,
+      "lo": 25.0,
+      "rain": 146,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雨開始變多，天氣熱。"
+     },
+     {
+      "hi": 32.3,
+      "lo": 25.2,
+      "rain": 188,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雷雨多，出門帶傘。"
+     },
+     {
+      "hi": 32.1,
+      "lo": 25.3,
+      "rain": 229,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多。榴槤季差不多從這時候開始。"
+     },
+     {
+      "hi": 32.0,
+      "lo": 25.2,
+      "rain": 164,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "榴槤盛產，浮羅山背的榴槤園最熱鬧。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 24.9,
+      "rain": 190,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "喬治市藝術節多半在 7 月，8 月初也有活動。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 24.7,
+      "rain": 246,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨變多，榴槤季接近尾聲。"
+     },
+     {
+      "hi": 31.1,
+      "lo": 24.4,
+      "rain": 316,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨很多，行程排室內老宅。"
+     },
+     {
+      "hi": 31.0,
+      "lo": 24.3,
+      "rain": 337,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "全年雨最多的月份，把海灘換成博物館。"
+     },
+     {
+      "hi": 31.1,
+      "lo": 24.4,
+      "rain": 233,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "還有雨，月底轉好。"
+     },
+     {
+      "hi": 31.3,
+      "lo": 24.5,
+      "rain": 117,
+      "days": 11,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨變少，聖誕和學校假期人多。"
+     }
+    ]
+   },
+   {
+    "id": "lk",
+    "name": "蘭卡威",
+    "lat": 6.35,
+    "lon": 99.8,
+    "months": [
+     {
+      "hi": 31.9,
+      "lo": 24.6,
+      "rain": 80,
+      "days": 7,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "雨少，最舒服的月份之一。大寶森節多在 1 月底到 2 月初。"
+     },
+     {
+      "hi": 32.4,
+      "lo": 24.7,
+      "rain": 86,
+      "days": 6,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "雨最少。農曆年極樂寺會點上萬盞燈。"
+     },
+     {
+      "hi": 32.6,
+      "lo": 25.0,
+      "rain": 146,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雨開始變多，天氣熱。"
+     },
+     {
+      "hi": 32.3,
+      "lo": 25.2,
+      "rain": 188,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雷雨多，出門帶傘。"
+     },
+     {
+      "hi": 32.1,
+      "lo": 25.3,
+      "rain": 229,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多。榴槤季差不多從這時候開始。"
+     },
+     {
+      "hi": 32.0,
+      "lo": 25.2,
+      "rain": 164,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "榴槤盛產，浮羅山背的榴槤園最熱鬧。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 24.9,
+      "rain": 190,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "喬治市藝術節多半在 7 月，8 月初也有活動。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 24.7,
+      "rain": 246,
+      "days": 13,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨變多，榴槤季接近尾聲。"
+     },
+     {
+      "hi": 31.1,
+      "lo": 24.4,
+      "rain": 316,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨很多，行程排室內老宅。"
+     },
+     {
+      "hi": 31.0,
+      "lo": 24.3,
+      "rain": 337,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "全年雨最多的月份，把海灘換成博物館。"
+     },
+     {
+      "hi": 31.1,
+      "lo": 24.4,
+      "rain": 233,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "還有雨，月底轉好。"
+     },
+     {
+      "hi": 31.3,
+      "lo": 24.5,
+      "rain": 117,
+      "days": 11,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨變少，聖誕和學校假期人多。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雷雨雲",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},9"
+   },
+   {
+    "name": "MET Malaysia",
+    "desc": "馬來西亞氣象局，官方警報",
+    "url": "https://www.met.gov.my/"
+   }
+  ]
+ },
+ "food": {
+  "note": "小販美食是檳城的靈魂，一份不大，可以連吃好幾攤。米其林和必比登另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "炒粿條",
+    "local": "Char Koay Teow",
+    "desc": "大火快炒的扁米粉，放蝦、血蛤、臘腸和豆芽，要有焦香才對。不吃血蛤先說。",
+    "photo": "ckt"
+   },
+   {
+    "name": "亞參叻沙",
+    "local": "Asam Laksa",
+    "desc": "魚肉和羅望子熬的酸辣湯，粗米粉，撒薄荷和黑蝦膏。",
+    "photo": "laksa"
+   },
+   {
+    "name": "福建麵",
+    "local": "Hokkien Mee",
+    "desc": "檳城的福建麵是蝦湯麵，和吉隆坡的黑色炒麵完全不同。",
+    "photo": "mee"
+   },
+   {
+    "name": "煎蕊",
+    "local": "Cendol",
+    "desc": "班蘭綠粉條、紅豆、椰奶和椰糖碎冰。",
+    "photo": "cendol"
+   },
+   {
+    "name": "扁擔飯",
+    "local": "Nasi Kandar",
+    "desc": "印度穆斯林的自助飯，老闆會幫你把各種咖哩淋在一起。",
+    "photo": "kandar"
+   },
+   {
+    "name": "咖哩麵",
+    "local": "Curry Mee",
+    "desc": "白色椰奶湯，自己加辣醬，有豬血和魷魚。",
+    "photo": "curry"
+   },
+   {
+    "name": "薄餅",
+    "local": "Popiah",
+    "desc": "就是潤餅，檳城版會淋醬汁，吃起來濕濕的。",
+    "photo": "popiah",
+    "sample": true
+   },
+   {
+    "name": "曼煎粿",
+    "local": "Apam Balik",
+    "desc": "花生、玉米和糖包在厚鬆餅裡，也有薄脆版。",
+    "photo": "apam"
+   },
+   {
+    "name": "榴槤",
+    "local": "Durian",
+    "desc": "貓山王和黑刺最貴。吃完不要馬上喝酒，飯店多半禁止帶進房間。",
+    "photo": "durian",
+    "sample": true
+   }
+  ],
+  "places": [
+   {
+    "id": "p-teochew",
+    "name": "檳榔路馳名潮州煎蕊",
+    "addr": "檳榔路，27–29 Lebuh Keng Kwee",
+    "dish": "煎蕊",
+    "price": "約 4–6 令吉",
+    "desc": "1936 年的老攤，站在路邊喝完就走。",
+    "photo": "cendol",
+    "sample": true,
+    "map": "Penang Road Famous Teochew Chendul"
+   },
+   {
+    "id": "p-line",
+    "name": "Line Clear",
+    "addr": "檳榔路 177 號旁的巷子",
+    "dish": "扁擔飯",
+    "price": "約 12–25 令吉",
+    "desc": "傍晚後最好吃，點之前先問雞和蝦的價格。",
+    "photo": "kandar",
+    "sample": true,
+    "map": "Line Clear Nasi Kandar"
+   },
+   {
+    "id": "p-hameediyah",
+    "name": "Hameediyah",
+    "addr": "甘榜馬來由，164 Lebuh Campbell",
+    "dish": "扁擔飯、煎蛋餅 murtabak",
+    "desc": "1907 年開業，號稱全馬最老的扁擔飯店，有冷氣座位。",
+    "photo": "kandar",
+    "sample": true,
+    "map": "Hameediyah Restaurant"
+   },
+   {
+    "id": "p-chulia",
+    "name": "牛干冬夜市",
+    "addr": "Lebuh Chulia",
+    "dish": "雲吞麵、咖哩麵、沙嗲",
+    "hours": "約 18:00–23:00",
+    "desc": "走路就到的夜市，坐下要點飲料。",
+    "map": "Chulia Street Night Hawker Stalls"
+   },
+   {
+    "id": "p-newlane",
+    "name": "新街夜市",
+    "addr": "Lorong Baru",
+    "dish": "炒粿角、蠔煎",
+    "hours": "約 17:00–23:00，週三常休",
+    "desc": "當地人比較多，樣式齊全。",
+    "map": "New Lane Hawker Centre"
+   },
+   {
+    "id": "p-gurney",
+    "name": "新關仔角小販中心",
+    "addr": "Gurney Drive",
+    "dish": "囉吔、薄餅、福建麵",
+    "hours": "約 17:00–24:00",
+    "desc": "觀光客多、價錢稍高，但攤位集中，第一次來很方便。",
+    "map": "Gurney Drive Hawker Centre"
+   },
+   {
+    "id": "p-kopi",
+    "name": "多春茶室 Toh Soon",
+    "addr": "Lorong Campbell",
+    "dish": "炭烤麵包、咖啡",
+    "hours": "約 08:00–16:00，週日休",
+    "desc": "用油桶改的炭爐烤麵包，配半熟蛋。",
+    "map": "Toh Soon Cafe"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "2027 年版，2026 年 11 月 4 日公布",
+  "summary": "檳城有 2 家一星和 34 家必比登，大多是路邊攤，一盤十幾令吉就吃得到米其林。",
+  "newLabel": "2027 新進榜",
+  "url": "https://guide.michelin.com/my/en/article/michelin-guide-ceremony/highlights-from-the-michelin-guide-kuala-lumpur-penang-2027-restaurant-selection",
+  "linkText": "看米其林馬來西亞的官方公告",
+  "tag": "星級要先訂位，攤販只收現金或電子錢包。",
+  "stars": [
+   {
+    "id": "ps-gaik",
+    "name": "Auntie Gaik Lean’s Old School Eatery",
+    "dish": "娘惹菜",
+    "addr": "喬治市 1 Lebuh Bishop",
+    "desc": "很家常的娘惹菜拿到一星，咖哩蝦和香料飯最多人點。菜都是分著吃的。",
+    "map": "Auntie Gaik Lean’s Old School Eatery"
+   },
+   {
+    "id": "ps-jardin",
+    "name": "Au Jardin",
+    "dish": "現代歐洲菜套餐",
+    "addr": "喬治市 Hin Bus Depot 旁",
+    "hours": "晚餐",
+    "desc": "在老巴士站藝術園區裡，用本地食材做法式料理。",
+    "map": "Au Jardin Penang"
+   }
+  ],
+  "bib": [
+   {
+    "id": "pb-siam",
+    "name": "Siam Road Char Koay Teow",
+    "cat": "粿條、麵與叻沙",
+    "dish": "炭炒粿條",
+    "map": "Siam Road Char Koay Teow Penang",
+    "addr": "暹羅路",
+    "desc": "老伯炭火炒的名攤，常排一小時以上，一開門就去。",
+    "photo": "ckt",
+    "sample": true
+   },
+   {
+    "id": "pb-ming",
+    "name": "Ming Qin Charcoal Duck Egg Char Koay Teow",
+    "cat": "粿條、麵與叻沙",
+    "dish": "鴨蛋炒粿條",
+    "map": "Ming Qin Charcoal Duck Egg Char Koay Teow Penang"
+   },
+   {
+    "id": "pb-awesome",
+    "name": "Awesome Char Koay Teow",
+    "cat": "粿條、麵與叻沙",
+    "dish": "炒粿條",
+    "map": "Awesome Char Koay Teow Penang"
+   },
+   {
+    "id": "pb-jinkor",
+    "name": "Penang Road Famous Jin Kor Char Kuey Teow",
+    "cat": "粿條、麵與叻沙",
+    "dish": "炒粿條",
+    "map": "Penang Road Famous Jin Kor Char Kuey Teow Penang",
+    "addr": "檳榔路"
+   },
+   {
+    "id": "pb-sister",
+    "name": "Sister Yao’s Char Koay Kak",
+    "cat": "粿條、麵與叻沙",
+    "dish": "炒粿角",
+    "map": "Sister Yao’s Char Koay Kak Penang"
+   },
+   {
+    "id": "pb-lemon",
+    "name": "Lemon Koay Teow Soup",
+    "cat": "粿條、麵與叻沙",
+    "dish": "粿條湯",
+    "map": "Lemon Koay Teow Soup Penang",
+    "isNew": true
+   },
+   {
+    "id": "pb-lumlai",
+    "name": "Lum Lai Duck Meat Koay Teow Th’ng",
+    "cat": "粿條、麵與叻沙",
+    "dish": "鴨肉粿條湯",
+    "map": "Lum Lai Duck Meat Koay Teow Th’ng Penang"
+   },
+   {
+    "id": "pb-super",
+    "name": "Super Star Koay Teow Soup",
+    "cat": "粿條、麵與叻沙",
+    "dish": "粿條湯",
+    "map": "Super Star Koay Teow Soup Penang",
+    "addr": "汕頭街 78 號"
+   },
+   {
+    "id": "pb-bridge",
+    "name": "Bridge Street Prawn Noodle",
+    "cat": "粿條、麵與叻沙",
+    "dish": "蝦麵",
+    "map": "Bridge Street Prawn Noodle Penang",
+    "photo": "mee",
+    "sample": true
+   },
+   {
+    "id": "pb-green",
+    "name": "Green House Prawn Mee & Loh Mee",
+    "cat": "粿條、麵與叻沙",
+    "dish": "蝦麵、滷麵",
+    "map": "Green House Prawn Mee & Loh Mee Penang",
+    "addr": "車水路 223 號",
+    "desc": "蝦麵和滷麵可以混一碗。"
+   },
+   {
+    "id": "pb-hot",
+    "name": "Hot Bowl White Curry Mee",
+    "cat": "粿條、麵與叻沙",
+    "dish": "白咖哩麵",
+    "map": "Hot Bowl White Curry Mee Penang"
+   },
+   {
+    "id": "pb-taman",
+    "name": "Taman Bukit Curry Mee",
+    "cat": "粿條、麵與叻沙",
+    "dish": "咖哩麵",
+    "map": "Taman Bukit Curry Mee Penang",
+    "photo": "curry",
+    "sample": true
+   },
+   {
+    "id": "pb-duck",
+    "name": "Duck Blood Curry Mee",
+    "cat": "粿條、麵與叻沙",
+    "dish": "鴨血咖哩麵",
+    "map": "Duck Blood Curry Mee Penang"
+   },
+   {
+    "id": "pb-proadlaksa",
+    "name": "Penang Road Famous Laksa",
+    "cat": "粿條、麵與叻沙",
+    "dish": "亞參叻沙",
+    "map": "Penang Road Famous Laksa Penang",
+    "addr": "檳榔路，煎蕊店旁"
+   },
+   {
+    "id": "pb-wandao",
+    "name": "Wan Dao Tou Assam Laksa",
+    "cat": "粿條、麵與叻沙",
+    "dish": "亞參叻沙",
+    "map": "Wan Dao Tou Assam Laksa Penang",
+    "addr": "萬腳蘭一帶",
+    "photo": "laksa",
+    "sample": true
+   },
+   {
+    "id": "pb-laksalicious",
+    "name": "Laksalicious",
+    "cat": "粿條、麵與叻沙",
+    "dish": "叻沙",
+    "map": "Laksalicious Penang"
+   },
+   {
+    "id": "pb-myown",
+    "name": "My Own Café",
+    "cat": "粿條、麵與叻沙",
+    "dish": "叻沙與小吃",
+    "map": "My Own Café Penang"
+   },
+   {
+    "id": "pb-bibik",
+    "name": "Bibik’s Kitchen",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹家常菜",
+    "map": "Bibik’s Kitchen Penang"
+   },
+   {
+    "id": "pb-ivy",
+    "name": "Ivy’s Nyonya Cuisine",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹菜",
+    "map": "Ivy’s Nyonya Cuisine Penang"
+   },
+   {
+    "id": "pb-rasa",
+    "name": "Rasa Rasa",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹菜",
+    "map": "Rasa Rasa Penang"
+   },
+   {
+    "id": "pb-sifu",
+    "name": "Sifu",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹菜",
+    "map": "Sifu Penang"
+   },
+   {
+    "id": "pb-winn",
+    "name": "Winn’s Cafe",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹菜",
+    "map": "Winn’s Cafe Penang"
+   },
+   {
+    "id": "pb-moh",
+    "name": "Moh Teng Pheow Nyonya Koay",
+    "cat": "娘惹菜與娘惹糕",
+    "dish": "娘惹糕",
+    "map": "Moh Teng Pheow Nyonya Koay Penang",
+    "addr": "詩布蘭巷",
+    "desc": "坐在工坊旁吃現做的七層糕，下午茶首選。"
+   },
+   {
+    "id": "pb-teksen",
+    "name": "Teksen",
+    "cat": "飯、點心與異國",
+    "dish": "粵菜快炒",
+    "map": "Teksen Penang",
+    "addr": "汕頭街附近",
+    "desc": "全檳城最難等的位子之一，訂位或開門前到。"
+   },
+   {
+    "id": "pb-bmyam",
+    "name": "BM Yam Rice",
+    "cat": "飯、點心與異國",
+    "dish": "芋頭飯配豬雜湯",
+    "map": "BM Yam Rice Penang",
+    "addr": "大山腳"
+   },
+   {
+    "id": "pb-bmpan",
+    "name": "BM Cathay Pancake",
+    "cat": "飯、點心與異國",
+    "dish": "曼煎粿",
+    "map": "BM Cathay Pancake Penang",
+    "addr": "大山腳",
+    "photo": "apam",
+    "sample": true
+   },
+   {
+    "id": "pb-beehwa",
+    "name": "Bee Hwa Cafe",
+    "cat": "飯、點心與異國",
+    "dish": "馬來西亞小吃",
+    "map": "Bee Hwa Cafe Penang"
+   },
+   {
+    "id": "pb-communal",
+    "name": "Communal Table by Gēn",
+    "cat": "飯、點心與異國",
+    "dish": "馬來西亞分享菜",
+    "map": "Communal Table by Gēn Penang"
+   },
+   {
+    "id": "pb-ghee",
+    "name": "Ghee Lian",
+    "cat": "飯、點心與異國",
+    "dish": "街頭小吃",
+    "map": "Ghee Lian Penang"
+   },
+   {
+    "id": "pb-ravi",
+    "name": "Ravi’s Famous Apom Manis",
+    "cat": "飯、點心與異國",
+    "dish": "印度甜煎餅",
+    "map": "Ravi’s Famous Apom Manis Penang"
+   },
+   {
+    "id": "pb-serabai",
+    "name": "Serabai Istimewa",
+    "cat": "飯、點心與異國",
+    "dish": "米煎餅",
+    "map": "Serabai Istimewa Penang",
+    "isNew": true
+   },
+   {
+    "id": "pb-sardaarji",
+    "name": "Sardaarji",
+    "cat": "飯、點心與異國",
+    "dish": "北印度菜",
+    "map": "Sardaarji Penang"
+   },
+   {
+    "id": "pb-neigh",
+    "name": "Neighbourwood",
+    "cat": "飯、點心與異國",
+    "dish": "歐式料理",
+    "map": "Neighbourwood Penang"
+   },
+   {
+    "id": "pb-thara",
+    "name": "Thara",
+    "cat": "飯、點心與異國",
+    "dish": "泰國菜",
+    "map": "Thara Penang"
+   }
+  ],
+  "facts": [
+   {
+    "t": "先查今天有沒有開",
+    "d": "攤販常臨時休息，Google 地圖最新評論最準。"
+   },
+   {
+    "t": "一攤只點一份",
+    "d": "兩個人分一盤，一天可以吃四五家。"
+   },
+   {
+    "t": "找位子要點飲料",
+    "d": "咖啡店老闆收的是飲料錢，占位不點會被念。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "喬治市老城走路就好，早上 10 點前和傍晚最舒服。極樂寺和升旗山在同一邊，排同一天。",
+  "indoor": [
+   {
+    "id": "p-peranakan",
+    "name": "檳城娘惹博物館",
+    "area": "喬治市老城",
+    "local": "Pinang Peranakan Mansion",
+    "addr": "29 Lebuh Gereja",
+    "hours": "約 09:30–17:00",
+    "price": "約 25–30 令吉，含導覽",
+    "time": "1.5 小時",
+    "desc": "綠色豪宅裡上千件珠寶、瓷器和珠繡鞋，還可以租娘惹裝拍照。",
+    "photo": "peranakan",
+    "map": "Pinang Peranakan Mansion"
+   },
+   {
+    "id": "p-blue",
+    "name": "藍屋（張弼士故居）",
+    "area": "喬治市老城",
+    "local": "Cheong Fatt Tze Mansion",
+    "addr": "14 Lebuh Leith",
+    "hours": "導覽約 11:00、14:00，先查官網",
+    "price": "約 25 令吉",
+    "time": "1 小時",
+    "desc": "靛藍色的客家富商大宅，現在也是旅館，電影《瘋狂亞洲富豪》在這裡拍麻將那場戲。",
+    "photo": "blue",
+    "map": "Cheong Fatt Tze The Blue Mansion"
+   },
+   {
+    "id": "p-khoo",
+    "name": "邱公司",
+    "area": "喬治市老城",
+    "local": "Khoo Kongsi",
+    "addr": "18 Cannon Square",
+    "hours": "約 09:00–17:00",
+    "price": "約 10 令吉",
+    "time": "1 小時",
+    "desc": "木雕和石雕滿到屋頂的宗祠，被高樓一樣的騎樓房子包在中間。",
+    "photo": "khoo",
+    "map": "Khoo Kongsi"
+   },
+   {
+    "id": "p-entopia",
+    "name": "Entopia 蝴蝶生態館",
+    "area": "海邊與鄉間",
+    "local": "Entopia",
+    "addr": "直落巴巷 830 號",
+    "price": "外國成人約 75 令吉",
+    "time": "2–3 小時",
+    "desc": "成千上萬隻蝴蝶停在身上，帶小孩最適合。",
+    "map": "Entopia by Penang Butterfly Farm"
+   },
+   {
+    "id": "p-hin",
+    "name": "Hin Bus Depot",
+    "area": "喬治市老城",
+    "local": "Hin Bus Depot",
+    "addr": "31A Jalan Gurdwara",
+    "hours": "約 11:00–19:00，週日有市集",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "老巴士站改的藝術空間，牆面壁畫會換。",
+    "map": "Hin Bus Depot"
+   },
+   {
+    "id": "p-coffee",
+    "name": "老咖啡店 kopitiam",
+    "area": "喬治市老城",
+    "local": "Kopitiam",
+    "addr": "喬治市各處",
+    "price": "約 2–5 令吉一杯",
+    "time": "40 分鐘",
+    "desc": "點 kopi 是加煉乳，kopi-o 是黑咖啡加糖，kopi-o kosong 才是無糖。",
+    "map": "kopitiam George Town Penang"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "p-street",
+    "name": "喬治市壁畫與鐵線漫畫",
+    "area": "喬治市老城",
+    "local": "Street Art",
+    "addr": "本頭公巷 Lebuh Armenian 一帶",
+    "hours": "全天",
+    "price": "免費",
+    "time": "2–3 小時",
+    "desc": "最有名的是姊弟共騎。還有五十多幅鐵線漫畫，在講每條街的故事。",
+    "map": "Kids on Bicycle Mural Penang"
+   },
+   {
+    "id": "p-jetty",
+    "name": "姓氏橋（姓周橋）",
+    "area": "喬治市老城",
+    "local": "Clan Jetties",
+    "addr": "Pengkalan Weld",
+    "hours": "約 09:00–21:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "華人漁民蓋在海上的木屋聚落，同一座橋的人同姓。",
+    "warn": "有人住，說話小聲、不要用空拍機。",
+    "photo": "jetty",
+    "map": "Chew Jetty"
+   },
+   {
+    "id": "p-kek",
+    "name": "極樂寺",
+    "area": "山上與佛寺",
+    "local": "Kek Lok Si",
+    "addr": "亞依淡",
+    "hours": "約 08:30–17:30",
+    "price": "免費，登塔與斜坡電梯各約 2–3 令吉",
+    "time": "2 小時",
+    "desc": "1891 年開始蓋的大寺，萬佛塔下層中式、中間泰式、頂端緬式。上面有一尊巨大的青銅觀音。",
+    "photo": "kek",
+    "map": "Kek Lok Si Temple"
+   },
+   {
+    "id": "p-hill",
+    "name": "升旗山",
+    "area": "山上與佛寺",
+    "local": "Penang Hill",
+    "addr": "亞依淡 Jalan Stesen",
+    "hours": "約 06:30–23:00",
+    "price": "外國成人來回約 30–40 令吉，快速通道約 80 令吉",
+    "time": "3–4 小時",
+    "desc": "海拔約 830 公尺，比市區涼 5 度左右，可以看到整個喬治市和跨海大橋。",
+    "warn": "票價各網站寫法不一，出發前看官網。山上猴子會搶食物。",
+    "photo": "hill",
+    "map": "Penang Hill Lower Station"
+   },
+   {
+    "id": "p-wat",
+    "name": "泰國臥佛寺",
+    "area": "山上與佛寺",
+    "local": "Wat Chayamangkalaram",
+    "addr": "Lorong Burma",
+    "hours": "約 07:00–16:30",
+    "price": "免費",
+    "time": "30 分鐘",
+    "desc": "33 公尺長的金色臥佛，對面就是緬甸佛寺。",
+    "photo": "wat",
+    "map": "Wat Chayamangkalaram"
+   },
+   {
+    "id": "p-mosque",
+    "name": "甲必丹吉寧清真寺",
+    "area": "喬治市老城",
+    "local": "Masjid Kapitan Keling",
+    "addr": "Jalan Masjid Kapitan Keling",
+    "hours": "非禮拜時間可參觀",
+    "price": "免費，可借罩袍",
+    "time": "30 分鐘",
+    "desc": "印度穆斯林 1801 年蓋的清真寺，黃銅色圓頂。",
+    "photo": "mosque",
+    "map": "Kapitan Keling Mosque"
+   },
+   {
+    "id": "p-fort",
+    "name": "康華利斯堡與舊關仔角",
+    "area": "喬治市老城",
+    "local": "Fort Cornwallis",
+    "addr": "Jalan Tun Syed Sheh Barakbah",
+    "hours": "約 09:00–22:00",
+    "price": "約 20 令吉",
+    "time": "1 小時",
+    "desc": "1786 年英國人登陸的地方。只走外面的海邊也很舒服。",
+    "photo": "fort",
+    "map": "Fort Cornwallis"
+   },
+   {
+    "id": "p-george",
+    "name": "聖喬治教堂",
+    "area": "喬治市老城",
+    "local": "St. George’s Church",
+    "addr": "Lebuh Farquhar",
+    "price": "免費",
+    "time": "20 分鐘",
+    "desc": "1818 年完工，東南亞最老的英國國教堂。",
+    "photo": "george",
+    "map": "St. George’s Church Penang"
+   },
+   {
+    "id": "p-ferringhi",
+    "name": "峇都丁宜海灘",
+    "area": "海邊與鄉間",
+    "local": "Batu Ferringhi",
+    "addr": "北海岸，離喬治市約 30 分鐘",
+    "price": "免費",
+    "time": "半天",
+    "desc": "度假飯店和水上活動集中的地方，晚上有夜市。",
+    "photo": "ferringhi",
+    "map": "Batu Ferringhi Beach"
+   },
+   {
+    "id": "p-park",
+    "name": "檳城國家公園",
+    "area": "海邊與鄉間",
+    "local": "Taman Negara Pulau Pinang",
+    "addr": "直落巴巷",
+    "hours": "約 08:00–17:00",
+    "price": "外國人要收門票，約 50 令吉",
+    "time": "半天",
+    "desc": "走進雨林到無人海灘。水至少帶 1 公升。",
+    "photo": "monkey",
+    "map": "Penang National Park"
+   },
+   {
+    "id": "p-langkawi",
+    "name": "蘭卡威",
+    "area": "島外",
+    "local": "Langkawi",
+    "addr": "吉打州外海",
+    "price": "飛機約 35 分鐘",
+    "time": "三天",
+    "desc": "纜車、天空之橋和免稅商店，海水比檳城清澈。",
+    "photo": "sky",
+    "map": "Langkawi Sky Bridge"
+   },
+   {
+    "id": "p-ipoh",
+    "name": "怡保",
+    "area": "島外",
+    "local": "Ipoh",
+    "addr": "霹靂州，火車約 2 小時",
+    "price": "ETS 約 30–50 令吉",
+    "time": "兩天",
+    "desc": "石灰岩山包圍的老礦城，白咖啡和芽菜雞的家鄉。",
+    "photo": "ipoh",
+    "map": "Ipoh Old Town"
+   },
+   {
+    "id": "p-kellie",
+    "name": "凱利古堡",
+    "area": "島外",
+    "local": "Kellie’s Castle",
+    "addr": "怡保南方約 20 公里",
+    "price": "外國成人約 10 令吉",
+    "time": "1 小時",
+    "desc": "沒蓋完的紅磚城堡，常被說鬧鬼。",
+    "photo": "kellie",
+    "map": "Kellie’s Castle"
+   },
+   {
+    "id": "p-cameron",
+    "name": "金馬崙高原",
+    "area": "島外",
+    "local": "Cameron Highlands",
+    "addr": "彭亨州，海拔約 1,500 公尺",
+    "time": "兩到三天",
+    "desc": "整片茶園像綠色地毯，還有草莓園。",
+    "photo": "tea",
+    "map": "BOH Tea Centre Sungei Palas"
+   },
+   {
+    "id": "p-taiping",
+    "name": "太平",
+    "area": "島外",
+    "local": "Taiping",
+    "addr": "霹靂州，火車約 1 小時",
+    "time": "一天",
+    "desc": "英國人在馬來亞最早的錫礦城，湖濱公園的雨樹很美。",
+    "photo": "taiping",
+    "map": "Taiping Lake Gardens"
+   }
+  ],
+  "trips": [
+   {
+    "name": "吉隆坡",
+    "local": "Kuala Lumpur",
+    "far": "飛機約 1 小時，火車約 4 到 4.5 小時",
+    "desc": "雙子星塔和購物。機票常常從吉隆坡轉機，可以順便停兩天。"
+   },
+   {
+    "name": "泰國合艾",
+    "local": "Hat Yai",
+    "far": "小巴約 4 小時",
+    "desc": "過個國界吃泰國菜，記得帶護照。邊境府份先查旅遊警示。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "老店集中在喬治市，超市和 Gurney Plaza 也買得到。豬肉乾和含肉的餅都不能帶回台灣。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "pg-tambun",
+      "name": "淡汶餅、豆沙餅",
+      "local": "Tambun Pneah",
+      "art": "mungcake",
+      "where": "Ghee Hiang、Him Heang",
+      "price": "一盒約 12–20 令吉",
+      "desc": "綠豆沙小圓餅。老店配方有些用豬油，買之前問清楚成分，選不含肉和豬油的。",
+      "map": "Him Heang Penang"
+     },
+     {
+      "id": "pg-nutmeg",
+      "name": "豆蔻油與豆蔻乾",
+      "local": "Minyak Pala",
+      "photo": "nutmeg",
+      "sample": true,
+      "where": "喬治市老街、浮羅山背",
+      "price": "約 8–25 令吉",
+      "desc": "小瓶藥油，當地人拿來揉肚子和提神。小孩和孕婦不要用。",
+      "map": "Ghee Hup Nutmeg Factory"
+     },
+     {
+      "id": "pg-coffee",
+      "name": "白咖啡",
+      "local": "White Coffee",
+      "art": "coffeebean",
+      "where": "超市、舊街場",
+      "price": "一袋約 15–25 令吉",
+      "desc": "即溶三合一含奶精，正式名產地是怡保。",
+      "map": "OldTown White Coffee Penang"
+     },
+     {
+      "id": "pg-tea",
+      "name": "BOH 茶葉",
+      "local": "BOH Tea",
+      "art": "lotustea",
+      "where": "超市",
+      "price": "約 8–30 令吉",
+      "desc": "金馬崙茶園的紅茶，Palas Supreme 是高級款。",
+      "map": "supermarket Gurney Plaza Penang"
+     },
+     {
+      "id": "pg-sauce",
+      "name": "叻沙醬包、咖哩醬包",
+      "local": "Laksa Paste",
+      "art": "hotbase",
+      "where": "超市、Lebuh Campbell",
+      "price": "約 6–15 令吉",
+      "desc": "看成分，含肉的不能帶。蝦膏氣味很重，要密封。",
+      "map": "supermarket George Town Penang"
+     }
+    ]
+   },
+   {
+    "group": "工藝與穿搭",
+    "items": [
+     {
+      "id": "pg-batik",
+      "name": "蠟染布",
+      "local": "Batik",
+      "photo": "batik",
+      "sample": true,
+      "where": "直落巴巷 Batik 工廠、喬治市店家",
+      "price": "絲巾約 40–150 令吉",
+      "desc": "手繪比印的貴，翻背面看顏色有沒有透過去。",
+      "map": "Penang Batik Factory"
+     },
+     {
+      "id": "pg-shoes",
+      "name": "娘惹珠繡鞋",
+      "local": "Kasut Manik",
+      "art": "beads",
+      "where": "亞美尼亞街一帶老店",
+      "price": "手工從數百令吉起",
+      "desc": "一針一顆小玻璃珠，訂做要幾週。小吊飾比較好入手。",
+      "map": "Nyonya beaded shoes George Town"
+     },
+     {
+      "id": "pg-card",
+      "name": "壁畫明信片與帆布包",
+      "local": "Souvenir",
+      "art": "bag",
+      "where": "本頭公巷小店",
+      "price": "約 3–40 令吉",
+      "desc": "很多是本地插畫家自己開的店。",
+      "map": "Lebuh Armenian souvenir shop"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "肉乾、臘腸、肉骨茶湯包裡有肉塊的、含肉餅乾都不能帶。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "榴槤和水果不行",
+    "d": "新鮮水果不能帶回台灣。冷凍乾燥的榴槤乾和榴槤糖可以。"
+   },
+   {
+    "t": "藥油和行軍散",
+    "d": "自用少量可以，不要幫別人大量帶。"
+   },
+   {
+    "t": "電子煙不要帶",
+    "d": "台灣全面禁止電子煙，馬來西亞各州也陸續禁售。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "1786 年以前，檳城只有少數漁民。英國人用自由貿易吸引大家來，兩百年後就變成現在這個混血的島。",
+  "events": [
+   {
+    "y": "1786",
+    "t": "萊特登陸",
+    "d": "英國東印度公司的萊特從吉打蘇丹手上拿到檳城，據說把銀幣用大砲射進樹林，讓工人拚命砍樹開路。",
+    "see": "康華利斯堡",
+    "photo": "fort"
+   },
+   {
+    "y": "1801",
+    "t": "吉寧人蓋清真寺",
+    "d": "南印度穆斯林商人聚在這裡，扁擔飯就是他們的味道。",
+    "see": "甲必丹吉寧清真寺",
+    "photo": "mosque"
+   },
+   {
+    "y": "1826",
+    "t": "海峽殖民地",
+    "d": "檳城、馬六甲、新加坡合併，檳城一度是首府。"
+   },
+   {
+    "y": "1867",
+    "t": "檳城大暴動",
+    "d": "兩大華人會黨在街上打了十天，留下砲彈打出來的「大銃巷」。",
+    "see": "邱公司旁",
+    "photo": "khoo"
+   },
+   {
+    "y": "1880 年代",
+    "t": "錫礦與橡膠致富",
+    "d": "張弼士等富商蓋起豪宅，娘惹文化最風光的時候。",
+    "see": "藍屋、娘惹博物館",
+    "photo": "blue"
+   },
+   {
+    "y": "1891",
+    "t": "極樂寺動工",
+    "d": "清末許多人捐款，光緒和慈禧也賜過經書和匾額。",
+    "see": "極樂寺",
+    "photo": "kek"
+   },
+   {
+    "y": "1910",
+    "t": "庇能會議",
+    "d": "孫中山在檳城策劃黃花崗起義，募款的房子還在。",
+    "see": "打銅仔街 120 號孫中山基地"
+   },
+   {
+    "y": "1941–1945",
+    "t": "日本占領",
+    "d": "12 月遭轟炸後淪陷，三年八個月裡許多華人遇害。",
+    "see": "檳城戰爭博物館"
+   },
+   {
+    "y": "1957",
+    "t": "馬來亞獨立",
+    "d": "1963 年再和砂拉越、沙巴組成馬來西亞。"
+   },
+   {
+    "y": "1985",
+    "t": "檳威大橋通車",
+    "d": "13.5 公里，第一次可以開車到島上。",
+    "see": "升旗山上看得到",
+    "photo": "hill"
+   },
+   {
+    "y": "2008",
+    "t": "喬治市列入世界遺產",
+    "d": "和馬六甲一起入選，老房子開始變成旅館和咖啡店。",
+    "see": "喬治市",
+    "photo": "night"
+   },
+   {
+    "y": "2012",
+    "t": "壁畫出現",
+    "d": "立陶宛藝術家為喬治市藝術節畫了幾幅牆面，整座城從此多了排隊拍照的人。",
+    "see": "本頭公巷"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "福建話比華語還通",
+     "d": "檳城福建話和台語很像，說「食飽未」老闆會笑出來。但「錢」他們說「鐳」，「多少」說「幾多」。"
+    },
+    {
+     "t": "一條街有好幾個名字",
+     "d": "路牌是馬來文，華人用自己的叫法。打銅仔街就是 Lebuh Armenian，兩個都記最好問路。"
+    },
+    {
+     "t": "kopi 有密碼",
+     "d": "kopi 加煉乳、kopi-c 加淡奶、kopi-o 黑咖啡加糖、kosong 是無糖、peng 是加冰。"
+    },
+    {
+     "t": "這裡的福建麵不是炒麵",
+     "d": "在檳城叫蝦麵，到吉隆坡點會來一盤黑炒麵。"
+    },
+    {
+     "t": "手指和右手",
+     "d": "給錢和拿東西用右手。指方向用大拇指，用食指指人不禮貌。"
+    }
+   ]
+  },
+  {
+   "group": "健康與安全",
+   "items": [
+    {
+     "t": "防蚊",
+     "d": "有登革熱，老屋和公園蚊子多，早晚都要擦防蚊液。"
+    },
+    {
+     "t": "包包背在靠牆那側",
+     "d": "偶爾有機車搶包，手機不要拿在路邊。"
+    },
+    {
+     "t": "猴子和海水",
+     "d": "國家公園的猴子會搶袋子。海邊看到水母警示就不要下水。"
+    },
+    {
+     "t": "榴槤與酒",
+     "d": "吃榴槤當天不要喝酒，有糖尿病或腎臟病的人先問醫師能不能吃。"
+    },
+    {
+     "t": "進廟和清真寺",
+     "d": "肩膀和膝蓋要遮住，進門脫鞋。齋戒月白天不要在穆斯林面前大吃。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "叫車用 Grab",
+     "d": "路邊計程車多半不跳表。三輪車先講好一小時多少錢。"
+    },
+    {
+     "t": "插座是英式三方頭",
+     "d": "台灣插頭要轉接頭，超市就買得到。"
+    },
+    {
+     "t": "旅遊稅",
+     "d": "外國人住飯店每房每晚要另付 10 令吉旅遊稅，檳城還有小額地方費用，多半現場付。"
+    },
+    {
+     "t": "公車 CAT 免費",
+     "d": "喬治市老城的免費接駁公車，走累了就上車。"
+    },
+    {
+     "t": "過馬路",
+     "d": "靠左行駛，先看右邊。很多路口沒有行人號誌。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以檳城進出設計。前七天都住喬治市，之後才搬去蘭卡威、怡保和金馬崙。抵達太晚就把第一天減半。",
+  "default": 5,
+  "library": {
+   "g1": {
+    "title": "抵達，喬治市夜市小吃",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "下午",
+      "t": "機場叫 Grab 到喬治市",
+      "d": "約 25–40 令吉，20 到 40 分鐘。"
+     },
+     {
+      "w": "傍晚",
+      "t": "姓周橋看夕陽",
+      "d": "住家還在使用，不要探頭拍人家客廳。"
+     },
+     {
+      "w": "晚上",
+      "t": "汕頭街或新街夜市",
+      "d": "炒粿條、福建麵、薄餅，一樣點一小份。"
+     }
+    ]
+   },
+   "g2": {
+    "title": "老宅、壁畫與邱公司",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "壁畫街",
+      "d": "8 點前去本頭公巷和打石街，不用排隊。"
+     },
+     {
+      "w": "上午",
+      "t": "邱公司與甲必丹吉寧清真寺",
+      "d": "清真寺要遮肩膝，禮拜時間不開放。"
+     },
+     {
+      "w": "下午",
+      "t": "娘惹博物館",
+      "d": "門票約 25–30 令吉，含導覽。"
+     },
+     {
+      "w": "晚上",
+      "t": "娘惹菜晚餐",
+      "d": "Auntie Gaik Lean’s 是一星，要先訂位。"
+     }
+    ]
+   },
+   "g3": {
+    "title": "極樂寺與升旗山",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "極樂寺",
+      "d": "9 點前到最安靜。寺廟免費，斜坡電梯另外付。"
+     },
+     {
+      "w": "中午",
+      "t": "亞依淡叻沙",
+      "d": "酸酸辣辣的魚湯粗米粉。"
+     },
+     {
+      "w": "下午",
+      "t": "升旗山纜車",
+      "d": "外國成人來回約 30–40 令吉，各處寫法不同，以官網為準。"
+     },
+     {
+      "w": "傍晚",
+      "t": "山上看夜景",
+      "d": "下山排隊很長，避開 7 點半到 9 點。"
+     }
+    ]
+   },
+   "g4": {
+    "title": "峇都丁宜海灘與國家公園",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "檳城國家公園",
+      "d": "走到猴子海灘約 1.5 小時，可以搭船回來。"
+     },
+     {
+      "w": "中午",
+      "t": "直落巴巷海鮮",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "蝴蝶公園 Entopia 或海灘",
+      "d": "海水不算清澈，水母季節少下水。"
+     },
+     {
+      "w": "晚上",
+      "t": "峇都丁宜夜市",
+      "d": ""
+     }
+    ]
+   },
+   "g5": {
+    "title": "泰緬佛寺與關仔角",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "泰國臥佛寺與緬甸佛寺",
+      "d": "兩間在對面，都免費，要脫鞋。"
+     },
+     {
+      "w": "下午",
+      "t": "藍屋導覽",
+      "d": "張弼士故居，一天幾場，先查時間。"
+     },
+     {
+      "w": "傍晚",
+      "t": "關仔角新填地海邊",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "小販中心",
+      "d": ""
+     }
+    ]
+   },
+   "g6": {
+    "title": "浮羅山背鄉間",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "浮羅山背小鎮與叻沙",
+      "d": "車程約 45 分鐘。"
+     },
+     {
+      "w": "中午",
+      "t": "榴槤園",
+      "d": "6 到 8 月是季節，先問清楚一公斤多少錢。"
+     },
+     {
+      "w": "下午",
+      "t": "豆蔻加工廠",
+      "d": "喝一杯豆蔻汁。"
+     },
+     {
+      "w": "晚上",
+      "t": "回喬治市",
+      "d": ""
+     }
+    ]
+   },
+   "g7": {
+    "title": "大山腳美食日",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭渡輪到北海",
+      "d": "行人票很便宜，看海平線上的喬治市。"
+     },
+     {
+      "w": "中午",
+      "t": "大山腳芋頭飯",
+      "d": "必比登推介，火車或 Grab 過去。"
+     },
+     {
+      "w": "下午",
+      "t": "回島上喝咖啡",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "娘惹糕當宵夜",
+      "d": ""
+     }
+    ]
+   },
+   "tp": {
+    "title": "太平一日",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "渡輪到北海，搭火車到太平",
+      "d": "ETS 約 1 小時。"
+     },
+     {
+      "w": "上午",
+      "t": "太平湖",
+      "d": "雨樹垂到水面，全馬最老的公園湖。"
+     },
+     {
+      "w": "中午",
+      "t": "拉律馬登熟食中心",
+      "d": "炒粿角、魚丸麵。"
+     },
+     {
+      "w": "下午",
+      "t": "回檳城",
+      "d": ""
+     }
+    ]
+   },
+   "l1": {
+    "title": "飛到蘭卡威",
+    "stay": "蘭卡威",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "檳城飛蘭卡威",
+      "d": "約 35 分鐘。渡輪已停駛多年，出發前再查。"
+     },
+     {
+      "w": "下午",
+      "t": "珍南海灘",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "海邊晚餐",
+      "d": "島上免稅，啤酒和巧克力便宜。"
+     }
+    ]
+   },
+   "l2": {
+    "title": "天空之橋與紅樹林",
+    "stay": "蘭卡威",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "纜車與天空之橋",
+      "d": "風大會停駛，早上機會好。"
+     },
+     {
+      "w": "下午",
+      "t": "紅樹林遊船",
+      "d": "選不餵老鷹的業者。"
+     },
+     {
+      "w": "晚上",
+      "t": "夜市",
+      "d": "每天在不同村子，問飯店今天在哪。"
+     }
+    ]
+   },
+   "l4": {
+    "title": "蘭卡威跳島",
+    "stay": "蘭卡威",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "孕婦島與珊瑚島",
+      "d": "看哪一種行程，防曬用珊瑚友善的。"
+     },
+     {
+      "w": "下午",
+      "t": "老鷹廣場與免稅店",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "海灘看星星",
+      "d": ""
+     }
+    ]
+   },
+   "l3": {
+    "title": "飛回檳城",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "最後一次下水",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "飛回檳城",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "喬治市吃晚餐",
+      "d": ""
+     }
+    ]
+   },
+   "i1": {
+    "title": "火車到怡保",
+    "stay": "怡保",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "渡輪到北海，搭 ETS 火車",
+      "d": "約 2 小時，先上網訂位。"
+     },
+     {
+      "w": "下午",
+      "t": "舊街場與二奶巷",
+      "d": "白咖啡、豆腐花。"
+     },
+     {
+      "w": "晚上",
+      "t": "芽菜雞",
+      "d": "怡保的豆芽又短又胖。"
+     }
+    ]
+   },
+   "i2": {
+    "title": "怡保石洞與老城堡",
+    "stay": "怡保",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "極樂洞",
+      "d": "石灰岩洞後面藏著一片山谷，免費。"
+     },
+     {
+      "w": "下午",
+      "t": "凱利古堡",
+      "d": "蓋到一半主人就過世的蘇格蘭人城堡。"
+     },
+     {
+      "w": "晚上",
+      "t": "點心與鹽焗雞",
+      "d": ""
+     }
+    ]
+   },
+   "cm1": {
+    "title": "怡保上金馬崙",
+    "stay": "金馬崙",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭巴士上山",
+      "d": "約 2 到 2.5 小時，山路彎。"
+     },
+     {
+      "w": "下午",
+      "t": "草莓園與夜市",
+      "d": "海拔約 1,500 公尺，晚上十幾度。"
+     },
+     {
+      "w": "晚上",
+      "t": "火鍋",
+      "d": ""
+     }
+    ]
+   },
+   "cm2": {
+    "title": "金馬崙茶園與苔蘚森林",
+    "stay": "金馬崙",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "BOH 茶園",
+      "d": "週一通常休息，先查。"
+     },
+     {
+      "w": "下午",
+      "t": "苔蘚森林",
+      "d": "要跟團搭四輪傳動車，常限流。"
+     },
+     {
+      "w": "晚上",
+      "t": "早點睡",
+      "d": ""
+     }
+    ]
+   },
+   "cm3": {
+    "title": "金馬崙回檳城",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "買茶葉",
+      "d": ""
+     },
+     {
+      "w": "中午",
+      "t": "搭巴士回檳城",
+      "d": "約 4.5 到 5.5 小時。"
+     },
+     {
+      "w": "晚上",
+      "t": "飯店附近吃飯",
+      "d": ""
+     }
+    ]
+   },
+   "gz": {
+    "title": "最後採買，去機場",
+    "stay": "檳城",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "買豆蔻油、淡汶餅",
+      "d": "老店多半 9 點後開。"
+     },
+     {
+      "w": "中午",
+      "t": "最後一盤炒粿條",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "去機場",
+      "d": "平常 30 分鐘，尖峰抓 1 小時。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "喬治市精華",
+    "days": [
+     "g1",
+     "g2",
+     "gz"
+    ]
+   },
+   "4": {
+    "t": "加極樂寺和升旗山",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "gz"
+    ]
+   },
+   "5": {
+    "t": "再加海灘",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "gz"
+    ]
+   },
+   "6": {
+    "t": "加佛寺和藍屋",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "g5",
+     "gz"
+    ]
+   },
+   "7": {
+    "t": "一週，加浮羅山背",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "g5",
+     "g6",
+     "gz"
+    ]
+   },
+   "8": {
+    "t": "檳城加蘭卡威",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "l1",
+     "l2",
+     "l3",
+     "gz"
+    ]
+   },
+   "9": {
+    "t": "蘭卡威住三晚",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "l1",
+     "l2",
+     "l4",
+     "l3",
+     "gz"
+    ]
+   },
+   "10": {
+    "t": "兩座島慢慢玩",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "g5",
+     "l1",
+     "l2",
+     "l4",
+     "l3",
+     "gz"
+    ]
+   },
+   "11": {
+    "t": "怡保與金馬崙",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "g5",
+     "gz"
+    ]
+   },
+   "12": {
+    "t": "怡保、金馬崙加浮羅山背",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "g5",
+     "g6",
+     "gz"
+    ]
+   },
+   "13": {
+    "t": "再加太平",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "g5",
+     "g6",
+     "tp",
+     "gz"
+    ]
+   },
+   "14": {
+    "t": "兩週，山和海都去",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "l1",
+     "l2",
+     "l3",
+     "g5",
+     "gz"
+    ]
+   },
+   "15": {
+    "t": "山海加浮羅山背",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "l1",
+     "l2",
+     "l3",
+     "g5",
+     "g6",
+     "gz"
+    ]
+   },
+   "16": {
+    "t": "蘭卡威多一晚",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "l1",
+     "l2",
+     "l4",
+     "l3",
+     "g5",
+     "g6",
+     "gz"
+    ]
+   },
+   "17": {
+    "t": "再加太平",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "l1",
+     "l2",
+     "l4",
+     "l3",
+     "g5",
+     "g6",
+     "tp",
+     "gz"
+    ]
+   },
+   "18": {
+    "t": "北馬完整版",
+    "days": [
+     "g1",
+     "g2",
+     "g3",
+     "g4",
+     "i1",
+     "i2",
+     "cm1",
+     "cm2",
+     "cm3",
+     "l1",
+     "l2",
+     "l4",
+     "l3",
+     "g5",
+     "g6",
+     "g7",
+     "tp",
+     "gz"
+    ]
+   }
+  },
+  "tips": [
+   "喬治市選舊城區內的老宅民宿，走路就能吃到大部分必比登。",
+   "極樂寺和升旗山排同一天，先寺後山。",
+   "小販常休週一到週四其中一天，目標店家先查好備案。",
+   "馬來西亞學校假期和農曆年，升旗山纜車要排很久。",
+   "轉機吉隆坡的人，分開買票要預留 4 小時以上。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣護照免簽 30 天，但入境前要先填數位入境卡。",
+  "entry": [
+   {
+    "t": "免簽 30 天",
+    "d": "觀光免簽，每次最多 30 天。護照效期要六個月以上，準備回程機票和住宿證明。頻繁進出可能被多問幾句。"
+   },
+   {
+    "t": "入境前三天內填 MDAC",
+    "d": "馬來西亞數位入境卡，免費，每個人都要填，包括小孩。要你付錢的都是假網站。",
+    "url": "https://imigresen-online.imi.gov.my/mdac/main",
+    "link": "MDAC 官網"
+   },
+   {
+    "t": "登錄出國資訊",
+    "d": "出發前看旅遊警示並登錄行程。沙巴東部的警示和檳城不同。",
+    "url": "https://www.boca.gov.tw/",
+    "link": "領事事務局"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到檳城",
+    "rows": [
+     [
+      "直飛",
+      "約 4 小時 30 分",
+      "星宇已在 2025 年 3 月停飛，其他航空有沒有直飛請看訂票頁"
+     ],
+     [
+      "經吉隆坡轉機",
+      "全程約 7–10 小時",
+      "亞航、馬航、峇迪航空等"
+     ]
+    ]
+   },
+   {
+    "t": "機場到喬治市",
+    "rows": [
+     [
+      "Grab",
+      "約 25–40 令吉",
+      "20–40 分"
+     ],
+     [
+      "401E 公車",
+      "約 2.7 令吉",
+      "45–60 分"
+     ],
+     [
+      "機場計程車",
+      "約 45–60 令吉",
+      "櫃台買票"
+     ]
+    ]
+   },
+   {
+    "t": "島上移動",
+    "rows": [
+     [
+      "Grab 市區短程",
+      "約 8–15 令吉",
+      "走不動時"
+     ],
+     [
+      "喬治市到升旗山",
+      "約 12–20 令吉",
+      "20–30 分"
+     ],
+     [
+      "喬治市到峇都丁宜",
+      "約 20–30 令吉",
+      "30–40 分"
+     ],
+     [
+      "Rapid Penang 公車",
+      "約 1.4–4 令吉",
+      "準備零錢"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "老城走路加 Grab 最省事。下午五點到七點往海邊很塞。渡輪到北海火車站只要十幾分鐘。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "MDAC 完成畫面截圖",
+   "回程機票與住宿證明",
+   "英式三方轉接頭",
+   "令吉現金與可感應信用卡",
+   "eSIM 或當地 SIM 卡",
+   "Grab App 先綁好手機號碼",
+   "折疊傘",
+   "薄外套（冷氣）",
+   "防蚊液與防曬",
+   "長褲或披肩（進寺廟）",
+   "腸胃藥與個人處方藥",
+   "旅遊平安險"
+  ],
+  "phraseNote": "中文、福建話和英文都通。學幾句馬來文會更親切，中文諧音只供參考，手機沒有馬來語音時就用中文說。",
+  "phrases": [
+   [
+    "謝謝",
+    "Terima kasih",
+    "特里馬卡西"
+   ],
+   [
+    "多少錢？",
+    "Berapa harga?",
+    "伯拉巴哈嘎"
+   ],
+   [
+    "不要辣",
+    "Tak mau pedas",
+    "踏毛伯達斯"
+   ],
+   [
+    "好吃",
+    "Sedap",
+    "斯達"
+   ],
+   [
+    "無糖",
+    "Tanpa gula",
+    "單巴咕拉"
+   ],
+   [
+    "廁所在哪？",
+    "Tandas di mana?",
+    "單達斯迪馬那"
+   ],
+   [
+    "救命",
+    "Tolong!",
+    "多隆"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警、救護車、消防",
+    "n": "999"
+   },
+   {
+    "t": "用手機打不通時",
+    "n": "112"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "和台灣相同"
+   ],
+   [
+    "電壓插座",
+    "240V，英式三方頭，要轉接頭"
+   ],
+   [
+    "飲水",
+    "不要生飲，買瓶裝水"
+   ],
+   [
+    "貨幣",
+    "馬來西亞令吉，也叫馬幣，小販用現金"
+   ],
+   [
+    "語言",
+    "馬來語、福建話、華語、英語"
+   ],
+   [
+    "開車",
+    "靠左行駛"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "2027 米其林官方公告",
+   "https://guide.michelin.com/my/en/article/michelin-guide-ceremony/highlights-from-the-michelin-guide-kuala-lumpur-penang-2027-restaurant-selection"
+  ],
+  [
+   "2027 檳城完整名單",
+   "https://www.bastillepost.com/global/article/6325666-the-michelin-guide-kuala-lumpur-penang-2027-reveals-new-stars-and-dining-discoveries"
+  ],
+  [
+   "入境須知（駐馬來西亞代表處）",
+   "https://roc-taiwan.org/my/post/12471.html"
+  ],
+  [
+   "升旗山票價",
+   "https://www.tripool.app/articles/malaysia-penang-independent-travel-guide"
+  ],
+  [
+   "景點與交通費用",
+   "https://tournews.tw/penang-travel-guide-2026/"
+  ],
+  [
+   "娘惹博物館與極樂寺",
+   "https://missxiao.com/travel/penang/"
+  ],
+  [
+   "邱公司與藍屋票價",
+   "https://www.gotripzi.com/destinations/penang-my/cost"
+  ],
+  [
+   "直飛停飛消息",
+   "https://uptogo.com.tw/?p=1721751"
+  ],
+  [
+   "檳城氣候平均值",
+   "https://en.wikipedia.org/wiki/George_Town,_Penang"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "kek",
+   "t": "極樂寺",
+   "view": "play"
+  },
+  {
+   "photo": "ckt",
+   "t": "炒粿條",
+   "view": "eat"
+  },
+  {
+   "photo": "blue",
+   "t": "藍屋",
+   "view": "play"
+  },
+  {
+   "photo": "laksa",
+   "t": "亞參叻沙",
+   "view": "eat"
+  },
+  {
+   "photo": "khoo",
+   "t": "邱公司",
+   "view": "play"
+  },
+  {
+   "photo": "cendol",
+   "t": "煎蕊",
+   "view": "eat"
+  },
+  {
+   "photo": "night",
+   "t": "喬治市夜景",
+   "view": "play"
+  },
+  {
+   "photo": "tea",
+   "t": "金馬崙茶園",
+   "view": "play"
+  }
+ ],
+ "photos": {
+  "night": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg/500px-Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg",
+   "by": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg/960px-Skyline_of_George_Town,_Penang_at_night_Nov2024-29-17.jpg"
+  },
+  "kek": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kek_Lok_Si_at_dusk.jpg/500px-Kek_Lok_Si_at_dusk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kek_Lok_Si_at_dusk.jpg",
+   "by": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kek_Lok_Si_at_dusk.jpg/960px-Kek_Lok_Si_at_dusk.jpg"
+  },
+  "blue": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cheong_Fatt_Tze_Mansion_(I).jpg/500px-Cheong_Fatt_Tze_Mansion_(I).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheong_Fatt_Tze_Mansion_(I).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Cheong_Fatt_Tze_Mansion_(I).jpg/960px-Cheong_Fatt_Tze_Mansion_(I).jpg"
+  },
+  "peranakan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pinang_Peranakan_Mansion_(I).jpg/500px-Pinang_Peranakan_Mansion_(I).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pinang_Peranakan_Mansion_(I).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pinang_Peranakan_Mansion_(I).jpg/960px-Pinang_Peranakan_Mansion_(I).jpg"
+  },
+  "khoo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Khoo_Kongsi_(I).jpg/500px-Khoo_Kongsi_(I).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khoo_Kongsi_(I).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Khoo_Kongsi_(I).jpg/960px-Khoo_Kongsi_(I).jpg"
+  },
+  "fort": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Fort_Cornwallis,_Penang_2023_01.jpg/500px-Fort_Cornwallis,_Penang_2023_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_Cornwallis,_Penang_2023_01.jpg",
+   "by": "Pangalau",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Fort_Cornwallis,_Penang_2023_01.jpg/960px-Fort_Cornwallis,_Penang_2023_01.jpg"
+  },
+  "mosque": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kapitan_Keling_Mosque.jpg/500px-Kapitan_Keling_Mosque.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapitan_Keling_Mosque.jpg",
+   "by": "Mohammed Al-Naser",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kapitan_Keling_Mosque.jpg/960px-Kapitan_Keling_Mosque.jpg"
+  },
+  "wat": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg/500px-Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg",
+   "by": "CEphoto, Uwe Aranas",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg/960px-Penang_Malaysia_Wat-Chaiya-Mangkalaram-Temple-01.jpg"
+  },
+  "ferringhi": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Batu_Ferringhi,_George_Town,_Penang_2023.jpg/500px-Batu_Ferringhi,_George_Town,_Penang_2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Batu_Ferringhi,_George_Town,_Penang_2023.jpg",
+   "by": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Batu_Ferringhi,_George_Town,_Penang_2023.jpg/960px-Batu_Ferringhi,_George_Town,_Penang_2023.jpg"
+  },
+  "hill": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Penang_Hil,_George_Town,_Penang_2023.jpg/500px-Penang_Hil,_George_Town,_Penang_2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Penang_Hil,_George_Town,_Penang_2023.jpg",
+   "by": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Penang_Hil,_George_Town,_Penang_2023.jpg/960px-Penang_Hil,_George_Town,_Penang_2023.jpg"
+  },
+  "monkey": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Monkeybeach08.jpg/500px-Monkeybeach08.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Monkeybeach08.jpg",
+   "by": "Asiadetailfeed",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Monkeybeach08.jpg/960px-Monkeybeach08.jpg"
+  },
+  "ckt": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Char_kway_teow.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Char_kway_teow.jpg",
+   "by": "Elizetang",
+   "lic": "公有領域",
+   "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "laksa": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Assam_Laksa,_Air_Itam,_Penang.JPG/500px-Assam_Laksa,_Air_Itam,_Penang.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Assam_Laksa,_Air_Itam,_Penang.JPG",
+   "by": "DTW",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Assam_Laksa,_Air_Itam,_Penang.JPG/960px-Assam_Laksa,_Air_Itam,_Penang.JPG"
+  },
+  "mee": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Penang_Hokkien_Prawn_Noodles.JPG/500px-Penang_Hokkien_Prawn_Noodles.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Penang_Hokkien_Prawn_Noodles.JPG",
+   "by": "Dreamtrooper",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Penang_Hokkien_Prawn_Noodles.JPG/960px-Penang_Hokkien_Prawn_Noodles.JPG"
+  },
+  "cendol": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kampung_Paya_Jaras_Tengah,_Selangor_20250112_111330.jpg/500px-Kampung_Paya_Jaras_Tengah,_Selangor_20250112_111330.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kampung_Paya_Jaras_Tengah,_Selangor_20250112_111330.jpg",
+   "by": "Wiki Farazi",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kampung_Paya_Jaras_Tengah,_Selangor_20250112_111330.jpg/960px-Kampung_Paya_Jaras_Tengah,_Selangor_20250112_111330.jpg"
+  },
+  "kandar": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_plate_of_Nasi_Kandar.jpg/500px-A_plate_of_Nasi_Kandar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:A_plate_of_Nasi_Kandar.jpg",
+   "by": "Kutubkhanah",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_plate_of_Nasi_Kandar.jpg/960px-A_plate_of_Nasi_Kandar.jpg"
+  },
+  "curry": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Malaysian_noodles-Curry_Mee-01.jpg/500px-Malaysian_noodles-Curry_Mee-01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Malaysian_noodles-Curry_Mee-01.jpg",
+   "by": "chee.hong",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Malaysian_noodles-Curry_Mee-01.jpg/960px-Malaysian_noodles-Curry_Mee-01.jpg"
+  },
+  "apam": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Giant_Apam_Balik.jpg/500px-Giant_Apam_Balik.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Giant_Apam_Balik.jpg",
+   "by": "Yun Huang Yong",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Giant_Apam_Balik.jpg/960px-Giant_Apam_Balik.jpg"
+  },
+  "popiah": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LunBhia.jpg/500px-LunBhia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LunBhia.jpg",
+   "by": "Sjschen",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LunBhia.jpg/960px-LunBhia.jpg"
+  },
+  "durian": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Durian_in_black.jpg/500px-Durian_in_black.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Durian_in_black.jpg",
+   "by": "مانفی",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Durian_in_black.jpg/960px-Durian_in_black.jpg"
+  },
+  "nutmeg": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Biji_Pala_Bubuk.jpg/500px-Biji_Pala_Bubuk.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Biji_Pala_Bubuk.jpg",
+   "by": "Herusutimbul",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Biji_Pala_Bubuk.jpg/960px-Biji_Pala_Bubuk.jpg"
+  },
+  "batik": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Batik_Trusmi_Cirebon_(23).jpg/500px-Batik_Trusmi_Cirebon_(23).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Batik_Trusmi_Cirebon_(23).jpg",
+   "by": "Fpangestuphotographer",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Batik_Trusmi_Cirebon_(23).jpg/960px-Batik_Trusmi_Cirebon_(23).jpg"
+  },
+  "jetty": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chew_Jetty,_Georgetown,_Penang,_Malaysia_(5257748526).jpg/500px-Chew_Jetty,_Georgetown,_Penang,_Malaysia_(5257748526).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chew_Jetty,_Georgetown,_Penang,_Malaysia_(5257748526).jpg",
+   "by": "yeowatzup",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chew_Jetty,_Georgetown,_Penang,_Malaysia_(5257748526).jpg/960px-Chew_Jetty,_Georgetown,_Penang,_Malaysia_(5257748526).jpg"
+  },
+  "george": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/George_Town_-_St._George_Church_11.jpg/500px-George_Town_-_St._George_Church_11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:George_Town_-_St._George_Church_11.jpg",
+   "by": "Paweł Szubert",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/George_Town_-_St._George_Church_11.jpg/960px-George_Town_-_St._George_Church_11.jpg"
+  },
+  "sky": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Langkawi_sky_bridge.jpg/500px-Langkawi_sky_bridge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Langkawi_sky_bridge.jpg",
+   "by": "The Dilly Lama",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Langkawi_sky_bridge.jpg/960px-Langkawi_sky_bridge.jpg"
+  },
+  "tea": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_(Will_Ellis).jpg/500px-Tea_fields_(Will_Ellis).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tea_fields_(Will_Ellis).jpg",
+   "by": "Will Ellis",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Tea_fields_(Will_Ellis).jpg/960px-Tea_fields_(Will_Ellis).jpg"
+  },
+  "kellie": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kellie%27s_castle_(main_entrance).jpg/500px-Kellie%27s_castle_(main_entrance).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kellie%27s_castle_(main_entrance).jpg",
+   "by": "Nsaadah",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Kellie%27s_castle_(main_entrance).jpg/960px-Kellie%27s_castle_(main_entrance).jpg"
+  },
+  "ipoh": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ipoh_skyline_24-2.jpg/500px-Ipoh_skyline_24-2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ipoh_skyline_24-2.jpg",
+   "by": "HundenvonPenang",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Ipoh_skyline_24-2.jpg/960px-Ipoh_skyline_24-2.jpg"
+  },
+  "taiping": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/TaipingKotaRoad.jpg/500px-TaipingKotaRoad.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TaipingKotaRoad.jpg",
+   "by": "Gohweiyang",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/TaipingKotaRoad.jpg/960px-TaipingKotaRoad.jpg"
+  }
+ }
+}
