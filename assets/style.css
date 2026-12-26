@@ -36,10 +36,11 @@ button,input{font:inherit;color:inherit}button{cursor:pointer}
 
 /* 首頁黃牆 */
 .house{background:var(--wall);color:#1c2622;position:relative;overflow:hidden}
-.house::before{content:"";display:block;height:22px;background:radial-gradient(circle at 50% 0,#a8432c 11px,#7f2e1d 12px 13px,transparent 14px) 0 0/28px 22px}
+.house::before{content:"";display:block;height:22px;background:radial-gradient(circle at 50% 0,var(--eave,#a8432c) 11px,var(--eave2,#7f2e1d) 12px 13px,transparent 14px) 0 0/28px 22px}
 .house .wrap{position:relative;padding:20px 0 0}
 .sign{display:flex;flex-wrap:wrap;align-items:end;gap:4px 28px}
 .sign h1{font-size:clamp(46px,9vw,92px);line-height:1;font-weight:900}
+@media(min-width:800px){.sign.long h1{font-size:68px}}
 .sign h1 .vn{display:block;font-size:.4em;margin-bottom:6px;color:var(--shutter);font-weight:900}
 .sign p{max-width:30em;flex:1 1 260px;font-weight:500}
 .wins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 8px;margin-top:26px}

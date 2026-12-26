@@ -1,0 +1,3026 @@
+{
+ "id": "manila",
+ "name": "馬尼拉",
+ "local": "Manila",
+ "country": "菲律賓",
+ "intro": "西班牙古城、美國味的公路、世界最老的中國城，還有海灣上的夕陽。飛兩個多小時就到，往外走有火山湖，往北有兩千年的梯田。",
+ "checked": "2026-12-26",
+ "lat": 14.59,
+ "lon": 120.98,
+ "tz": "Asia/Manila",
+ "lang": "fil",
+ "speech": "fil-PH",
+ "theme": {
+  "wall": "#f4a48c",
+  "shutter": "#1d4a68",
+  "accent": "#b8283f",
+  "eave": "#8a4030",
+  "eave2": "#65291f",
+  "panel": "light-dark(#fdeae1,#33231f)"
+ },
+ "art": "manila",
+ "currency": {
+  "code": "PHP",
+  "name": "披索",
+  "unit": "披索",
+  "scale": 1,
+  "fallbackPerTWD": 1.94,
+  "amounts": [
+   50,
+   100,
+   500,
+   1000,
+   5000
+  ]
+ },
+ "weather": {
+  "note": "馬尼拉全年都熱，只分乾季和雨季。碧瑤和梯田在山上，早晚只有十幾度，要另外帶外套。",
+  "best": "最舒服的是 12 月到 2 月，乾燥又不太熱。梯田選 11 月到 4 月去。7 到 9 月颱風多，班機和巴士容易停駛。氣溫和雨量是 1991–2020 年平均值。",
+  "spots": [
+   {
+    "id": "mn",
+    "name": "馬尼拉",
+    "lat": 14.59,
+    "lon": 120.98,
+    "alt": 16,
+    "months": [
+     {
+      "hi": 29.9,
+      "lo": 23.9,
+      "rain": 19,
+      "days": 4,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "最舒服的月份，乾燥又不太熱。1 月 9 日奎阿坡黑耶穌遊行，整個舊城區封路。"
+     },
+     {
+      "hi": 30.7,
+      "lo": 24.3,
+      "rain": 22,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾季，早晚有風，適合走路逛王城。"
+     },
+     {
+      "hi": 32.1,
+      "lo": 25.3,
+      "rain": 22,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "乾季，開始變熱，防曬要做好。"
+     },
+     {
+      "hi": 33.8,
+      "lo": 26.7,
+      "rain": 23,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "全年最熱。聖週多半落在 3 月底到 4 月，店家休息、離城車潮很大。"
+     },
+     {
+      "hi": 33.6,
+      "lo": 27.0,
+      "rain": 159,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "很熱，午後開始有雷雨。"
+     },
+     {
+      "hi": 32.8,
+      "lo": 26.5,
+      "rain": 253,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季開始，颱風機會變多。"
+     },
+     {
+      "hi": 31.5,
+      "lo": 25.9,
+      "rain": 432,
+      "days": 19,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，午後大雨常淹水塞車，行程要留彈性。"
+     },
+     {
+      "hi": 31.0,
+      "lo": 25.9,
+      "rain": 476,
+      "days": 19,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多的月份，室內景點多排一點。"
+     },
+     {
+      "hi": 31.2,
+      "lo": 25.7,
+      "rain": 396,
+      "days": 18,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "颱風季。這個月開始，商場就在放聖誕歌了。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 25.7,
+      "rain": 221,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "還有颱風，月底雨漸漸少。"
+     },
+     {
+      "hi": 31.3,
+      "lo": 25.3,
+      "rain": 120,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨變少，氣溫舒服，但偶爾仍有颱風。"
+     },
+     {
+      "hi": 30.3,
+      "lo": 24.6,
+      "rain": 99,
+      "days": 8,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼爽，聖誕氣氛最濃。車潮和機場人潮也最多，扒手會變多。"
+     }
+    ]
+   },
+   {
+    "id": "bg",
+    "name": "碧瑤",
+    "lat": 16.41,
+    "lon": 120.6,
+    "alt": 1500,
+    "months": [
+     {
+      "hi": 23.1,
+      "lo": 13.0,
+      "rain": 16,
+      "days": 3,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "全年最涼，清晨會到 10 度左右，要穿外套。"
+     },
+     {
+      "hi": 23.7,
+      "lo": 13.4,
+      "rain": 24,
+      "days": 3,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "花卉節 Panagbenga，花車遊行的週末旅館很難訂。"
+     },
+     {
+      "hi": 24.8,
+      "lo": 14.5,
+      "rain": 51,
+      "days": 5,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。",
+      "season": "乾燥涼爽，草莓季。"
+     },
+     {
+      "hi": 25.5,
+      "lo": 15.9,
+      "rain": 100,
+      "days": 8,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "聖週的馬尼拉人都來避暑，塞車又客滿。"
+     },
+     {
+      "hi": 24.7,
+      "lo": 16.4,
+      "rain": 340,
+      "days": 18,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "午後雨開始變多。"
+     },
+     {
+      "hi": 24.3,
+      "lo": 16.5,
+      "rain": 406,
+      "days": 19,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "白天短袖，早晚加薄外套。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，山路容易起霧。"
+     },
+     {
+      "hi": 23.1,
+      "lo": 16.2,
+      "rain": 773,
+      "days": 24,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨非常多，山路可能落石，不建議排梯田。"
+     },
+     {
+      "hi": 22.3,
+      "lo": 16.2,
+      "rain": 963,
+      "days": 25,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多，平均單月將近 1,000 毫米，建議避開。"
+     },
+     {
+      "hi": 23.0,
+      "lo": 16.1,
+      "rain": 537,
+      "days": 22,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "颱風和大雨，出發前看路況。"
+     },
+     {
+      "hi": 23.6,
+      "lo": 15.6,
+      "rain": 477,
+      "days": 13,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "umbrella"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨還多，月底好轉。"
+     },
+     {
+      "hi": 23.9,
+      "lo": 15.1,
+      "rain": 96,
+      "days": 7,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "天氣轉好，適合走山區。"
+     },
+     {
+      "hi": 23.5,
+      "lo": 14.1,
+      "rain": 42,
+      "days": 5,
+      "wear": [
+       "shirt",
+       "jacket",
+       "pants",
+       "sneakers"
+      ],
+      "tip": "長袖加外套，中午熱了再脫。",
+      "season": "乾燥涼爽，聖誕市集。連假前後巴士要早訂。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雨雲和颱風位置",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},8"
+   },
+   {
+    "name": "PAGASA 菲律賓氣象局",
+    "desc": "官方颱風警報，英文",
+    "url": "https://www.pagasa.dost.gov.ph/"
+   },
+   {
+    "name": "PHIVOLCS 火山地震所",
+    "desc": "去大雅台前看塔爾火山警戒",
+    "url": "https://www.phivolcs.dost.gov.ph/"
+   }
+  ]
+ },
+ "food": {
+  "note": "菲律賓菜偏酸、鹹、甜，不太辣，一定配白飯。米其林和必比登另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "阿斗波",
+    "local": "Adobo",
+    "desc": "雞或豬用醋、醬油、蒜頭和月桂葉燉，每家味道都不同，最像台灣滷肉的一道。",
+    "photo": "adobo"
+   },
+   {
+    "name": "酸湯",
+    "local": "Sinigang",
+    "desc": "羅望子煮的酸湯，放豬肉或蝦和很多青菜，天氣熱時特別開胃。",
+    "photo": "sinigang"
+   },
+   {
+    "name": "鐵板豬頭肉",
+    "local": "Sisig",
+    "desc": "剁碎的豬臉肉煎到脆，擠金桔汁，常打一顆蛋。最下飯也最下酒。",
+    "photo": "sisig"
+   },
+   {
+    "name": "烤乳豬",
+    "local": "Lechon",
+    "desc": "整隻炭烤，皮薄脆。宿霧風味最有名，馬尼拉也吃得到。",
+    "photo": "lechon"
+   },
+   {
+    "name": "花生燉牛尾",
+    "local": "Kare-kare",
+    "desc": "濃濃花生醬，一定要沾旁邊的蝦醬才有味道。對花生或蝦過敏的人避開。",
+    "photo": "kare"
+   },
+   {
+    "name": "牛骨髓湯",
+    "local": "Bulalo",
+    "desc": "清燉牛腿骨，用吸管或小匙挖骨髓。大雅台最有名。",
+    "photo": "bulalo",
+    "sample": true
+   },
+   {
+    "name": "巴科洛德烤雞",
+    "local": "Chicken Inasal",
+    "desc": "檸檬草和醋醃過再炭烤，淋橘色的雞油拌飯。",
+    "photo": "inasal"
+   },
+   {
+    "name": "馬拉邦海鮮粗麵",
+    "local": "Pancit Malabon",
+    "desc": "橘色的蝦醬粗米粉，放蝦、魷魚和蛋。生日吃麵代表長壽。",
+    "photo": "pancit"
+   },
+   {
+    "name": "新鮮春捲",
+    "local": "Lumpiang Sariwa",
+    "desc": "很像潤餅，淋甜蒜醬和花生粉。",
+    "photo": "lumpia"
+   },
+   {
+    "name": "哈囉哈囉",
+    "local": "Halo-halo",
+    "desc": "刨冰、紅豆、果凍、布丁和紫薯冰淇淋，名字就是「拌一拌」。",
+    "photo": "halo"
+   },
+   {
+    "name": "豆花",
+    "local": "Taho",
+    "desc": "熱豆花加黑糖和西米露。早上會有人扛著桶子沿街喊「Tahoooo」。",
+    "photo": "taho"
+   },
+   {
+    "name": "伊洛科斯餡餅",
+    "local": "Empanada",
+    "desc": "橘色脆皮包青木瓜、香腸和蛋。到維干一定要吃現炸的。",
+    "photo": "empanada",
+    "sample": true
+   }
+  ],
+  "places": [
+   {
+    "id": "m-dongbei",
+    "name": "Dong Bei Dumplings 東北餃子",
+    "addr": "岷倫洛，642 Yuchengco St",
+    "dish": "韭菜豬肉水餃",
+    "hours": "約 09:00–19:00",
+    "price": "約 120–200 披索",
+    "desc": "店面很小，坐下來就看得到阿姨現包。",
+    "art": "dumpling",
+    "map": "Dong Bei Dumplings Binondo"
+   },
+   {
+    "id": "m-waiying",
+    "name": "Wai Ying 味營",
+    "addr": "岷倫洛，810 Benavidez St",
+    "dish": "港式點心、燒臘飯",
+    "price": "約 150–250 披索",
+    "desc": "平價茶餐廳，適合吃正餐。",
+    "map": "Wai Ying Fastfood Binondo"
+   },
+   {
+    "id": "m-yingying",
+    "name": "Ying Ying Tea House",
+    "addr": "岷倫洛，233-235 Dasmariñas St",
+    "dish": "點心、炒飯",
+    "hours": "約 07:00–22:00",
+    "price": "約 150–300 披索",
+    "desc": "座位多，走累了可以來吹冷氣。",
+    "map": "Ying Ying Tea House Binondo"
+   },
+   {
+    "id": "m-quik",
+    "name": "Quik Snack",
+    "addr": "岷倫洛，635 Carvajal St",
+    "dish": "新鮮春捲、滷味",
+    "hours": "約 09:00–18:30",
+    "desc": "1968 年開在小巷菜市場裡的老店，福建口味。",
+    "photo": "lumpia",
+    "sample": true,
+    "map": "Quik Snack Carvajal Binondo"
+   },
+   {
+    "id": "m-sincerity",
+    "name": "Sincerity Cafe",
+    "addr": "岷倫洛，97 Yuchengco St",
+    "dish": "炸雞、蚵仔煎",
+    "desc": "炸雞是招牌，兩個人點一份剛好。",
+    "map": "Sincerity Cafe Binondo"
+   },
+   {
+    "id": "m-eng",
+    "name": "Eng Bee Tin 永美珍",
+    "addr": "岷倫洛，628 Ongpin St",
+    "dish": "紫薯餅 ube hopia",
+    "price": "約 42 披索起",
+    "desc": "1912 年開業，紫色招牌很好認。帶回家當伴手禮也可以，選沒有肉餡的。",
+    "photo": "hopia",
+    "sample": true,
+    "map": "Eng Bee Tin Ongpin"
+   },
+   {
+    "id": "m-aristocrat",
+    "name": "The Aristocrat",
+    "addr": "馬拉特，Roxas Boulevard",
+    "dish": "烤雞配黃飯和花生醬",
+    "desc": "1936 年起家的老餐廳，看完馬尼拉灣夕陽可以過去。",
+    "photo": "inasal",
+    "sample": true,
+    "map": "The Aristocrat Restaurant Roxas Boulevard"
+   },
+   {
+    "id": "m-jollibee",
+    "name": "Jollibee",
+    "addr": "到處都有",
+    "dish": "炸雞配飯、甜味義大利麵",
+    "desc": "菲律賓的國民速食，在這裡比國際連鎖店還多。桃子芒果派值得試。",
+    "map": "Jollibee Manila"
+   },
+   {
+    "id": "m-mahogany",
+    "name": "Mahogany Market",
+    "addr": "大雅台 Tagaytay",
+    "dish": "牛骨湯 bulalo",
+    "desc": "樓下是牛肉市場，樓上一整排小吃店，先問價錢再坐下。",
+    "photo": "bulalo",
+    "sample": true,
+    "map": "Mahogany Market Tagaytay"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "2027 年版（馬尼拉與近郊、宿霧），2026 年 10 月 29 日公布，共 127 家",
+  "tag": "星級餐廳價格多半另加 10% 服務費，都要先訂位。沒寫價格的是還沒查到。",
+  "newLabel": "2027 新進榜",
+  "url": "https://guide.michelin.com/sg/en/article/michelin-guide-ceremony/philippines-full-selection-2027",
+  "linkText": "看米其林官方完整名單",
+  "summary": "菲律賓第二年有米其林。1 家二星、9 家一星都在馬尼拉和近郊，還有 31 家必比登，這裡列出馬尼拉一帶的 24 家，其餘 7 家在宿霧。",
+  "stars": [
+   {
+    "id": "ms-helm",
+    "name": "Helm",
+    "dish": "主廚套餐",
+    "addr": "馬卡蒂 The Shops at Ayala Triangle Gardens，Tower 2 三樓",
+    "price": "約 7,500 披索／人",
+    "tier": "二星餐廳",
+    "desc": "菲律賓目前唯一的二星，吧台座位很少，要很早訂。",
+    "map": "Helm Ayala Triangle Makati"
+   },
+   {
+    "id": "ms-flow",
+    "name": "FLOW",
+    "dish": "秘魯與菲律賓融合",
+    "addr": "馬卡蒂 Green Sun Hotel",
+    "tier": "一星餐廳，9 家",
+    "isNew": true,
+    "desc": "今年新摘星，價格訂位時再問。",
+    "map": "Flow restaurant Green Sun Makati"
+   },
+   {
+    "id": "ms-toyo",
+    "name": "Toyo Eatery",
+    "dish": "現代菲律賓菜",
+    "addr": "馬卡蒂 The Alley at Karrivin，2316 Chino Roces Ave Ext",
+    "price": "約 5,900–6,500 披索／人",
+    "tier": "一星餐廳，9 家",
+    "desc": "用發酵和在地食材重做家常菜，最多人討論的一家。",
+    "map": "Toyo Eatery Makati"
+   },
+   {
+    "id": "ms-hapag",
+    "name": "Hapag",
+    "dish": "菲律賓各地方菜",
+    "addr": "馬卡蒂 Rockwell，The Balmori Suites 七樓",
+    "price": "晚餐約 7,500 披索／人，午餐約 4,500 披索",
+    "tier": "一星餐廳，9 家",
+    "desc": "想吃星級又想省一點，就訂午餐。",
+    "map": "Hapag Balmori Suites Rockwell"
+   },
+   {
+    "id": "ms-inato",
+    "name": "Inatô",
+    "dish": "季節料理，8 個座位",
+    "addr": "馬卡蒂",
+    "price": "約 5,900 披索／人",
+    "tier": "一星餐廳，9 家",
+    "desc": "沒有紙本菜單，主廚看當天食材做。",
+    "map": "Inato restaurant Makati"
+   },
+   {
+    "id": "ms-kasa",
+    "name": "Kása Palma",
+    "dish": "東南亞與拉丁風套餐",
+    "addr": "馬卡蒂 Poblacion，6042 R. Palma St",
+    "price": "約 6,500–8,500 披索／人",
+    "tier": "一星餐廳，9 家",
+    "hours": "週二至週六晚餐",
+    "map": "Kasa Palma Poblacion Makati"
+   },
+   {
+    "id": "ms-celera",
+    "name": "Celera",
+    "dish": "現代亞洲菜",
+    "addr": "馬卡蒂 Comuna 三樓，238 Pablo Ocampo Sr. Ext",
+    "price": "約 5,600 披索起／人",
+    "tier": "一星餐廳，9 家",
+    "map": "Celera Comuna Makati"
+   },
+   {
+    "id": "ms-gallery",
+    "name": "Gallery by Chele",
+    "dish": "菲律賓在地食材創意菜",
+    "addr": "BGC Clipp Center 五樓",
+    "price": "約 5,800–7,200 披索／人",
+    "tier": "一星餐廳，9 家",
+    "map": "Gallery by Chele BGC"
+   },
+   {
+    "id": "ms-linamnam",
+    "name": "Linamnam",
+    "dish": "少見的地方菜",
+    "addr": "巴拉尼亞克 31 Greenvale 2，Marcelo Green Village",
+    "price": "約 6,500–8,500 披索／人",
+    "tier": "一星餐廳，9 家",
+    "desc": "開在住宅社區裡，叫車時地址要打完整。",
+    "map": "Linamnam Paranaque"
+   },
+   {
+    "id": "ms-asador",
+    "name": "Asador Alfonso",
+    "dish": "西班牙柴燒烤乳豬",
+    "addr": "甲米地省 Alfonso，離市區約 80 公里",
+    "price": "約 3,900–6,900 披索／人",
+    "tier": "一星餐廳，9 家",
+    "desc": "離大雅台不遠，可以和火山湖排同一天，但要包車。",
+    "map": "Asador Alfonso Cavite"
+   }
+  ],
+  "bib": [
+   {
+    "id": "mb-manam",
+    "name": "Manam at the Triangle",
+    "cat": "菲律賓菜",
+    "dish": "西瓜酸湯、脆 sisig",
+    "addr": "馬卡蒂 Ayala Triangle Gardens",
+    "map": "Manam at the Triangle Makati",
+    "price": "約 500–1,000 披索／人",
+    "desc": "每道菜都有大中小三種份量，一個人也能點很多樣。第一次吃菲律賓菜最推薦這家。",
+    "photo": "sisig",
+    "sample": true
+   },
+   {
+    "id": "mb-sarsa",
+    "name": "Sarsa",
+    "cat": "菲律賓菜",
+    "dish": "內格羅斯烤雞、牛骨湯 kansi",
+    "addr": "馬卡蒂 Legazpi Village，Rada Street",
+    "map": "Sarsa Kitchen Legazpi Makati",
+    "price": "約 500–1,000 披索／人",
+    "desc": "把烤雞 inasal 的味道做進各種菜裡。",
+    "photo": "inasal",
+    "sample": true
+   },
+   {
+    "id": "mb-che",
+    "name": "C.H.E. Bacolod Chicken House Express",
+    "cat": "菲律賓菜",
+    "dish": "巴科洛德烤雞",
+    "addr": "馬卡蒂",
+    "map": "Bacolod Chicken House Express Makati",
+    "isNew": true,
+    "desc": "今年新上榜的平價烤雞店，配蒜飯和雞油。",
+    "photo": "inasal",
+    "sample": true
+   },
+   {
+    "id": "mb-lampara",
+    "name": "Lampara",
+    "cat": "菲律賓菜",
+    "dish": "法式手法的菲律賓菜",
+    "addr": "馬卡蒂 Poblacion",
+    "map": "Lampara Poblacion Makati",
+    "price": "約 700–1,500 披索／人"
+   },
+   {
+    "id": "mb-cabel",
+    "name": "Cabel",
+    "cat": "菲律賓菜",
+    "dish": "民答那峨風味",
+    "addr": "馬尼拉市 San Miguel",
+    "map": "Cabel restaurant San Miguel Manila",
+    "price": "約 700–1,000 披索／人",
+    "desc": "在總統府附近的老宅裡吃南部菜。"
+   },
+   {
+    "id": "mb-azela",
+    "name": "Azela",
+    "cat": "菲律賓菜",
+    "dish": "必比登推介",
+    "addr": "馬尼拉市",
+    "map": "Azela restaurant Manila",
+    "isNew": true
+   },
+   {
+    "id": "mb-cochi",
+    "name": "COCHI",
+    "cat": "菲律賓菜",
+    "dish": "香草烤乳豬",
+    "addr": "BGC",
+    "map": "COCHI BGC Taguig",
+    "price": "約 1,200–2,000 披索／人",
+    "desc": "專做脆皮乳豬，兩個人以上去比較划算。",
+    "photo": "lechon",
+    "sample": true
+   },
+   {
+    "id": "mb-morning",
+    "name": "Morning Sun Eatery",
+    "cat": "菲律賓菜",
+    "dish": "伊洛卡諾小吃",
+    "addr": "奎松市 Project 4",
+    "map": "Morning Sun Eatery Project 4 Quezon City",
+    "price": "豬肉 kilawen、dinakdakan 各約 90 披索",
+    "desc": "全榜最便宜的一家，自助餐式小店。招牌賣得很快，早點去。"
+   },
+   {
+    "id": "mb-palm",
+    "name": "Palm Grill",
+    "cat": "菲律賓菜",
+    "dish": "三寶顏與蘇祿菜",
+    "addr": "奎松市",
+    "map": "Palm Grill Quezon City",
+    "desc": "烤過的椰子和香料，菲律賓少見的穆斯林風味。"
+   },
+   {
+    "id": "mb-butcher",
+    "name": "BUTCHER BOY",
+    "cat": "異國料理",
+    "dish": "必比登推介",
+    "addr": "拉斯皮納斯 Las Piñas",
+    "map": "Butcher Boy Las Pinas"
+   },
+   {
+    "id": "mb-kumba",
+    "name": "Kumba",
+    "cat": "異國料理",
+    "dish": "亞洲小菜",
+    "addr": "巴拉尼亞克 BF Homes",
+    "map": "Kumba BF Homes Paranaque",
+    "price": "約 700–1,500 披索／人",
+    "desc": "菜單混合菲律賓、中國、台灣和日本口味，還有刈包。"
+   },
+   {
+    "id": "mb-pilya",
+    "name": "Pilya's Kitchen",
+    "cat": "異國料理",
+    "dish": "手拉寬麵",
+    "addr": "馬卡蒂 Rockwell，The Grid Food Market",
+    "map": "Pilya's Kitchen The Grid Rockwell",
+    "price": "麵約 430–570 披索"
+   },
+   {
+    "id": "mb-under",
+    "name": "The Underbelly",
+    "cat": "異國料理",
+    "dish": "豚骨拉麵",
+    "addr": "馬卡蒂 The Alley at Karrivin",
+    "map": "The Underbelly Karrivin Makati"
+   },
+   {
+    "id": "mb-lapita",
+    "name": "La Pita",
+    "cat": "異國料理",
+    "dish": "中東菜",
+    "addr": "馬卡蒂 Poblacion",
+    "map": "La Pita Poblacion Makati",
+    "price": "鷹嘴豆泥約 460 披索"
+   },
+   {
+    "id": "mb-franco",
+    "name": "Taquería Franco",
+    "cat": "異國料理",
+    "dish": "墨西哥塔可",
+    "addr": "馬卡蒂 Salcedo Village",
+    "map": "Taqueria Franco Salcedo Makati"
+   },
+   {
+    "id": "mb-tacos",
+    "name": "Los Tacos",
+    "cat": "異國料理",
+    "dish": "墨西哥塔可",
+    "addr": "BGC One Uptown Residences",
+    "map": "Los Tacos Uptown BGC",
+    "price": "約 500–1,500 披索／人"
+   },
+   {
+    "id": "mb-bolero",
+    "name": "Bolero",
+    "cat": "異國料理",
+    "dish": "炭烤與西班牙小菜",
+    "addr": "BGC Verve Residences Tower 2",
+    "map": "Bolero Verve Residences BGC",
+    "price": "餡餅約 690 披索，烤串約 2,890 披索",
+    "desc": "必比登裡偏貴的一家。"
+   },
+   {
+    "id": "mb-brick",
+    "name": "Brick Corner",
+    "cat": "異國料理",
+    "dish": "北印度菜",
+    "addr": "BGC Forbestown Road",
+    "map": "Brick Corner Forbestown BGC",
+    "price": "約 500–1,000 披索／人"
+   },
+   {
+    "id": "mb-emha",
+    "name": "Em Hà Nội",
+    "cat": "異國料理",
+    "dish": "河內雞肉河粉",
+    "addr": "BGC F1 Hotel",
+    "map": "Em Ha Noi F1 Hotel BGC"
+   },
+   {
+    "id": "mb-some",
+    "name": "SOME THAI",
+    "cat": "異國料理",
+    "dish": "泰國菜",
+    "addr": "奎松市 Tomas Morato",
+    "map": "Some Thai Tomas Morato",
+    "price": "約 500–1,000 披索／人"
+   },
+   {
+    "id": "mb-dako",
+    "name": "Balay Dako",
+    "cat": "近郊與外省",
+    "dish": "菲律賓家常菜",
+    "addr": "大雅台 Tagaytay",
+    "map": "Balay Dako Tagaytay",
+    "isNew": true,
+    "desc": "看著塔爾湖吃飯，排大雅台一日遊時剛好。假日要排隊。",
+    "photo": "bulalo",
+    "sample": true
+   },
+   {
+    "id": "mb-bawai",
+    "name": "Bawai's Vietnamese Kitchen",
+    "cat": "近郊與外省",
+    "dish": "越南菜",
+    "addr": "甲米地省 Cavite",
+    "map": "Bawai's Vietnamese Kitchen",
+    "isNew": true
+   },
+   {
+    "id": "mb-apag",
+    "name": "Apag Marangle",
+    "cat": "近郊與外省",
+    "dish": "邦板牙鄉村菜",
+    "addr": "邦板牙省 Guagua",
+    "map": "Apag Marangle Guagua Pampanga",
+    "isNew": true
+   },
+   {
+    "id": "mb-tito",
+    "name": "Tito Boy",
+    "cat": "近郊與外省",
+    "dish": "必比登推介",
+    "addr": "邦板牙省 Clark",
+    "map": "Tito Boy Clark Pampanga",
+    "isNew": true
+   }
+  ],
+  "facts": [
+   {
+    "t": "住哪裡最好吃",
+    "d": "馬卡蒂和 BGC 加起來就有一半以上的名單，住這兩區最省車程。"
+   },
+   {
+    "t": "最省錢的吃法",
+    "d": "奎松市的 Morning Sun Eatery 一份約 90 披索。星級想省就訂 Hapag 的午餐。"
+   },
+   {
+    "t": "訂位和服裝",
+    "d": "星級多半在官網預付訂金。服裝整齊就好，不要穿夾腳拖。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "市區看起來很近，塞車時 5 公里也能走一小時。一天只排一到兩區，國家博物館都免費。",
+  "indoor": [
+   {
+    "id": "m-fine",
+    "name": "國家美術館",
+    "area": "王城與馬尼拉灣",
+    "local": "National Museum of Fine Arts",
+    "addr": "Padre Burgos Ave，黎剎公園旁",
+    "hours": "每天 09:00–18:00",
+    "price": "免費",
+    "time": "1.5–2 小時",
+    "desc": "一進門就是寬 7 公尺多的《Spoliarium》，菲律賓最有名的畫。大背包要寄放。",
+    "photo": "museum",
+    "map": "National Museum of Fine Arts Manila"
+   },
+   {
+    "id": "m-nature",
+    "name": "自然史博物館",
+    "area": "王城與馬尼拉灣",
+    "local": "National Museum of Natural History",
+    "addr": "黎剎公園 Agrifina Circle",
+    "hours": "每天 09:00–18:00",
+    "price": "免費",
+    "time": "2 小時",
+    "desc": "中庭有一座 DNA 造型的「生命之樹」，還有巨鱷 Lolong 的標本。假日排隊久。",
+    "photo": "nature",
+    "map": "National Museum of Natural History Manila"
+   },
+   {
+    "id": "m-anthro",
+    "name": "人類學博物館",
+    "area": "王城與馬尼拉灣",
+    "local": "National Museum of Anthropology",
+    "addr": "黎剎公園 Agrifina Circle",
+    "hours": "每天 09:00–18:00",
+    "price": "免費",
+    "time": "1.5 小時",
+    "desc": "沉船寶物、巴拉望古甕和各族傳統服飾，就在自然史博物館對面。",
+    "map": "National Museum of Anthropology Manila"
+   },
+   {
+    "id": "m-agustin",
+    "name": "聖奧古斯丁教堂與博物館",
+    "area": "王城與馬尼拉灣",
+    "local": "San Agustin Church",
+    "addr": "王城 General Luna St",
+    "hours": "博物館 12:00–13:00 午休",
+    "price": "博物館 200 披索",
+    "time": "1–1.5 小時",
+    "desc": "菲律賓最老的石造教堂，1607 年完工，世界遺產。天花板的立體雕花其實是畫的。",
+    "photo": "agustin",
+    "map": "San Agustin Church Intramuros"
+   },
+   {
+    "id": "m-casa",
+    "name": "Casa Manila",
+    "area": "王城與馬尼拉灣",
+    "local": "Casa Manila",
+    "addr": "王城 General Luna St，教堂對面",
+    "hours": "週一休",
+    "price": "75 披索",
+    "time": "40 分鐘",
+    "desc": "重建的西班牙時代富商豪宅，中庭很好拍。",
+    "map": "Casa Manila Museum"
+   },
+   {
+    "id": "m-museo",
+    "name": "王城博物館",
+    "area": "王城與馬尼拉灣",
+    "local": "Museo de Intramuros",
+    "addr": "王城 Arzobispo St",
+    "hours": "週一休",
+    "price": "150 披索",
+    "time": "1 小時",
+    "desc": "收藏殖民時期的宗教木雕，冷氣很足。",
+    "map": "Museo de Intramuros"
+   },
+   {
+    "id": "m-ayala",
+    "name": "阿亞拉博物館",
+    "area": "馬卡蒂與 BGC",
+    "local": "Ayala Museum",
+    "addr": "馬卡蒂 Greenbelt Park",
+    "hours": "週二至週日 10:00–18:00",
+    "price": "外國人約 425–750 披索，以官網為準",
+    "time": "2 小時",
+    "desc": "一千多件前殖民時期的黃金，和 60 個講歷史的小模型。",
+    "map": "Ayala Museum Makati"
+   },
+   {
+    "id": "m-mind",
+    "name": "The Mind Museum",
+    "area": "馬卡蒂與 BGC",
+    "local": "The Mind Museum",
+    "addr": "BGC JY Campos Park",
+    "hours": "週二至週日 09:00–18:00",
+    "price": "3 小時票 625 披索",
+    "time": "3 小時",
+    "desc": "科學館，有實際大小的暴龍骨架，帶小孩很適合。",
+    "map": "The Mind Museum BGC"
+   },
+   {
+    "id": "m-ocean",
+    "name": "馬尼拉海洋公園",
+    "area": "王城與馬尼拉灣",
+    "local": "Manila Ocean Park",
+    "addr": "黎剎公園後方",
+    "hours": "每天 10:00–18:00",
+    "price": "線上票約 950 披索起",
+    "time": "3 小時",
+    "desc": "下雨天的備案，看完剛好接馬尼拉灣夕陽。",
+    "map": "Manila Ocean Park"
+   },
+   {
+    "id": "m-tsinoy",
+    "name": "菲華歷史博物館",
+    "area": "王城與馬尼拉灣",
+    "local": "Bahay Tsinoy",
+    "addr": "王城 Anda St 與 Cabildo St 口",
+    "price": "100 披索",
+    "time": "1 小時",
+    "desc": "看華人怎麼從王城外的市集，變成菲律賓社會的一部分。",
+    "map": "Bahay Tsinoy Museum"
+   },
+   {
+    "id": "m-pinto",
+    "name": "Pinto 美術館",
+    "area": "近郊一日",
+    "local": "Pintô Art Museum",
+    "addr": "安蒂波洛 1 Sierra Madre St，Grand Heights",
+    "hours": "週二至週日 10:00–18:00",
+    "price": "300 披索",
+    "time": "2–3 小時",
+    "desc": "六棟白色展館散在山坡花園裡。看菲律賓當代藝術最好的地方。",
+    "photo": "pinto",
+    "map": "Pinto Art Museum Antipolo"
+   },
+   {
+    "id": "m-moa",
+    "name": "SM Mall of Asia",
+    "area": "王城與馬尼拉灣",
+    "local": "SM Mall of Asia",
+    "addr": "帕賽灣區 Seaside Blvd",
+    "hours": "約 10:00–22:00",
+    "price": "免費",
+    "time": "2–3 小時",
+    "desc": "超大商場，有溜冰場和超市。後面的海堤是看夕陽最方便的地方。",
+    "map": "SM Mall of Asia"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "m-fort",
+    "name": "聖地牙哥堡",
+    "area": "王城與馬尼拉灣",
+    "local": "Fort Santiago",
+    "addr": "王城北端",
+    "hours": "平日 08:00–22:00，週末 06:00 起",
+    "price": "75 披索",
+    "time": "1.5 小時",
+    "desc": "西班牙人蓋的石堡，國父黎剎 1896 年在這裡被關到行刑當天。",
+    "photo": "fort",
+    "map": "Fort Santiago Manila"
+   },
+   {
+    "id": "m-cathedral",
+    "name": "馬尼拉大教堂",
+    "area": "王城與馬尼拉灣",
+    "local": "Manila Cathedral",
+    "addr": "王城 Plaza Roma",
+    "hours": "白天，彌撒時不要走動拍照",
+    "price": "免費",
+    "time": "30 分鐘",
+    "desc": "前後蓋了八次，現在這座是二戰後 1958 年重建的。",
+    "photo": "cathedral",
+    "map": "Manila Cathedral"
+   },
+   {
+    "id": "m-rizal",
+    "name": "黎剎公園",
+    "area": "王城與馬尼拉灣",
+    "local": "Rizal Park (Luneta)",
+    "addr": "Roxas Boulevard",
+    "hours": "約 05:00–22:00",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "黎剎的紀念碑全天有衛兵站崗。離碑旁 0 公里起點很近。",
+    "photo": "rizal",
+    "map": "Rizal Monument Manila"
+   },
+   {
+    "id": "m-bay",
+    "name": "馬尼拉灣夕陽",
+    "area": "王城與馬尼拉灣",
+    "local": "Manila Bay",
+    "addr": "Roxas Boulevard 或 Mall of Asia 海堤",
+    "hours": "日落前半小時到",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "天空會從金色變成紫紅色。乾季最漂亮。",
+    "photo": "bay",
+    "map": "Manila Baywalk Dolomite Beach"
+   },
+   {
+    "id": "m-binondo",
+    "name": "岷倫洛中國城",
+    "area": "華人區與奎阿坡",
+    "local": "Binondo",
+    "addr": "Ongpin St 與岷倫洛教堂一帶",
+    "hours": "白天，早上最好",
+    "price": "免費",
+    "time": "3–4 小時",
+    "desc": "1594 年成立，常被稱為世界最老的中國城。空著肚子來。",
+    "photo": "binondo",
+    "map": "Binondo Church"
+   },
+   {
+    "id": "m-quiapo",
+    "name": "奎阿坡教堂與市場",
+    "area": "華人區與奎阿坡",
+    "local": "Quiapo Church",
+    "addr": "Plaza Miranda",
+    "hours": "白天",
+    "price": "免費",
+    "time": "1 小時",
+    "desc": "供奉黑耶穌像，門口賣各色許願蠟燭和草藥。",
+    "warn": "扒手多，手機和錢包收好，天黑前離開。",
+    "photo": "quiapo",
+    "map": "Quiapo Church"
+   },
+   {
+    "id": "m-bgc",
+    "name": "BGC 與 High Street",
+    "area": "馬卡蒂與 BGC",
+    "local": "Bonifacio Global City",
+    "addr": "塔吉格 Taguig",
+    "hours": "全天，商店約 11:00–22:00",
+    "price": "免費",
+    "time": "半天",
+    "desc": "全市最好走路的一區，有大面積壁畫、書店和狗狗公園。",
+    "photo": "bgc",
+    "map": "Bonifacio High Street"
+   },
+   {
+    "id": "m-tagaytay",
+    "name": "大雅台看塔爾火山",
+    "area": "近郊一日",
+    "local": "Tagaytay",
+    "addr": "甲米地省，離市區約 60 公里",
+    "price": "巴士約 100–120 披索",
+    "time": "一天",
+    "desc": "湖中有火山，火山裡又有湖。山上比市區涼，多雲時會什麼都看不到，早上去機會大。",
+    "warn": "塔爾火山 2026 年 12 月 25 日是第 1 級警戒，火山島禁止進入。出發前再看一次 PHIVOLCS。",
+    "photo": "taal",
+    "map": "Tagaytay Picnic Grove"
+   },
+   {
+    "id": "m-corregidor",
+    "name": "科雷希多島",
+    "area": "近郊一日",
+    "local": "Corregidor Island",
+    "addr": "馬尼拉灣口",
+    "price": "直達船班一日遊約 6,850 披索，從 Mariveles 併團約 2,800 披索",
+    "time": "一天",
+    "desc": "二戰的「東方直布羅陀」，營房和巨砲都還在原地。",
+    "warn": "船班常因天候取消，訂之前先確認最近有沒有開。",
+    "photo": "corregidor",
+    "map": "Corregidor Island"
+   },
+   {
+    "id": "m-pagsanjan",
+    "name": "百勝灘瀑布",
+    "area": "近郊一日",
+    "local": "Pagsanjan Falls",
+    "addr": "內湖省，離市區約 100 公里",
+    "price": "一日遊約 2,500–3,500 披索",
+    "time": "一天",
+    "desc": "兩名船夫推著獨木舟闖過急流，到瀑布底下淋水。",
+    "warn": "一定會濕。大雨後不要去，要求穿救生衣。",
+    "photo": "pagsanjan",
+    "map": "Pagsanjan Falls"
+   },
+   {
+    "id": "m-baguio",
+    "name": "碧瑤",
+    "area": "呂宋北部",
+    "local": "Baguio",
+    "addr": "馬尼拉以北約 250 公里",
+    "price": "巴士約 680–1,035 披索",
+    "time": "兩天",
+    "desc": "海拔約 1,500 公尺的夏都，松樹、草莓和夜市。",
+    "photo": "baguio",
+    "map": "Burnham Park Baguio"
+   },
+   {
+    "id": "m-sagada",
+    "name": "薩加達懸棺",
+    "area": "呂宋北部",
+    "local": "Sagada",
+    "addr": "高山省",
+    "price": "登記費約 50 披索，嚮導約 200–300 披索",
+    "time": "兩天",
+    "desc": "把棺木掛在石灰岩壁上，讓祖先離天空近一點。山谷很安靜。",
+    "warn": "這是真的墓地，要跟嚮導走，不碰、不敲、不大聲喊。",
+    "photo": "sagada",
+    "map": "Echo Valley Sagada"
+   },
+   {
+    "id": "m-banaue",
+    "name": "巴納威梯田",
+    "area": "呂宋北部",
+    "local": "Banaue Rice Terraces",
+    "addr": "伊富高省",
+    "price": "環境費約 20 披索",
+    "time": "一天",
+    "desc": "沿路有好幾個觀景台。請穿傳統服飾的長輩合照，習慣上會給一點小費。",
+    "photo": "banaue",
+    "map": "Banaue Rice Terraces viewpoint"
+   },
+   {
+    "id": "m-batad",
+    "name": "巴塔德梯田",
+    "area": "呂宋北部",
+    "local": "Batad Rice Terraces",
+    "addr": "伊富高省 Batad 村",
+    "price": "入村費約 50 披索，嚮導一團約 1,000–1,500 披索",
+    "time": "一天",
+    "desc": "世界遺產裡最壯觀的一片，像露天劇場。4 到 5 月和 10 到 11 月最綠。",
+    "warn": "只能走路進去，坡很陡，下雨路滑。",
+    "photo": "batad",
+    "map": "Batad Rice Terraces"
+   },
+   {
+    "id": "m-vigan",
+    "name": "維干古城",
+    "area": "呂宋北部",
+    "local": "Vigan",
+    "addr": "南伊洛科斯省",
+    "price": "馬尼拉直達巴士約 943–1,160 披索",
+    "time": "兩天",
+    "desc": "1999 年列入世界遺產，躲過二戰轟炸的西班牙老街。",
+    "photo": "vigan",
+    "map": "Calle Crisologo Vigan"
+   }
+  ],
+  "trips": [
+   {
+    "name": "Villa Escudero 椰子莊園",
+    "local": "Villa Escudero",
+    "far": "車程約 2 到 3 小時",
+    "desc": "腳泡在人工瀑布的水裡吃午餐，一日遊約 1,800–2,100 披索。假日要先訂。"
+   },
+   {
+    "name": "長灘島、巴拉望、宿霧",
+    "local": "Boracay, Palawan, Cebu",
+    "far": "國內線約 1 到 1.5 小時",
+    "desc": "要看海就飛離島，至少排 3 晚。國內線常延誤，不要和回台灣的班機排同一天。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "想省時間就去 SM 商場裡的 Kultura，伴手禮全都有而且標價清楚。肉類和新鮮芒果都不能帶回台灣。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "mg-mango",
+      "name": "芒果乾",
+      "local": "Dried Mangoes",
+      "photo": "mango",
+      "where": "Kultura、超市，Cebu Best 和 7D 最常見",
+      "price": "200 克禮盒約 369 披索，超市散包更便宜",
+      "desc": "偏軟、甜中帶酸。買有完整包裝的，新鮮芒果不能帶。",
+      "map": "Kultura Filipino SM Makati"
+     },
+     {
+      "id": "mg-hopia",
+      "name": "紫薯餅",
+      "local": "Ube Hopia",
+      "photo": "hopia",
+      "where": "永美珍 Eng Bee Tin，機場也有",
+      "price": "約 42 披索起",
+      "desc": "皮酥餡綿，保存期短，最後一天再買。避開有豬肉的口味。",
+      "map": "Eng Bee Tin Ongpin"
+     },
+     {
+      "id": "mg-ube",
+      "name": "紫薯醬",
+      "local": "Ube Halaya",
+      "photo": "ube",
+      "sample": true,
+      "where": "超市、Kultura；碧瑤的 Good Shepherd 最有名",
+      "price": "依品牌不同，現場比價",
+      "desc": "塗吐司、配冰淇淋。玻璃罐放託運。",
+      "map": "Good Shepherd Convent Baguio"
+     },
+     {
+      "id": "mg-coffee",
+      "name": "巴拉科咖啡",
+      "local": "Kapeng Barako",
+      "photo": "barako",
+      "where": "Kultura、超市",
+      "price": "一包約 249–319 披索",
+      "desc": "巴丹加斯的賴比瑞亞豆，味道濃、香氣重。要買烘焙過的。",
+      "map": "Kultura Filipino SM Mall of Asia"
+     },
+     {
+      "id": "mg-choco",
+      "name": "巧克力與可可塊",
+      "local": "Tablea",
+      "art": "chocolate",
+      "where": "超市、Kultura，牌子有 Auro、Malagos",
+      "price": "約 109–199 披索起",
+      "desc": "菲律賓自己種可可。tablea 是煮熱可可用的，不是直接吃。",
+      "map": "Kultura Filipino SM Makati"
+     }
+    ]
+   },
+   {
+    "group": "工藝與紀念品",
+    "items": [
+     {
+      "id": "mg-pearl",
+      "name": "珍珠",
+      "local": "South Sea Pearls",
+      "art": "pearl",
+      "where": "Greenhills 購物中心",
+      "price": "耳環約 1,500–20,000 披索",
+      "desc": "淡水珠便宜，南洋金珠很貴，兩種差很多。要求寫在收據上，可以殺價。",
+      "map": "Greenhills Shopping Center pearls"
+     },
+     {
+      "id": "mg-bag",
+      "name": "麻蕉與藺草編織包",
+      "local": "Abaca Bag",
+      "art": "bag",
+      "where": "Kultura、王城紀念品店",
+      "price": "約 500–5,000 披索",
+      "desc": "輕又耐用。挑乾燥、沒有發霉或蟲孔的。",
+      "map": "Kultura Filipino SM Makati"
+     },
+     {
+      "id": "mg-barong",
+      "name": "巴隆襯衫",
+      "local": "Barong Tagalog",
+      "photo": "barong",
+      "sample": true,
+      "where": "Kultura、SM 百貨",
+      "price": "依布料差很多，鳳梨纖維最貴",
+      "desc": "半透明的刺繡國服。照片是國家博物館的鳳梨纖維藏品，平價的是混紡。",
+      "map": "Kultura Filipino SM Makati"
+     },
+     {
+      "id": "mg-jeep",
+      "name": "小吉普尼模型",
+      "local": "Jeepney Miniature",
+      "art": "jeepneytoy",
+      "where": "Kultura、王城紀念品店",
+      "price": "依大小不同，現場比價",
+      "desc": "每台花色都不一樣，體積小好帶。",
+      "map": "Intramuros souvenir shop"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "炸豬皮 chicharon、香腸 longganisa、鹹牛肉罐頭、肉鬆麵包、吃剩的炸雞都不能帶。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "新鮮水果不行",
+    "d": "芒果、山竹、椰子都不能帶，加工過的芒果乾可以。沒把握就走紅線先申報。"
+   },
+   {
+    "t": "子彈造型的東西不要買",
+    "d": "用真彈殼做的鑰匙圈在機場安檢會惹上大麻煩，外交部也特別提醒過。"
+   },
+   {
+    "t": "貝殼、珊瑚、玳瑁",
+    "d": "玳瑁、硨磲和珊瑚屬於保育類，買賣和帶出境都可能違法。"
+   },
+   {
+    "t": "帶現金的上限",
+    "d": "披索最多帶 5 萬進出境，外幣超過 1 萬美元要申報。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "馬尼拉被西班牙統治三百多年，又被美國統治近五十年，二戰時幾乎全毀。這些事都還留在街名、教堂和食物裡。",
+  "events": [
+   {
+    "y": "1500 年代前",
+    "t": "帕西格河口的王國",
+    "d": "河口有 Maynila 和 Tondo 等聚落，和中國、汶萊做生意，留下很多黃金飾品。",
+    "see": "阿亞拉博物館"
+   },
+   {
+    "y": "1571",
+    "t": "西班牙人建城",
+    "d": "黎牙實比把這裡定為首都，後來蓋起城牆，就是現在的王城。",
+    "see": "王城",
+    "photo": "fort"
+   },
+   {
+    "y": "1565–1815",
+    "t": "大帆船貿易",
+    "d": "中國絲綢從馬尼拉運到墨西哥，換回美洲的白銀，也帶來辣椒、玉米和番茄。",
+    "see": "人類學博物館"
+   },
+   {
+    "y": "1594",
+    "t": "岷倫洛成立",
+    "d": "西班牙總督把河對岸的土地給改信天主教的華人住，成了最早的中國城。",
+    "see": "岷倫洛",
+    "photo": "binondo"
+   },
+   {
+    "y": "1607",
+    "t": "聖奧古斯丁教堂完工",
+    "d": "撐過多次大地震，也是王城裡二戰後唯一還站著的教堂。",
+    "see": "聖奧古斯丁教堂",
+    "photo": "agustin"
+   },
+   {
+    "y": "1762–1764",
+    "t": "英國占領兩年",
+    "d": "七年戰爭時英軍攻下馬尼拉，後來依和約還給西班牙。"
+   },
+   {
+    "y": "1884",
+    "t": "盧納的畫得金牌",
+    "d": "胡安・盧納的《Spoliarium》在馬德里得獎，用羅馬競技場的死者比喻被殖民的人。",
+    "see": "國家美術館",
+    "photo": "spoliarium"
+   },
+   {
+    "y": "1896",
+    "t": "黎剎遭槍決",
+    "d": "醫生作家黎剎寫小說批評殖民政府，12 月 30 日被處死，革命全面爆發。",
+    "see": "聖地牙哥堡、黎剎公園",
+    "photo": "rizal"
+   },
+   {
+    "y": "1898",
+    "t": "宣布獨立，卻換了統治者",
+    "d": "6 月 12 日宣布獨立，年底西班牙卻以兩千萬美元把菲律賓讓給美國。"
+   },
+   {
+    "y": "1942",
+    "t": "日本占領",
+    "d": "科雷希多島在 5 月失守，美菲聯軍投降。",
+    "see": "科雷希多島",
+    "photo": "corregidor"
+   },
+   {
+    "y": "1945",
+    "t": "馬尼拉戰役",
+    "d": "一個月的巷戰，約十萬平民喪生，王城幾乎夷為平地。",
+    "see": "王城的 Memorare 紀念碑"
+   },
+   {
+    "y": "1946",
+    "t": "正式獨立",
+    "d": "7 月 4 日脫離美國。後來國慶日改回 6 月 12 日。"
+   },
+   {
+    "y": "1986",
+    "t": "人民力量革命",
+    "d": "上百萬人走上 EDSA 大道，四天後馬可仕流亡夏威夷。",
+    "see": "EDSA 紀念堂"
+   },
+   {
+    "y": "2025",
+    "t": "第一本米其林",
+    "d": "菲律賓首度有米其林指南，Helm 拿下二星。",
+    "see": "米其林頁"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "聖誕節過四個月",
+     "d": "九月一到就開始放聖誕歌，叫做「ber months」，因為 September 到 December 都是 ber 結尾。"
+    },
+    {
+     "t": "吉普尼的祖先是軍車",
+     "d": "二戰後美軍留下很多吉普車，居民把車身拉長、畫滿圖案，就成了公車。"
+    },
+    {
+     "t": "國旗可以倒過來掛",
+     "d": "平時藍色在上，戰爭時紅色在上。"
+    },
+    {
+     "t": "廁所叫 CR",
+     "d": "是 comfort room 的縮寫，問 toilet 有時候對方會愣一下。"
+    },
+    {
+     "t": "嘴巴也能指路",
+     "d": "菲律賓人會噘嘴朝一個方向點一下，意思是「在那邊」。"
+    },
+    {
+     "t": "人人都有綽號",
+     "d": "Bongbong、Bing、Jun、Baby 都很常見，連總統也用綽號。"
+    },
+    {
+     "t": "一天吃五餐",
+     "d": "三餐之間還有兩次 merienda 點心時間，下午三四點小吃店最熱鬧。"
+    }
+   ]
+  },
+  {
+   "group": "健康與安全",
+   "items": [
+    {
+     "t": "哪裡住比較安心",
+     "d": "BGC 和馬卡蒂最適合第一次來的人。天黑後不要在 Tondo、奎阿坡、Ermita 和帕賽的小巷走路。"
+    },
+    {
+     "t": "手機別拿在馬路邊",
+     "d": "騎機車搶手機的案子不少。查地圖時站進店裡。"
+    },
+    {
+     "t": "水和冰",
+     "d": "自來水不要喝，刷牙也用瓶裝水比較保險。路邊攤的冰塊能避就避。"
+    },
+    {
+     "t": "貓狗不要摸",
+     "d": "菲律賓有狂犬病。被咬、抓傷或舔到傷口，先用肥皂和清水沖 15 分鐘，馬上就醫打疫苗。"
+    },
+    {
+     "t": "防蚊",
+     "d": "有登革熱，雨季最多。用含敵避或派卡瑞丁的防蚊液，回國兩週內發燒要告訴醫師去過哪裡。"
+    },
+    {
+     "t": "颱風天",
+     "d": "6 到 11 月班機、船和山區巴士會說停就停。保險買含旅程延誤的。"
+    },
+    {
+     "t": "南部島嶼另外查",
+     "d": "民答那峨和蘇祿一帶的警示和馬尼拉不同，想去要先看領事局的國家分區說明。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "叫車只用 Grab",
+     "d": "路邊計程車常不跳表。上車前核對車牌，尖峰時要等 20 分鐘以上。"
+    },
+    {
+     "t": "換錢帶美金",
+     "d": "台幣在當地很難換。帶乾淨、新版的美金百元鈔，到商場裡的換匯所換，當場數清楚。"
+    },
+    {
+     "t": "小鈔要多留",
+     "d": "吉普尼、三輪車、小吃店常說找不開。超市和便利商店可以換開大鈔。"
+    },
+    {
+     "t": "進商場要看包包",
+     "d": "門口警衛會檢查，是例行公事。打開拉鍊給他看就好。"
+    },
+    {
+     "t": "小費",
+     "d": "帳單有 10% 服務費就不用給。沒有的話留 5% 到 10%，行李員約 50 披索。"
+    },
+    {
+     "t": "冷氣很冷",
+     "d": "商場、巴士和電影院都像冰箱，熱帶也要帶外套。"
+    },
+    {
+     "t": "教堂的穿著",
+     "d": "進教堂不要穿背心和短到大腿的褲子，彌撒進行時不走動。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以馬尼拉進出設計，近郊都是當天來回。天數含抵達與離開當天，班機太晚就把第一天減半。免簽最多 14 天，排 15 天以上要先辦 ETA。",
+  "default": 5,
+  "library": {
+   "m1": {
+    "title": "抵達，先住 BGC 或馬卡蒂",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "中午",
+      "t": "機場叫 Grab 到飯店",
+      "d": "到 BGC 約 300–600 披索，到馬卡蒂約 300–500 披索。16 點以後很塞。"
+     },
+     {
+      "w": "下午",
+      "t": "Bonifacio High Street",
+      "d": "露天購物街，壁畫多，走起來最輕鬆的一區。"
+     },
+     {
+      "w": "晚上",
+      "t": "第一餐吃菲律賓菜",
+      "d": "點酸湯 sinigang、鐵板 sisig，份量是大家分著吃的。"
+     }
+    ]
+   },
+   "m2": {
+    "title": "王城、國家博物館與馬尼拉灣夕陽",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "聖地牙哥堡",
+      "d": "門票 75 披索，早點去比較涼。沿著地上的銅腳印，是黎剎走向刑場的路。"
+     },
+     {
+      "w": "上午",
+      "t": "聖奧古斯丁教堂與馬尼拉大教堂",
+      "d": "教堂博物館 200 披索，12:00–13:00 午休。"
+     },
+     {
+      "w": "下午",
+      "t": "國家美術館與自然史博物館",
+      "d": "兩間都免費，週一也開。先看美術館的《Spoliarium》。"
+     },
+     {
+      "w": "傍晚",
+      "t": "黎剎公園與馬尼拉灣",
+      "d": "日落約在 17:30 到 18:30 之間。天黑後叫車離開，不要走小路。"
+     }
+    ],
+    "city": true
+   },
+   "m3": {
+    "title": "世界最老的中國城與奎阿坡",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "岷倫洛教堂",
+      "d": "中國城的起點，外牆是紅白相間的石材。"
+     },
+     {
+      "w": "上午",
+      "t": "一路吃過去",
+      "d": "水餃、春捲、炸雞、紫薯餅，每家點一份分著吃，準備小鈔。"
+     },
+     {
+      "w": "下午",
+      "t": "奎阿坡教堂與市場",
+      "d": "包包背前面，手機收好。"
+     },
+     {
+      "w": "傍晚",
+      "t": "回飯店休息",
+      "d": "不建議天黑後在這一區走路。"
+     }
+    ],
+    "city": true
+   },
+   "m4": {
+    "title": "馬卡蒂、阿亞拉博物館與 Poblacion",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "阿亞拉博物館",
+      "d": "看前殖民時期的黃金飾品，和 60 個立體模型講完菲律賓史。"
+     },
+     {
+      "w": "中午",
+      "t": "Ayala Triangle 午餐",
+      "d": "Manam 是必比登，西瓜酸湯和脆 sisig 有名。"
+     },
+     {
+      "w": "下午",
+      "t": "Greenbelt 商場",
+      "d": "冷氣很強，帶薄外套。"
+     },
+     {
+      "w": "晚上",
+      "t": "Poblacion",
+      "d": "酒吧和小餐館最密集的一區，回程叫 Grab。"
+     }
+    ],
+    "city": true,
+    "closed": [
+     1
+    ],
+    "closedWhat": "阿亞拉博物館"
+   },
+   "mp": {
+    "title": "安蒂波洛的 Pinto 美術館",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "叫車到安蒂波洛",
+      "d": "車程抓 1 到 1.5 小時，避開上班車潮。"
+     },
+     {
+      "w": "上午",
+      "t": "Pinto 美術館",
+      "d": "門票 300 披索。白牆、花園和大型壁畫，可以拍一整個上午。"
+     },
+     {
+      "w": "中午",
+      "t": "在附近吃午餐",
+      "d": "館內有咖啡館。"
+     },
+     {
+      "w": "下午",
+      "t": "回市區，去按摩或逛超市",
+      "d": ""
+     }
+    ],
+    "city": true,
+    "closed": [
+     1
+    ],
+    "closedWhat": "Pinto 美術館"
+   },
+   "mt": {
+    "title": "大雅台看塔爾火山",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "PITX 或 Buendia 搭巴士",
+      "d": "車資約 100–120 披索，車程 2 到 3 小時。也可以包車。"
+     },
+     {
+      "w": "中午",
+      "t": "吃牛骨湯 bulalo",
+      "d": "Mahogany 市場樓上一整排都是，對著冷風喝熱湯。"
+     },
+     {
+      "w": "下午",
+      "t": "山脊看塔爾湖",
+      "d": "只能從山上看。火山島是永久危險區，不能登島，也不要搭船下湖。"
+     },
+     {
+      "w": "晚上",
+      "t": "回馬尼拉",
+      "d": "回程很會塞，不要接當晚的飛機。"
+     }
+    ],
+    "city": true
+   },
+   "mc": {
+    "title": "科雷希多島",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "清晨",
+      "t": "依船公司的集合時間出發",
+      "d": "從馬尼拉直達的船班一日遊約 6,850 披索，2026 年 3 月才開航，先確認有沒有開。"
+     },
+     {
+      "w": "上午",
+      "t": "一哩長營房與砲台",
+      "d": "二戰美軍和日軍都在這裡打過仗。"
+     },
+     {
+      "w": "下午",
+      "t": "馬林塔隧道",
+      "d": "麥克阿瑟 1942 年離開菲律賓前的指揮部。"
+     },
+     {
+      "w": "晚上",
+      "t": "回馬尼拉",
+      "d": "海況差會取消，不要排在最後一天。"
+     }
+    ],
+    "city": true
+   },
+   "mg": {
+    "title": "百勝灘獨木舟與瀑布",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "出發往內湖省",
+      "d": "約 100 公里，車程 2 到 3 小時。跟團約 2,500–3,500 披索。"
+     },
+     {
+      "w": "上午",
+      "t": "搭獨木舟進峽谷",
+      "d": "兩名船夫一路推船逆流而上，會全身濕，手機放防水袋。"
+     },
+     {
+      "w": "中午",
+      "t": "瀑布下坐竹筏",
+      "d": "大雨後水位高會停開。"
+     },
+     {
+      "w": "下午",
+      "t": "回馬尼拉",
+      "d": "船夫小費先問清楚金額再上船。"
+     }
+    ],
+    "city": true
+   },
+   "b1": {
+    "title": "搭巴士上碧瑤",
+    "stay": "碧瑤",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "從馬尼拉搭巴士",
+      "d": "5 到 6 小時。一般車約 680 披索，JoyBus 約 970–1,035 披索。"
+     },
+     {
+      "w": "下午",
+      "t": "伯恩罕公園",
+      "d": "划天鵝船，山上比馬尼拉涼快很多。"
+     },
+     {
+      "w": "晚上",
+      "t": "夜市或 Session Road",
+      "d": "穿外套，手機包包看好。"
+     }
+    ]
+   },
+   "b2": {
+    "title": "碧瑤慢慢逛",
+    "stay": "碧瑤",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "Mines View 與植物園",
+      "d": "看山谷，買手織布。"
+     },
+     {
+      "w": "中午",
+      "t": "吃草莓甜點",
+      "d": "12 月到 4 月是草莓季。"
+     },
+     {
+      "w": "下午",
+      "t": "BenCab 美術館",
+      "d": "國家藝術家的私人美術館，收藏很多山地木雕。週一休，遇到週一改去 Camp John Hay 松林散步。"
+     },
+     {
+      "w": "晚上",
+      "t": "早點睡",
+      "d": "明天要坐長途車。"
+     }
+    ]
+   },
+   "b3": {
+    "title": "回馬尼拉",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "市場買伴手禮",
+      "d": "草莓果醬、花生脆糖、掃把都是碧瑤名產。"
+     },
+     {
+      "w": "中午",
+      "t": "搭巴士下山",
+      "d": "抓 5 到 6 小時，週日回程最塞。"
+     },
+     {
+      "w": "晚上",
+      "t": "回飯店",
+      "d": ""
+     }
+    ]
+   },
+   "s1": {
+    "title": "碧瑤到薩加達",
+    "stay": "薩加達",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭巴士走 Halsema 公路",
+      "d": "約 6 小時，路彎又高，先吃暈車藥。"
+     },
+     {
+      "w": "下午",
+      "t": "到觀光處登記",
+      "d": "登記費約 50 披索，沒有登記不能找嚮導。"
+     },
+     {
+      "w": "傍晚",
+      "t": "鎮上散步、吃優格",
+      "d": "晚上十度多，要穿外套。"
+     }
+    ]
+   },
+   "s2": {
+    "title": "薩加達懸棺與山谷",
+    "stay": "薩加達",
+    "stops": [
+     {
+      "w": "清晨",
+      "t": "Kiltepan 看雲海",
+      "d": "11 月到 3 月機會比較大。"
+     },
+     {
+      "w": "上午",
+      "t": "回音谷懸棺",
+      "d": "一定要跟合格嚮導，約 200–300 披索。這是墓地，不要大聲喊叫，也不要碰棺木。"
+     },
+     {
+      "w": "下午",
+      "t": "Sumaguing 洞穴或村落步道",
+      "d": "洞穴很滑，體力和膝蓋不好就改走步道。"
+     },
+     {
+      "w": "晚上",
+      "t": "餐廳提早打烊，早點吃",
+      "d": ""
+     }
+    ]
+   },
+   "n1": {
+    "title": "到巴納威看梯田",
+    "stay": "巴納威",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "薩加達搭車到巴納威",
+      "d": "約 3 小時，山路。"
+     },
+     {
+      "w": "中午",
+      "t": "入鎮登記",
+      "d": "環境費約 20 披索。"
+     },
+     {
+      "w": "下午",
+      "t": "三輪車繞觀景台",
+      "d": "舊版千元鈔背面就是這片梯田。"
+     },
+     {
+      "w": "晚上",
+      "t": "住民宿",
+      "d": "明天的嚮導先跟民宿約好。"
+     }
+    ]
+   },
+   "n2": {
+    "title": "巴塔德梯田，搭夜車",
+    "stay": "夜車",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "三輪車到 Saddle 再走進去",
+      "d": "來回約 800–1,000 披索，下車後還要走路。"
+     },
+     {
+      "w": "上午",
+      "t": "巴塔德圓形梯田",
+      "d": "像羅馬劇場的梯田。入村費約 50 披索，嚮導一團約 1,000–1,500 披索。"
+     },
+     {
+      "w": "下午",
+      "t": "體力夠再走到 Tappiya 瀑布",
+      "d": "來回很陡，回程抓足時間。"
+     },
+     {
+      "w": "晚上",
+      "t": "夜車回馬尼拉",
+      "d": "9 到 10 小時，約 900–960 披索。冷氣很冷，帶外套和頸枕。"
+     }
+    ]
+   },
+   "nr": {
+    "title": "清晨到馬尼拉，休息日",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "清晨",
+      "t": "到站直接叫 Grab 去飯店",
+      "d": "先問能不能提早入住或寄行李。"
+     },
+     {
+      "w": "下午",
+      "t": "按摩、洗衣、補眠",
+      "d": "不排景點。"
+     },
+     {
+      "w": "晚上",
+      "t": "飯店附近吃一頓好的",
+      "d": "必比登挑一家。"
+     }
+    ]
+   },
+   "v1": {
+    "title": "碧瑤到維干",
+    "stay": "維干",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "搭巴士到維干",
+      "d": "約 4 到 5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "克里索洛哥街",
+      "d": "西班牙式石板街，馬車叩叩走過。"
+     },
+     {
+      "w": "傍晚",
+      "t": "市政廣場吃 empanada",
+      "d": "橘色脆皮餡餅，現炸的最好吃。"
+     },
+     {
+      "w": "晚上",
+      "t": "老街夜景",
+      "d": "遊客散了以後最美。"
+     }
+    ]
+   },
+   "v2": {
+    "title": "維干古城一日",
+    "stay": "維干",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "馬車遊老城",
+      "d": "先講好路線和一小時多少錢。"
+     },
+     {
+      "w": "中午",
+      "t": "吃 bagnet 脆皮豬",
+      "d": "配番茄洋蔥。"
+     },
+     {
+      "w": "下午",
+      "t": "陶甕工坊與班塔鐘樓",
+      "d": "師傅用腳踩轉盤拉坯。"
+     },
+     {
+      "w": "晚上",
+      "t": "Plaza Salcedo",
+      "d": "水舞開不開先問旅館。"
+     }
+    ]
+   },
+   "v3": {
+    "title": "回碧瑤過夜",
+    "stay": "碧瑤",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "老街買手織布 inabel",
+      "d": "毛巾和餐墊都很實用。"
+     },
+     {
+      "w": "中午",
+      "t": "搭巴士回碧瑤",
+      "d": "約 4 到 5 小時。"
+     },
+     {
+      "w": "晚上",
+      "t": "採買明天路上的水和點心",
+      "d": ""
+     }
+    ]
+   },
+   "mz": {
+    "title": "最後採買，去機場",
+    "stay": "馬尼拉",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "SM 商場的 Kultura",
+      "d": "芒果乾、咖啡、巧克力、編織包一次買齊。"
+     },
+     {
+      "w": "中午",
+      "t": "最後一碗 halo-halo",
+      "d": "紫薯冰淇淋一定要。"
+     },
+     {
+      "w": "下午",
+      "t": "提早去機場",
+      "d": "市區到機場平常半小時，尖峰要抓 1.5 到 2 小時。先確認是第一還是第三航廈。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "市區精華",
+    "days": [
+     "m1",
+     "m2",
+     "mz"
+    ]
+   },
+   "4": {
+    "t": "加中國城小吃",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mz"
+    ]
+   },
+   "5": {
+    "t": "市區慢慢玩",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "mz"
+    ]
+   },
+   "6": {
+    "t": "加大雅台火山湖",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mt",
+     "m4",
+     "mz"
+    ]
+   },
+   "7": {
+    "t": "一週，再加 Pinto 美術館",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mt",
+     "mp",
+     "m4",
+     "mz"
+    ]
+   },
+   "8": {
+    "t": "加百勝灘獨木舟",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mt",
+     "mp",
+     "mg",
+     "m4",
+     "mz"
+    ]
+   },
+   "9": {
+    "t": "馬尼拉加碧瑤山城",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mt",
+     "b1",
+     "b2",
+     "b3",
+     "m4",
+     "mz"
+    ]
+   },
+   "10": {
+    "t": "北呂宋梯田環線",
+    "days": [
+     "m1",
+     "m2",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "11": {
+    "t": "梯田環線加中國城",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "12": {
+    "t": "梯田環線加大雅台",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mt",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "13": {
+    "t": "梯田環線，市區也玩滿",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "mt",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "14": {
+    "t": "兩週，再加科雷希多島",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "mt",
+     "mc",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "15": {
+    "t": "梯田環線加近郊兩日（要先辦 ETA）",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "mt",
+     "mp",
+     "mg",
+     "b1",
+     "b2",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "16": {
+    "t": "加世界遺產維干古城（要先辦 ETA）",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "m4",
+     "mt",
+     "b1",
+     "b2",
+     "v1",
+     "v2",
+     "v3",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "17": {
+    "t": "維干、梯田與 Pinto（要先辦 ETA）",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mp",
+     "m4",
+     "mt",
+     "b1",
+     "b2",
+     "v1",
+     "v2",
+     "v3",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   },
+   "18": {
+    "t": "呂宋完整版（要先辦 ETA）",
+    "days": [
+     "m1",
+     "m2",
+     "m3",
+     "mp",
+     "m4",
+     "mt",
+     "mg",
+     "b1",
+     "b2",
+     "v1",
+     "v2",
+     "v3",
+     "s1",
+     "s2",
+     "n1",
+     "n2",
+     "nr",
+     "mz"
+    ]
+   }
+  },
+  "tips": [
+   "每天只排一到兩區，跨區移動避開 07–09 點和 16–20 點。",
+   "大雅台、百勝灘和科雷希多島都不要排在最後一天。",
+   "梯田環線 11 月到 4 月最適合。7 到 9 月雨大，山路可能中斷。",
+   "夜車隔天只排休息，不要接回台灣的班機。",
+   "聖週和聖誕節前後，巴士、旅館和國內機票要提早一到兩個月訂。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣護照目前免簽 14 天。出發前最常漏掉的是 eTravel 登記，沒有 QR code 會在櫃台卡住。",
+  "entry": [
+   {
+    "t": "免簽 14 天，到 2027 年 6 月 30 日",
+    "d": "觀光可停留 14 天，不能延長也不能轉換身分。護照效期要比離境日多六個月以上，並準備回程機票、住宿和財力證明。"
+   },
+   {
+    "t": "15 到 30 天要辦 ETA",
+    "d": "向馬尼拉經濟文化辦事處線上申請，15 歲以上適用。超過 30 天要辦簽證。",
+    "url": "https://www.meco.org.tw/",
+    "link": "馬尼拉經濟文化辦事處"
+   },
+   {
+    "t": "出發前 72 小時內填 eTravel",
+    "d": "每個人都要填，免費，完成後截圖 QR code。要你付錢的都是假網站。",
+    "url": "https://etravel.gov.ph/",
+    "link": "eTravel 官網"
+   },
+   {
+    "t": "看旅遊警示、登錄行程",
+    "d": "外交部對菲律賓是第一級灰色提醒，各地區可能不同，出發前再看一次。",
+    "url": "https://www.boca.gov.tw/sp-trwa-list-1.html",
+    "link": "領事事務局"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到馬尼拉",
+    "rows": [
+     [
+      "桃園直飛",
+      "約 2 小時 20 分",
+      "華航、菲航、宿霧太平洋等"
+     ],
+     [
+      "高雄直飛",
+      "約 1 小時 50 分",
+      "班次較少"
+     ],
+     [
+      "第一航廈",
+      "多數外國航空、菲航國際線",
+      "以機票為準"
+     ],
+     [
+      "第三航廈",
+      "宿霧太平洋等",
+      "兩邊不相通，要搭接駁車"
+     ]
+    ]
+   },
+   {
+    "t": "機場到市區",
+    "rows": [
+     [
+      "Grab 到馬卡蒂",
+      "約 300–500 披索",
+      "30–90 分"
+     ],
+     [
+      "Grab 到 BGC",
+      "約 300–600 披索",
+      "20–60 分"
+     ],
+     [
+      "Grab 到馬拉特、王城",
+      "約 200–350 披索",
+      "30–60 分"
+     ],
+     [
+      "定額計程車",
+      "約 450–800 披索",
+      "入境大廳櫃台"
+     ],
+     [
+      "UBE Express 巴士",
+      "約 150–200 披索",
+      "只從第三航廈，路線先查"
+     ],
+     [
+      "航廈接駁車",
+      "約 50 披索",
+      "轉機抓 1 小時以上"
+     ]
+    ]
+   },
+   {
+    "t": "長途巴士",
+    "rows": [
+     [
+      "馬尼拉到碧瑤",
+      "約 680–1,035 披索",
+      "5–6 小時"
+     ],
+     [
+      "馬尼拉到薩加達",
+      "約 1,304–1,499 披索",
+      "約 12 小時，夜車"
+     ],
+     [
+      "巴納威到馬尼拉",
+      "約 900–960 披索",
+      "9–10 小時，夜車"
+     ],
+     [
+      "馬尼拉到維干",
+      "約 943–1,160 披索",
+      "7–9 小時"
+     ],
+     [
+      "馬尼拉到大雅台",
+      "約 100–120 披索",
+      "2–3 小時"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "市區移動以 Grab 為主，捷運 LRT、MRT 便宜但尖峰很擠，要買 beep 卡。國際線離境稅 950 披索多半已含在機票裡。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "回程機票與住宿證明",
+   "eTravel 的 QR code 截圖",
+   "美金現鈔、信用卡",
+   "eSIM 或當地 SIM 卡",
+   "Grab App 先綁好手機號碼",
+   "折疊傘或輕便雨衣",
+   "防蚊液",
+   "防曬與帽子",
+   "薄外套（冷氣和山區）",
+   "轉接頭（兩腳扁插通用）",
+   "腸胃藥與個人處方藥",
+   "暈車藥（去山區）",
+   "防水袋（百勝灘）",
+   "旅遊平安險，含旅程延誤"
+  ],
+  "phraseNote": "英文到處都通。會幾句他加祿語，對方會很開心。中文諧音只供參考，按播放聽發音，手機沒有菲律賓語音時就直接講英文。",
+  "phrases": [
+   [
+    "你好嗎",
+    "Kumusta po?",
+    "庫木斯塔坡"
+   ],
+   [
+    "謝謝",
+    "Salamat po",
+    "薩拉馬坡"
+   ],
+   [
+    "多少錢？",
+    "Magkano po?",
+    "馬嘎諾坡"
+   ],
+   [
+    "太貴了",
+    "Ang mahal naman",
+    "昂馬哈南曼"
+   ],
+   [
+    "不要冰",
+    "Walang yelo po",
+    "瓦朗耶囉坡"
+   ],
+   [
+    "不要辣",
+    "Hindi maanghang",
+    "欣迪馬昂航"
+   ],
+   [
+    "好吃",
+    "Masarap",
+    "馬薩拉"
+   ],
+   [
+    "買單",
+    "Bill out po",
+    "比奧坡"
+   ],
+   [
+    "廁所在哪？",
+    "Nasaan po ang CR?",
+    "那薩安坡昂西啊"
+   ],
+   [
+    "下車（吉普尼）",
+    "Para po",
+    "帕拉坡"
+   ],
+   [
+    "救命",
+    "Tulong!",
+    "嘟隆"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警、消防、救護車",
+    "n": "911"
+   },
+   {
+    "t": "駐菲律賓代表處（急難專用）",
+    "n": "+639178194597",
+    "show": "+63 917 819 4597",
+    "d": "只限車禍、搶劫等危急狀況"
+   },
+   {
+    "t": "駐菲律賓代表處（上班時間）",
+    "n": "+63288876688",
+    "show": "+63 2 8887 6688",
+    "d": "馬卡蒂 6819 Ayala Ave，RCBC Plaza 一號樓 41 樓"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "和台灣相同"
+   ],
+   [
+    "電壓插座",
+    "220V，兩腳扁插頭通用，吹風機要確認電壓"
+   ],
+   [
+    "飲水",
+    "不要生飲，買瓶裝水"
+   ],
+   [
+    "貨幣",
+    "菲律賓披索，小店和車資用現金"
+   ],
+   [
+    "語言",
+    "菲律賓語和英語，招牌多半是英文"
+   ],
+   [
+    "小費",
+    "帳單沒含服務費時留 5% 到 10%"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "2027 米其林完整名單",
+   "https://guide.michelin.com/sg/en/article/michelin-guide-ceremony/philippines-full-selection-2027"
+  ],
+  [
+   "米其林各區名單",
+   "https://astig.ph/michelin-guide-philippines-2027-full-list-by-city/"
+  ],
+  [
+   "星級與必比登價格",
+   "https://whatsonmnl.com/blog/michelin-restaurants-manila-2026"
+  ],
+  [
+   "免簽延長",
+   "https://news.ltn.com.tw/news/world/breakingnews/5489705"
+  ],
+  [
+   "免簽與 ETA",
+   "https://www.wegoedu.com.tw/philippines-eta-visa/"
+  ],
+  [
+   "旅遊警示",
+   "https://www.boca.gov.tw/sp-trwa-list-1.html"
+  ],
+  [
+   "駐菲律賓代表處",
+   "https://www.roc-taiwan.org/ph/post/240.html"
+  ],
+  [
+   "機場交通",
+   "https://blog.wego.com/manila-airport-transfer/"
+  ],
+  [
+   "伴手禮價格",
+   "https://travelto.ru/blog/chto-privezti-iz-manily/"
+  ],
+  [
+   "馬尼拉氣候平均值",
+   "https://en.wikipedia.org/wiki/Manila"
+  ],
+  [
+   "碧瑤氣候平均值（PAGASA）",
+   "https://pubfiles.pagasa.dost.gov.ph/pagasaweb/files/cad/CLIMATOLOGICAL%20NORMALS%20%281991-2020%29/BAGUIO.pdf"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "bay",
+   "t": "馬尼拉灣夕陽",
+   "view": "play"
+  },
+  {
+   "photo": "halo",
+   "t": "哈囉哈囉",
+   "view": "eat"
+  },
+  {
+   "photo": "fort",
+   "t": "聖地牙哥堡",
+   "view": "play"
+  },
+  {
+   "photo": "jeepney",
+   "t": "吉普尼",
+   "view": "tips"
+  },
+  {
+   "photo": "taal",
+   "t": "塔爾火山湖",
+   "view": "play"
+  },
+  {
+   "photo": "sisig",
+   "t": "鐵板 sisig",
+   "view": "eat"
+  },
+  {
+   "photo": "batad",
+   "t": "巴塔德梯田",
+   "view": "play"
+  },
+  {
+   "photo": "mango",
+   "t": "芒果乾",
+   "view": "buy"
+  }
+ ],
+ "photos": {
+  "fort": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fort_Santiago,_Intramuros.JPG/500px-Fort_Santiago,_Intramuros.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fort_Santiago,_Intramuros.JPG",
+   "by": "Elmer B. Domingo",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Fort_Santiago,_Intramuros.JPG/960px-Fort_Santiago,_Intramuros.JPG"
+  },
+  "agustin": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/San_Agustin_Church_(53946168768).jpg/500px-San_Agustin_Church_(53946168768).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church_(53946168768).jpg",
+   "by": "xiquinhosilva",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/San_Agustin_Church_(53946168768).jpg/960px-San_Agustin_Church_(53946168768).jpg"
+  },
+  "rizal": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rizal_Monument_(Manila,_2024).jpg/500px-Rizal_Monument_(Manila,_2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rizal_Monument_(Manila,_2024).jpg",
+   "by": "Ernest Malsin",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Rizal_Monument_(Manila,_2024).jpg/960px-Rizal_Monument_(Manila,_2024).jpg"
+  },
+  "cathedral": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Manila_Cathedral_Facade_at_Sunset.jpg/500px-Manila_Cathedral_Facade_at_Sunset.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manila_Cathedral_Facade_at_Sunset.jpg",
+   "by": "FroyR",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Manila_Cathedral_Facade_at_Sunset.jpg/960px-Manila_Cathedral_Facade_at_Sunset.jpg"
+  },
+  "bay": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Manila_Bay_Sunset_(2).JPG/500px-Manila_Bay_Sunset_(2).JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Manila_Bay_Sunset_(2).JPG",
+   "by": "Lawrence Ruiz",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Manila_Bay_Sunset_(2).JPG/960px-Manila_Bay_Sunset_(2).JPG"
+  },
+  "bgc": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bonifacio_High_Street_from_PSE_Tower,_BGC,_Taguig,_Aug_2025.jpg/500px-Bonifacio_High_Street_from_PSE_Tower,_BGC,_Taguig,_Aug_2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonifacio_High_Street_from_PSE_Tower,_BGC,_Taguig,_Aug_2025.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bonifacio_High_Street_from_PSE_Tower,_BGC,_Taguig,_Aug_2025.jpg/960px-Bonifacio_High_Street_from_PSE_Tower,_BGC,_Taguig,_Aug_2025.jpg"
+  },
+  "taal": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Taal_Lake_from_Tagaytay_Picnic_Grove.jpg/500px-Taal_Lake_from_Tagaytay_Picnic_Grove.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taal_Lake_from_Tagaytay_Picnic_Grove.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Taal_Lake_from_Tagaytay_Picnic_Grove.jpg/960px-Taal_Lake_from_Tagaytay_Picnic_Grove.jpg"
+  },
+  "corregidor": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mile_Long_Barracks_in_Corregidor.jpg/500px-Mile_Long_Barracks_in_Corregidor.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mile_Long_Barracks_in_Corregidor.jpg",
+   "by": "RJCabagnot",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Mile_Long_Barracks_in_Corregidor.jpg/960px-Mile_Long_Barracks_in_Corregidor.jpg"
+  },
+  "pagsanjan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Boats_going_to_Pagsanjan_falls.jpg/500px-Boats_going_to_Pagsanjan_falls.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Boats_going_to_Pagsanjan_falls.jpg",
+   "by": "Pnig",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Boats_going_to_Pagsanjan_falls.jpg/960px-Boats_going_to_Pagsanjan_falls.jpg"
+  },
+  "batad": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Batad_Rice_Terraces_after_the_rain.JPG/500px-Batad_Rice_Terraces_after_the_rain.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Batad_Rice_Terraces_after_the_rain.JPG",
+   "by": "Cid Jacobo",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Batad_Rice_Terraces_after_the_rain.JPG/960px-Batad_Rice_Terraces_after_the_rain.JPG"
+  },
+  "banaue": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Banaue_Rice_Terraces_of_the_Philippines.jpg/500px-Banaue_Rice_Terraces_of_the_Philippines.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Banaue_Rice_Terraces_of_the_Philippines.jpg",
+   "by": "Ranieljosecastaneda",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Banaue_Rice_Terraces_of_the_Philippines.jpg/960px-Banaue_Rice_Terraces_of_the_Philippines.jpg"
+  },
+  "sagada": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hanging_Coffins_of_Sagada.jpg/500px-Hanging_Coffins_of_Sagada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hanging_Coffins_of_Sagada.jpg",
+   "by": "Andrewhaimerl",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Hanging_Coffins_of_Sagada.jpg/960px-Hanging_Coffins_of_Sagada.jpg"
+  },
+  "vigan": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Calle_Crisologo,_May_2008.jpg/500px-Calle_Crisologo,_May_2008.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Calle_Crisologo,_May_2008.jpg",
+   "by": "Peter V. Sanchez",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Calle_Crisologo,_May_2008.jpg/960px-Calle_Crisologo,_May_2008.jpg"
+  },
+  "baguio": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Burnham_Park_Lake_(Baguio_City;_12-04-2022).jpg/500px-Burnham_Park_Lake_(Baguio_City;_12-04-2022).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Burnham_Park_Lake_(Baguio_City;_12-04-2022).jpg",
+   "by": "Patrickroque01",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Burnham_Park_Lake_(Baguio_City;_12-04-2022).jpg/960px-Burnham_Park_Lake_(Baguio_City;_12-04-2022).jpg"
+  },
+  "pinto": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pinto_Art_Museum_Entrance,_Antipolo,_Rizal.jpg/500px-Pinto_Art_Museum_Entrance,_Antipolo,_Rizal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pinto_Art_Museum_Entrance,_Antipolo,_Rizal.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Pinto_Art_Museum_Entrance,_Antipolo,_Rizal.jpg/960px-Pinto_Art_Museum_Entrance,_Antipolo,_Rizal.jpg"
+  },
+  "halo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/500px-Halo-Halo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Halo-Halo.jpg",
+   "by": "Herbertkikoy",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Halo-Halo.jpg/960px-Halo-Halo.jpg"
+  },
+  "sisig": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sizzling_Sisig.jpg/500px-Sizzling_Sisig.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sizzling_Sisig.jpg",
+   "by": "Ej Afable",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Sizzling_Sisig.jpg/960px-Sizzling_Sisig.jpg"
+  },
+  "adobo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/500px-Chicken_adobo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg",
+   "by": "dbgg1979",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/960px-Chicken_adobo.jpg"
+  },
+  "lechon": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Lechon_Baboy_(47769441072).jpg/500px-Lechon_Baboy_(47769441072).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lechon_Baboy_(47769441072).jpg",
+   "by": "David Stanley",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "kare": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kare-kare_at_La_Herencia_Comida.jpg/500px-Kare-kare_at_La_Herencia_Comida.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kare-kare_at_La_Herencia_Comida.jpg",
+   "by": "Ymirazudis",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Kare-kare_at_La_Herencia_Comida.jpg/960px-Kare-kare_at_La_Herencia_Comida.jpg"
+  },
+  "sinigang": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sinigang_na_Baboy_DSCF4234.jpg/500px-Sinigang_na_Baboy_DSCF4234.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sinigang_na_Baboy_DSCF4234.jpg",
+   "by": "Joy D. Ganaden",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sinigang_na_Baboy_DSCF4234.jpg/960px-Sinigang_na_Baboy_DSCF4234.jpg"
+  },
+  "bulalo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bulalo_at_Baguio_City,_Dec_2023.jpg/500px-Bulalo_at_Baguio_City,_Dec_2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bulalo_at_Baguio_City,_Dec_2023.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bulalo_at_Baguio_City,_Dec_2023.jpg/960px-Bulalo_at_Baguio_City,_Dec_2023.jpg"
+  },
+  "hopia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Philippine_ube_hopia_(bakpia).jpg/500px-Philippine_ube_hopia_(bakpia).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philippine_ube_hopia_(bakpia).jpg",
+   "by": "Obsidian Soul",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Philippine_ube_hopia_(bakpia).jpg/960px-Philippine_ube_hopia_(bakpia).jpg"
+  },
+  "inasal": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chicken_Inasal.JPG/500px-Chicken_Inasal.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Chicken_Inasal.JPG",
+   "by": "Elmer B. Domingo",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Chicken_Inasal.JPG/960px-Chicken_Inasal.JPG"
+  },
+  "barong": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Barong_made_of_pi%C3%B1a_fabric_displayed_at_the_National_Museum_in_the_Philippines.jpg/500px-Barong_made_of_pi%C3%B1a_fabric_displayed_at_the_National_Museum_in_the_Philippines.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Barong_made_of_pi%C3%B1a_fabric_displayed_at_the_National_Museum_in_the_Philippines.jpg",
+   "by": "Irvin Parco Sto. Tomas",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Barong_made_of_pi%C3%B1a_fabric_displayed_at_the_National_Museum_in_the_Philippines.jpg/960px-Barong_made_of_pi%C3%B1a_fabric_displayed_at_the_National_Museum_in_the_Philippines.jpg"
+  },
+  "pancit": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pancit_Malabon_in_a_bowl.jpg/500px-Pancit_Malabon_in_a_bowl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pancit_Malabon_in_a_bowl.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Pancit_Malabon_in_a_bowl.jpg/960px-Pancit_Malabon_in_a_bowl.jpg"
+  },
+  "spoliarium": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Spoliarium.jpg/500px-Spoliarium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Spoliarium.jpg",
+   "by": "Juan Luna",
+   "lic": "公有領域",
+   "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Spoliarium.jpg/960px-Spoliarium.jpg"
+  },
+  "binondo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Binondo_Church_Facade.jpg/500px-Binondo_Church_Facade.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Binondo_Church_Facade.jpg",
+   "by": "Lawrence Ruiz",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Binondo_Church_Facade.jpg/960px-Binondo_Church_Facade.jpg"
+  },
+  "museum": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg/500px-National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg",
+   "by": "PhiliptheNumber1",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg/960px-National_Museum_of_Fine_Arts_fa%C3%A7ade_golden_hour_(Manila,_2024).jpg"
+  },
+  "jeepney": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manila,_Jeepney,_Philippines.jpg/500px-Manila,_Jeepney,_Philippines.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Manila,_Jeepney,_Philippines.jpg",
+   "by": "Vyacheslav Argenberg",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Manila,_Jeepney,_Philippines.jpg/960px-Manila,_Jeepney,_Philippines.jpg"
+  },
+  "lumpia": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lumpiang_sariwa_(Philippines).jpg/500px-Lumpiang_sariwa_(Philippines).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lumpiang_sariwa_(Philippines).jpg",
+   "by": "Obsidian Soul",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Lumpiang_sariwa_(Philippines).jpg/960px-Lumpiang_sariwa_(Philippines).jpg"
+  },
+  "taho": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Taho2.jpg/500px-Taho2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Taho2.jpg",
+   "by": "Kguirnela",
+   "lic": "CC BY 2.5",
+   "licUrl": "https://creativecommons.org/licenses/by/2.5",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Taho2.jpg/960px-Taho2.jpg"
+  },
+  "empanada": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ilocos_Empanada_in_Batac,_Ilocos_Norte.jpg/500px-Ilocos_Empanada_in_Batac,_Ilocos_Norte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ilocos_Empanada_in_Batac,_Ilocos_Norte.jpg",
+   "by": "Lokalpedia",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Ilocos_Empanada_in_Batac,_Ilocos_Norte.jpg/960px-Ilocos_Empanada_in_Batac,_Ilocos_Norte.jpg"
+  },
+  "mango": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Cebu_Best_Dried_Mango.jpg/500px-Cebu_Best_Dried_Mango.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cebu_Best_Dried_Mango.jpg",
+   "by": "Ralff Nestor Nacor",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Cebu_Best_Dried_Mango.jpg/960px-Cebu_Best_Dried_Mango.jpg"
+  },
+  "barako": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kapeng_Barako.jpg/500px-Kapeng_Barako.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kapeng_Barako.jpg",
+   "by": "Ej Afable",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kapeng_Barako.jpg/960px-Kapeng_Barako.jpg"
+  },
+  "quiapo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quiapo_Church_from_Plaza_Miranda.jpg/500px-Quiapo_Church_from_Plaza_Miranda.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiapo_Church_from_Plaza_Miranda.jpg",
+   "by": "Fmgverzon",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Quiapo_Church_from_Plaza_Miranda.jpg/960px-Quiapo_Church_from_Plaza_Miranda.jpg"
+  },
+  "nature": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/12National_Museum_of_Natural_History_Manila_24.jpg/500px-12National_Museum_of_Natural_History_Manila_24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:12National_Museum_of_Natural_History_Manila_24.jpg",
+   "by": "Judgefloro",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/12National_Museum_of_Natural_History_Manila_24.jpg/960px-12National_Museum_of_Natural_History_Manila_24.jpg"
+  },
+  "ube": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ube_halaya.jpg/500px-Ube_halaya.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ube_halaya.jpg",
+   "by": "Obsidian Soul",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ube_halaya.jpg/960px-Ube_halaya.jpg"
+  }
+ }
+}

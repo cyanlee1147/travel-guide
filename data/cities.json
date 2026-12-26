@@ -1,10 +1,60 @@
 {
   "default": "hanoi",
   "countries": [
-    { "name": "越南", "cities": [
-      { "id": "hanoi", "name": "河內", "local": "Hà Nội", "ready": true },
-      { "id": "danang", "name": "峴港", "local": "Đà Nẵng", "ready": false },
-      { "id": "hochiminh", "name": "胡志明市", "local": "Hồ Chí Minh", "ready": false }
-    ] }
+    {
+      "name": "越南",
+      "cities": [
+        {
+          "id": "hanoi",
+          "name": "河內",
+          "local": "Hà Nội",
+          "ready": true,
+          "desc": "河粉、老城區、下龍灣"
+        },
+        {
+          "id": "danang",
+          "name": "峴港",
+          "local": "Đà Nẵng",
+          "ready": false
+        },
+        {
+          "id": "hochiminh",
+          "name": "胡志明市",
+          "local": "Hồ Chí Minh",
+          "ready": false
+        }
+      ]
+    },
+    {
+      "name": "中國",
+      "cities": [
+        {
+          "id": "yunnan",
+          "name": "雲南",
+          "local": "云南",
+          "ready": true,
+          "desc": "雪山、古城、雨林"
+        },
+        {
+          "id": "chengdu",
+          "name": "成都",
+          "local": "Chengdu",
+          "ready": true,
+          "desc": "熊貓、火鍋、九寨溝"
+        }
+      ]
+    },
+    {
+      "name": "菲律賓",
+      "cities": [
+        {
+          "id": "manila",
+          "name": "馬尼拉",
+          "local": "Manila",
+          "ready": true,
+          "desc": "王城、海灣夕陽、梯田"
+        }
+      ]
+    }
   ]
 }

@@ -9,10 +9,17 @@ const store = {
 };
 const VIEWS = [['weather', '天氣穿搭'], ['eat', '好吃'], ['michelin', '米其林'], ['play', '好玩'], ['buy', '必買'], ['history', '歷史'], ['tips', '小知識'], ['plan', '行程'], ['prepare', '行前準備']];
 const main = $('#main');
-let C, cities, saved = {}, month, eatCat = '全部', place = '全部';
+let C, cities, saved = {}, month, eatCat = '全部', place = '全部', area = '全部', spotId;
+/* 沒有設定的欄位就用預設值，所以舊城市不用改 */
+const tabName = (k, t) => C.labels?.[k] || t;
+const la = () => C.lang === 'zh' ? 'lang="zh-Hans"' : `lang="${C.lang || 'vi'}"`;
+const spot = () => { const a = C.weather.spots; return a ? a.find(x => x.id === spotId) || a[0] : { id: C.id, name: C.name, lat: C.lat, lon: C.lon, months: C.weather.months } };
+const spotChips = () => C.weather.spots ? chips('spot', C.weather.spots.map(x => x.name), spot().name) : '';
+const areaChips = arr => { const a = [...new Set(arr.map(o => o.area).filter(Boolean))]; return a.length > 1 ? chips('area', ['全部', ...a], a.includes(area) ? area : '全部') : '' };
+const inArea = arr => { const f = arr.filter(o => o.area === area); return f.length ? f : area === '全部' || !arr.some(o => o.area) ? arr : [] };
 
 const out = (u, t) => `<a href="${href(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
-const map = q => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const map = q => C.mapUrl ? href(C.mapUrl.replace('{q}', encodeURIComponent(q))) : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 const head = (k, t, p) => `<header class="head"><div class="wrap">${scene(k)}<div><h1>${t}</h1><p>${esc(p)}</p></div></div></header>`;
 const sec = (t, h, c = '') => `<section class="s ${c}"><div class="wrap">${t ? `<h2>${t}</h2>` : ''}${h}</div></section>`;
 const chips = (id, arr, on) => `<div class="chips" data-chips="${id}">${arr.map(x => `<button type="button" aria-pressed="${x === on}" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>`;
@@ -25,9 +32,9 @@ function pic(o, cls = 'wide', name = o.name || o.t) {
   return o.art && ART[o.art] ? `<div class="pic ${cls}">${art(o.art)}<span>插畫</span></div>` : '';
 }
 function item(o, small) {
-  const q = o.map || o.where ? `${o.local} ${C.local}` : `${o.name} ${o.addr || ''} ${C.local}`;
-  const rows = [['地址', o.addr], ['哪買', o.where], ['時間', o.hours], ['費用', o.price], ['停留', o.time]].filter(r => r[1]);
-  return `<li class="item">${pic(o, small ? 'small' : 'wide')}<div class="body"><h3>${esc(o.name)}${o.isNew ? '<span class="new">2026 新進榜</span>' : ''}</h3>
+  const q = C.mapUrl ? o.map || o.name : o.map || o.where ? `${o.local} ${C.local}` : `${o.name} ${o.addr || ''} ${C.local}`;
+  const rows = [['地區', o.area], ['地址', o.addr], ['哪買', o.where], ['時間', o.hours], ['費用', o.price], ['停留', o.time]].filter(r => r[1]);
+  return `<li class="item">${pic(o, small ? 'small' : 'wide')}<div class="body"><h3>${esc(o.name)}${o.isNew ? `<span class="new">${esc(C.michelin.newLabel || '2026 新進榜')}</span>` : ''}</h3>
   <p class="vn">${esc(o.dish || o.local)}</p>${heart(o)}
   <dl class="meta full">${rows.map(r => `<div><dt>${r[0]}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>
   ${o.warn ? `<p class="warn full">${esc(o.warn)}</p>` : ''}${o.desc ? `<p class="full">${esc(o.desc)}</p>` : ''}
@@ -40,25 +47,26 @@ const cityMonth = () => +new Intl.DateTimeFormat('en-US', { month: 'numeric', ti
 const sky = c => c === 0 ? '晴' : c <= 2 ? '多雲' : c === 3 ? '陰' : c <= 48 ? '有霧' : c <= 57 ? '毛毛雨' : c <= 67 ? '下雨' : c <= 77 ? '下雪' : c <= 82 ? '陣雨' : c <= 86 ? '陣雪' : '雷雨';
 const aqiWord = a => a <= 50 ? '良好' : a <= 100 ? '普通' : a <= 150 ? '敏感族群不宜' : a <= 200 ? '不健康' : '很不健康';
 function dress(hi, lo, rain) {
-  const k = hi >= 30 ? ['tee', 'shorts', 'sandals'] : hi >= 25 ? ['tee', 'jacket', 'pants'] : hi >= 20 ? ['shirt', 'jacket', 'pants'] : ['knit', 'coat', 'pants'];
-  const t = hi >= 30 ? '天氣熱，穿透氣短袖，記得防曬補水。' : hi >= 25 ? '短袖就夠，早晚加件薄外套。' : hi >= 20 ? '薄長袖加外套，熱了再脫。' : '濕冷，毛衣外面加防風外套。';
+  const k = hi >= 30 ? ['tee', 'shorts', 'sandals'] : hi >= 25 ? ['tee', 'jacket', 'pants'] : hi >= 20 ? ['shirt', 'jacket', 'pants'] : hi >= 13 ? ['knit', 'coat', 'pants'] : ['puffer', 'knit', 'pants', 'scarf'];
+  const t = hi >= 30 ? '天氣熱，穿透氣短袖，記得防曬補水。' : hi >= 25 ? '短袖就夠，早晚加件薄外套。' : hi >= 20 ? '薄長袖加外套，熱了再脫。' : hi >= 13 ? '天氣涼，毛衣外面加防風外套。' : '很冷，羽絨外套加毛衣和圍巾。';
   if (rain >= 50) k.push('umbrella'); else if (hi >= 30) k.push('hat');
-  return `${wear(k)}<p>${t}${hi - lo >= 9 ? '日夜溫差大，晚上會涼。' : ''}${rain >= 50 ? `降雨機率 ${rain}%，帶傘。` : ''}</p>`;
+  return `${wear(k)}<p>${t}${hi - lo >= 9 ? '日夜溫差大，晚上會涼。' : ''}${lo <= 0 ? '清晨低於零度，小心路面結冰。' : ''}${rain >= 50 ? `降雨機率 ${rain}%，帶傘。` : ''}</p>`;
 }
-let wx;
+const wx = {};
 function getWeather() {
-  const q = `latitude=${C.lat}&longitude=${C.lon}&timezone=${encodeURIComponent(C.tz)}`;
+  const at = spot(), q = `latitude=${at.lat}&longitude=${at.lon}&timezone=${encodeURIComponent(C.tz)}`;
   const j = u => fetch(u).then(r => { if (!r.ok) throw 0; return r.json() });
-  return wx ||= Promise.all([
+  return wx[at.id] ||= Promise.all([
     j(`https://api.open-meteo.com/v1/forecast?${q}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=7`),
     j(`https://air-quality-api.open-meteo.com/v1/air-quality?${q}&current=us_aqi`).catch(() => null)
-  ]).catch(e => { wx = null; throw e });
+  ]).catch(e => { delete wx[at.id]; throw e });
 }
 async function fillNow() {
   const box = $('#now'); if (!box) return;
+  const at = spot().id;
   try {
     const [w, a] = await getWeather(), c = w.current, d = w.daily, r = Math.round, aqi = a?.current?.us_aqi;
-    if (!box.isConnected) return;
+    if (!box.isConnected || at !== spot().id) return;
     const dn = s => ['日', '一', '二', '三', '四', '五', '六'][new Date(s + 'T12:00:00').getDay()];
     box.innerHTML = `<div class="now"><div><p class="big">${r(c.temperature_2m)}°</p><p><b>${sky(c.weather_code)}</b>，體感 ${r(c.apparent_temperature)}°</p>
       <dl><div><dt>濕度</dt><dd>${r(c.relative_humidity_2m)}%</dd></div>${aqi != null ? `<div><dt>空品 AQI</dt><dd>${r(aqi)} ${aqiWord(aqi)}</dd></div>` : ''}</dl></div>
@@ -70,35 +78,38 @@ async function fillNow() {
   }
 }
 function monthCard() {
-  const m = C.weather.months[month];
-  return `<div class="month"><div><h3>${month + 1} 月</h3><p>白天 ${m.hi}°，夜晚 ${m.lo}°<br>雨量 ${m.rain} 毫米，${m.days} 個雨天</p></div><div>${wear(m.wear)}</div><p style="grid-column:1/-1"><b>穿搭：</b>${esc(m.tip)}<br><b>當季：</b>${esc(m.season)}</p></div>`;
+  const m = spot().months[month];
+  return `<div class="month"><div><h3>${month + 1} 月</h3><p>白天 ${m.hi}°，夜晚 ${m.lo}°<br>雨量 ${m.rain} 毫米${m.days == null ? '' : `，${m.days} 個雨天`}</p></div><div>${wear(m.wear)}</div><p style="grid-column:1/-1"><b>穿搭：</b>${esc(m.tip)}<br><b>當季：</b>${esc(m.season)}</p></div>`;
 }
 function monthsChart() {
-  const M = C.weather.months, top = Math.max(...M.map(m => m.hi)) + 4, bot = Math.min(...M.map(m => m.lo)) - 5, R = Math.max(...M.map(m => m.rain)), y = t => (top - t) / (top - bot) * 100;
+  const M = spot().months, top = Math.max(...M.map(m => m.hi)) + 4, bot = Math.min(...M.map(m => m.lo)) - 5, R = Math.max(...M.map(m => m.rain)), y = t => (top - t) / (top - bot) * 100;
   return `<div class="months" id="months">${M.map((m, i) => `<button type="button" data-m="${i}" aria-pressed="${i === month}" aria-label="${i + 1} 月，${m.lo} 到 ${m.hi} 度"><span class="t"><b style="top:calc(${y(m.hi)}% - 17px)">${Math.round(m.hi)}</b><i style="top:${y(m.hi)}%;height:${y(m.lo) - y(m.hi)}%"></i><b style="top:calc(${y(m.lo)}% + 5px)">${Math.round(m.lo)}</b></span><span class="r"><i style="height:${m.rain / R * 100}%"></i></span>${i + 1}</button>`).join('')}</div>
   <p class="key"><span><i class="h"></i>日夜均溫 °C</span><span><i></i>月雨量</span><span>點月份看穿搭</span></p><div id="mcard" aria-live="polite">${monthCard()}</div>`;
 }
 
 /* ---------- 各單元 ---------- */
 const V = {
-  home: () => `<div class="house"><div class="wrap"><div class="sign"><h1><span class="vn" lang="vi">${esc(C.local)}</span>${esc(C.name)}</h1><p>${esc(C.intro)}</p></div>
-    <nav class="wins" aria-label="單元入口">${VIEWS.map(([k, t]) => `<a href="#${k}"><div class="win"><i></i>${scene(k)}<i></i></div><span>${t}</span></a>`).join('')}</nav></div>${STREET}</div>
+  home: () => `<div class="house"><div class="wrap"><div class="sign${C.name.length > 2 ? ' long' : ''}"><h1><span class="vn" ${la()}>${esc(C.local)}</span>${esc(C.name)}</h1><p>${esc(C.intro)}</p></div>
+    <nav class="wins" aria-label="單元入口">${VIEWS.map(([k, t]) => `<a href="#${k}"><div class="win"><i></i>${scene(k)}<i></i></div><span>${esc(tabName(k, t))}</span></a>`).join('')}</nav></div>${street()}</div>
     ${C.highlights ? sec('先看幾張', `<div class="strip">${C.highlights.map(h => `<div>${pic(h)}<a href="#${esc(h.view)}">${esc(h.t)}</a></div>`).join('')}</div>`) : ''}
-    ${sec(`${esc(C.name)}現在的天氣`, `<div id="now"><p>正在讀取即時天氣</p></div><a class="more" href="#weather">看每月穿搭與更多預報</a>`)}
-    ${sec(`${month + 1} 月去${esc(C.name)}`, monthCard())}`,
-  weather: () => head('weather', '天氣穿搭', C.weather.note) + sec('現在與未來七天', `<div id="now"><p>正在讀取即時天氣</p></div><div class="links">${C.weather.links.map(l => `<a href="${href(l.url)}" target="_blank" rel="noopener">${esc(l.name)}<small>${esc(l.desc)}</small></a>`).join('')}</div>`)
-    + sec('每月穿什麼', `<p class="lead">${esc(C.weather.best)}</p>${monthsChart()}`),
-  eat: () => head('eat', '好吃', '先認識菜名，再挑店。米其林名單另外整理在一頁。') + sec('來這裡一定要吃', `<div class="dishes">${C.food.dishes.map(d => `<div>${pic(d)}<h3>${esc(d.name)}<span class="vn" lang="vi">${esc(d.local)}</span></h3><p>${esc(d.desc)}</p></div>`).join('')}</div>`)
-    + sec('在地名店', list(C.food.places, true) + '<a class="more" href="#michelin">接著看米其林名單</a>'),
+    ${sec(`${esc(C.name)}現在的天氣`, `${spotChips()}<div id="now"><p>正在讀取即時天氣</p></div><a class="more" href="#weather">看每月穿搭與更多預報</a>`)}
+    ${sec(`${month + 1} 月去${esc(C.name)}`, `${C.weather.spots ? `<p class="lead">${esc(spot().name)}的平均氣候</p>` : ''}${monthCard()}`)}${others()}`,
+  weather: () => head('weather', '天氣穿搭', C.weather.note) + sec('現在與未來七天', `${spotChips()}${spot().alt ? `<p class="muted">${esc(spot().name)}海拔約 ${spot().alt.toLocaleString()} 公尺</p>` : ''}<div id="now"><p>正在讀取即時天氣</p></div><div class="links">${C.weather.links.map(l => `<a href="${href(l.url.replaceAll('{lat}', spot().lat).replaceAll('{lon}', spot().lon))}" target="_blank" rel="noopener">${esc(l.name)}<small>${esc(l.desc)}</small></a>`).join('')}</div>`)
+    + sec(`${C.weather.spots ? esc(spot().name) : ''}每月穿什麼`, `<p class="lead">${esc(C.weather.best)}</p>${monthsChart()}`),
+  eat: () => head('eat', '好吃', C.food.note || '先認識菜名，再挑店。米其林名單另外整理在一頁。') + sec('來這裡一定要吃', `<div class="dishes">${C.food.dishes.map(d => `<div>${pic(d)}<h3>${esc(d.name)}${d.local === d.name ? '' : `<span class="vn" ${la()}>${esc(d.local)}</span>`}</h3><p>${esc(d.desc)}</p></div>`).join('')}</div>`)
+    + sec('在地名店', areaChips(C.food.places) + (inArea(C.food.places).length ? list(inArea(C.food.places), true) : `<p>${esc(area)}沒有收錄餐廳，換個地區看看。</p>`) + `<a class="more" href="#michelin">接著看${esc(tabName('michelin', '米其林'))}名單</a>`),
   michelin: () => {
-    const M = C.michelin, cats = ['全部', ...new Set(M.bib.map(b => b.cat))];
-    return head('michelin', '米其林', M.summary) + sec('一星餐廳', `<p class="lead">${esc(M.edition)}。星級餐廳座位少，確定日期就先訂位。</p><ul class="stars">${M.stars.map(o => item(o)).join('')}</ul><p style="margin-top:16px"><b>${esc(M.green.name)}</b>　${esc(M.green.desc)}</p>`, 'red')
-      + sec(`必比登推介 ${M.bib.length} 家`, chips('bib', cats, eatCat) + list(M.bib.filter(b => eatCat === '全部' || b.cat === eatCat), true) + `<p>${out(M.url, '到米其林官網看完整評語')}</p>`);
+    const M = C.michelin, bib = M.bib || [], cats = ['全部', ...new Set(bib.map(b => b.cat))], tiers = [...new Set(M.stars.map(o => o.tier))];
+    return head('michelin', esc(tabName('michelin', '米其林')), M.summary)
+      + tiers.map((t, i) => sec(esc(t || M.title || '一星餐廳'), `${i ? '' : `<p class="lead">${esc(M.edition)}。${esc(M.tag || '星級餐廳座位少，確定日期就先訂位。')}</p>`}<ul class="stars">${M.stars.filter(o => o.tier === t).map(o => item(o)).join('')}</ul>${M.green && i === tiers.length - 1 ? `<p style="margin-top:16px"><b>${esc(M.green.name)}</b>　${esc(M.green.desc)}</p>` : ''}`, 'red')).join('')
+      + (M.facts ? sec('怎麼吃比較順', `<div class="facts">${M.facts.map(f => `<div><h3>${esc(f.t)}</h3><p>${esc(f.d)}</p></div>`).join('')}</div>`) : '')
+      + (bib.length ? sec(`必比登推介 ${bib.length} 家`, chips('bib', cats, eatCat) + list(bib.filter(b => eatCat === '全部' || b.cat === eatCat), true)) : '')
+      + sec('', `<p>${out(M.url, M.linkText || '到米其林官網看完整評語')}</p>`);
   },
   play: () => {
     const S = C.sights, A = [['室內', S.indoor], ['室外', S.outdoor]];
-    return head('play', '好玩', S.note) + sec('', chips('place', ['全部', '室內', '室外'], place) + A.filter(a => place === '全部' || a[0] === place).map(a => `<h2 style="margin-top:18px">${a[0]}景點 ${a[1].length} 個</h2>${list(a[1])}`).join(''))
-      + sec('出城走走', `<div class="facts">${S.trips.map(t => `<div>${pic(t)}<h3>${esc(t.name)} <span class="vn" lang="vi">${esc(t.local)}</span></h3><p class="muted">${esc(t.far)}</p><p>${esc(t.desc)}</p></div>`).join('')}</div>`);
+    return head('play', '好玩', S.note) + sec('', chips('place', ['全部', '室內', '室外'], place) + areaChips([...S.indoor, ...S.outdoor]) + A.map(a => [a[0], inArea(a[1])]).filter(a => a[1].length && (place === '全部' || a[0] === place)).map(a => `<h2 style="margin-top:18px">${a[0]}景點 ${a[1].length} 個</h2>${list(a[1])}`).join('') || '<p>這個地區沒有符合的景點，改選「全部」看看。</p>')
+      + sec('出城走走', `<div class="facts">${S.trips.map(t => `<div>${pic(t)}<h3>${esc(t.name)} <span class="vn" ${la()}>${esc(t.local)}</span></h3><p class="muted">${esc(t.far)}</p><p>${esc(t.desc)}</p></div>`).join('')}</div>`);
   },
   buy: () => {
     const B = C.shopping;
@@ -114,23 +125,24 @@ const V = {
     return head('plan', '行程', P.note) + sec('你要去幾天？', `<div class="ndays" id="ndays">${ns.map(n => `<button type="button" data-n="${n}" aria-pressed="${n === planN}">${n}<small> 天</small></button>`).join('')}</div>
       <label class="date" for="startd">出發日（選填，會避開休館日）<input type="date" id="startd" value="${esc(startD)}"></label>`)
       + sec(`${planN} 天：${esc(O.t)}`, `<div class="stay" aria-label="住宿分配">${Object.entries(nights).map(([k, v]) => `<span style="flex:${v}"><b>${esc(k)}</b>${v} 晚</span>`).join('')}</div>
-      ${R.moved ? '<p class="lead">已依休館日調整河內市區幾天的順序。</p>' : ''}
+      ${R.moved ? '<p class="lead">已依休館日調整幾天的順序。</p>' : ''}
       <p><button type="button" class="open" id="openall">全部展開</button></p>
-      <div class="plan">${R.days.map((d, i) => `<details ${planN <= 5 || i === 0 ? 'open' : ''}><summary><b>第 ${i + 1} 天</b><span>${esc(d.title)}<small>${dayDate(i)}${i < planN - 1 ? `住${esc(d.stay)}` : '回家'}</small></span></summary>${shut(d, i) ? `<p class="warn">這天${esc(d.closedWhat)}休館，請和其他天對調。</p>` : ''}<ol>${d.stops.map(s => `<li><span>${esc(s.w)}</span><div><b>${esc(s.t)}</b><br>${esc(s.d)}</div></li>`).join('')}</ol></details>`).join('')}</div>`)
+      <div class="plan">${R.days.map((d, i) => `<details ${planN <= 5 || i === 0 ? 'open' : ''}><summary><b>第 ${i + 1} 天</b><span>${esc(d.title)}<small>${dayDate(i)}${i < planN - 1 ? `住${esc(d.stay)}` : '回家'}</small></span></summary>${shut(d, i) ? `<p class="warn">${esc(d.closedAlt || `這天${d.closedWhat}休館，請和其他天對調。`)}</p>` : ''}<ol>${d.stops.map(s => `<li><span>${esc(s.w)}</span><div><b>${esc(s.t)}</b><br>${esc(s.d)}</div></li>`).join('')}</ol></details>`).join('')}</div>`)
       + sec('排行程小提醒', `<ul class="notes">${P.tips.map(t => `<li>${esc(t)}</li>`).join('')}</ul>`);
   },
   prepare: () => {
     const P = C.prepare, X = C.currency, ck = store.get('pack-' + C.id, {});
-    return head('prepare', '行前準備', '簽證、交通、換匯、打包、會話和緊急電話。') + sec('入境文件', `<div class="facts">${P.entry.map(e => `<div><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p><p>${out(e.url, e.link)}</p></div>`).join('')}</div>`)
+    return head('prepare', '行前準備', P.intro || '簽證、交通、換匯、打包、會話和緊急電話。') + sec('入境文件', `<div class="facts">${P.entry.map(e => `<div><h3>${esc(e.t)}</h3><p>${esc(e.d)}</p><p>${out(e.url, e.link)}</p></div>`).join('')}</div>`)
       + sec('交通', `<div class="two">${P.transport.map(t => `<div><h3>${esc(t.t)}</h3><table>${t.rows.map(r => `<tr><th scope="row">${esc(r[0])}</th><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}</table></div>`).join('')}</div><p style="margin-top:14px">${esc(P.transportNote)}</p>`)
-      + sec('匯率換算', `<div class="fx"><label for="fxl">${esc(X.name)} ${esc(X.code)}<input id="fxl" inputmode="numeric" value="${X.amounts[2].toLocaleString()}"></label><label for="fxt">台幣 TWD<input id="fxt" inputmode="numeric"></label></div><div class="chips" id="fxq" style="margin-top:12px">${X.amounts.map(a => `<button type="button" data-a="${a}">${a / 10000} 萬${esc(X.unit)}</button>`).join('')}</div><p class="muted" id="fxn"></p>`)
+      + sec('匯率換算', `<div class="fx"><label for="fxl">${esc(X.name)} ${esc(X.code)}<input id="fxl" inputmode="numeric" value="${X.amounts[2].toLocaleString()}"></label><label for="fxt">台幣 TWD<input id="fxt" inputmode="numeric"></label></div><div class="chips" id="fxq" style="margin-top:12px">${X.amounts.map(a => `<button type="button" data-a="${a}">${X.scale === 1 ? a : a / 10000 + ' 萬'}${X.scale === 1 ? ' ' : ''}${esc(X.unit)}</button>`).join('')}</div><p class="muted" id="fxn"></p>`)
       + sec('打包清單', `<p class="muted">勾選會記在這台裝置。</p><div class="pack">${P.packing.map((p, i) => `<label for="pk${i}"><input type="checkbox" id="pk${i}" data-pack="${esc(p)}" ${ck[p] ? 'checked' : ''}><span>${esc(p)}</span></label>`).join('')}</div>`)
-      + sec('救急會話', `<p class="muted">中文諧音只供參考，按播放聽發音。手機沒有越南語音時，直接把字給店家看。</p><table class="say">${P.phrases.map(p => `<tr><td>${esc(p[0])}</td><td><span class="vn" lang="vi">${esc(p[1])}</span><span class="muted">${esc(p[2])}</span></td><td><button type="button" data-say="${esc(p[1])}" aria-label="播放 ${esc(p[0])}">播放</button></td></tr>`).join('')}</table>`)
+      + (P.words ? sec(esc(P.phraseTitle), `<p class="muted">${esc(P.phraseNote)}</p><table>${P.words.map(w => `<tr><th scope="row" style="width:9em">${esc(w[0])}</th><td>${esc(w[1])}</td></tr>`).join('')}</table>`)
+        : sec('救急會話', `<p class="muted">${esc(P.phraseNote || '中文諧音只供參考，按播放聽發音。手機沒有越南語音時，直接把字給店家看。')}</p><table class="say">${P.phrases.map(p => `<tr><td>${esc(p[0])}</td><td><span class="vn" ${la()}>${esc(p[1])}</span><span class="muted">${esc(p[2])}</span></td><td><button type="button" data-say="${esc(p[1])}" aria-label="播放 ${esc(p[0])}">播放</button></td></tr>`).join('')}</table>`))
       + sec('緊急電話', `<div class="sos">${P.emergency.map(e => `<div>${esc(e.t)}<a href="tel:${esc(e.n)}">${esc(e.show || e.n)}</a>${e.d ? `<span class="muted">${esc(e.d)}</span>` : ''}</div>`).join('')}</div>`)
       + sec('基本資訊', `<table>${P.facts.map(f => `<tr><th scope="row" style="width:6em">${esc(f[0])}</th><td>${esc(f[1])}</td></tr>`).join('')}</table>`);
   },
   saved: () => {
-    const all = [...C.food.places, ...C.michelin.stars, ...C.michelin.bib, ...C.sights.indoor, ...C.sights.outdoor, ...(C.shopping?.groups.flatMap(g => g.items) || [])].filter(o => saved[o.id]);
+    const all = [...C.food.places, ...C.michelin.stars, ...(C.michelin.bib || []), ...C.sights.indoor, ...C.sights.outdoor, ...(C.shopping?.groups.flatMap(g => g.items) || [])].filter(o => saved[o.id]);
     return `<header class="head"><div class="wrap"><div><h1>我的收藏</h1><p>記在這台裝置，換手機或清除瀏覽資料就會消失。</p></div></div></header>` + sec('', all.length ? list(all, true) : '<p>還沒有收藏。在餐廳或景點旁按愛心，就會出現在這裡。</p><p><a class="more" href="#play">去挑景點</a></p>');
   }
 };
@@ -147,26 +159,27 @@ function arrange(ids) {
   return { days, moved };
 }
 
-/* ---------- 匯率：頁面上每個「幾萬盾」後面自動補台幣 ---------- */
+/* ---------- 匯率：頁面上每個外幣金額後面自動補台幣 ---------- */
 let rate, live = false;
-const nt = v => { const x = v * 1e4 / rate, s = x < 100 ? 1 : x < 1000 ? 5 : x < 10000 ? 10 : 100; return (Math.round(x / s) * s).toLocaleString() };
+const nt = v => { const x = v * (C.currency.scale || 1e4) / rate, s = x < 100 ? 1 : x < 1000 ? 5 : x < 10000 ? 10 : 100; return (Math.round(x / s) * s).toLocaleString() };
 const twd = e => { const { a, b } = e.dataset; e.textContent = `（約 NT$${nt(+a)}${b ? '–' + nt(+b) : ''}）` };
 function addTwd() {
-  if (C.currency.code === 'TWD' || !C.currency.unit) return;
-  const re = new RegExp(`([\\d.]+)(?:\\s*萬)?(?:\\s*[–到]\\s*([\\d.]+))?\\s*萬${C.currency.unit}`, 'g');
+  const X = C.currency, one = X.scale === 1; if (X.code === 'TWD' || !X.unit) return;
+  const u = one ? X.unit : '萬' + X.unit, num = '(\\d[\\d,.]*)';
+  const re = new RegExp(`${num}${one ? '' : '(?:\\s*萬)?'}(?:\\s*[–到]\\s*${num})?\\s*${u}`, 'g');
   const w = document.createTreeWalker(main, NodeFilter.SHOW_TEXT), nodes = [];
-  while (w.nextNode()) if (w.currentNode.data.includes('萬' + C.currency.unit)) nodes.push(w.currentNode);
+  while (w.nextNode()) if (w.currentNode.data.includes(u)) nodes.push(w.currentNode);
   for (const n of nodes) {
     const f = document.createDocumentFragment(); let p = 0;
     for (const m of n.data.matchAll(re)) {
-      const e = document.createElement('span'); e.className = 'twd'; e.dataset.a = m[1]; if (m[2]) e.dataset.b = m[2]; twd(e);
+      const e = document.createElement('span'); e.className = 'twd'; e.dataset.a = m[1].replace(/,/g, ''); if (m[2]) e.dataset.b = m[2].replace(/,/g, ''); twd(e);
       f.append(n.data.slice(p, p = m.index + m[0].length), e);
     }
     f.append(n.data.slice(p)); n.replaceWith(f);
   }
 }
 function rateNote() {
-  const t = `1 台幣約 ${Math.round(rate)} ${esc(C.currency.code)}`;
+  const X = C.currency, t = rate < 20 ? `1 ${esc(X.name)}約 ${(1 / rate).toFixed(2)} 台幣` : `1 台幣約 ${Math.round(rate)} ${esc(X.code)}`;
   return live ? `台幣依今日匯率換算，${t}，換現鈔會再貴一些。${out('https://www.exchangerate-api.com', 'Rates By Exchange Rate API')}` : `台幣是概略換算，${t}，換匯以銀行牌價為準。`;
 }
 function showRate() { $('#fxfoot').innerHTML = rateNote(); const n = $('#fxn'); if (n) n.innerHTML = rateNote(); document.querySelectorAll('.twd').forEach(twd); const L = $('#fxl'); if (L) L.oninput() }
@@ -187,7 +200,7 @@ const cur = () => { const h = location.hash.slice(1); return V[h] ? h : 'home' }
 function draw(top) {
   const v = cur(); main.innerHTML = V[v]();
   const tabs = $('#tabs'); tabs.hidden = v === 'home';
-  tabs.innerHTML = VIEWS.map(([k, t]) => `<a href="#${k}" ${k === v ? 'aria-current="page"' : ''}>${t}</a>`).join('');
+  tabs.innerHTML = VIEWS.map(([k, t]) => `<a href="#${k}" ${k === v ? 'aria-current="page"' : ''}>${esc(tabName(k, t))}</a>`).join('');
   const on = tabs.querySelector('[aria-current]'); if (on) tabs.scrollLeft = on.offsetLeft - 60;
   $('#savedcount').textContent = Object.keys(saved).length;
   if (top) scrollTo(0, 0);
@@ -204,8 +217,12 @@ document.addEventListener('click', e => {
     b.setAttribute('aria-pressed', !!saved[d.save]); $('#savedcount').textContent = Object.keys(saved).length;
     if (cur() === 'saved') draw();
   } else if (d.m) { month = +d.m; $('#mcard').innerHTML = monthCard(); document.querySelectorAll('#months button').forEach((x, i) => x.setAttribute('aria-pressed', i === month)) }
-  else if (d.say) { const s = window.speechSynthesis; if (s) { s.cancel(); const u = new SpeechSynthesisUtterance(d.say); u.lang = 'vi-VN'; u.rate = .8; const vo = s.getVoices().find(x => x.lang.startsWith('vi')); if (vo) u.voice = vo; s.speak(u) } }
-  else if (b.parentNode.dataset.chips) { const y = scrollY; if (b.parentNode.dataset.chips === 'bib') eatCat = d.v; else place = d.v; draw(); scrollTo(0, y); [...document.querySelectorAll('[data-chips] button')].find(x => x.dataset.v === d.v)?.focus({ preventScroll: true }) }
+  else if (d.say) { const s = window.speechSynthesis; if (s) { s.cancel(); const u = new SpeechSynthesisUtterance(d.say); u.lang = C.speech || 'vi-VN'; u.rate = .8; const vo = s.getVoices().find(x => x.lang.startsWith(u.lang.split('-')[0])); if (vo) u.voice = vo; s.speak(u) } }
+  else if (b.parentNode.dataset.chips) {
+    const y = scrollY, g = b.parentNode.dataset.chips;
+    if (g === 'bib') eatCat = d.v; else if (g === 'area') area = d.v; else if (g === 'spot') { spotId = C.weather.spots.find(x => x.name === d.v).id; store.set('spot-' + C.id, spotId) } else place = d.v;
+    draw(); scrollTo(0, y); [...document.querySelectorAll(`[data-chips="${g}"] button`)].find(x => x.dataset.v === d.v)?.focus({ preventScroll: true });
+  }
 });
 /* 照片讀不到時換成說明，點照片放大 */
 document.addEventListener('error', e => { const f = e.target.closest?.('.pic'); if (e.target.tagName !== 'IMG' || !f) return; if (e.target.dataset.small) { e.target.src = e.target.dataset.small; delete e.target.dataset.small } else { f.classList.add('off'); f.innerHTML = '<em>照片讀不到</em>' } }, true);
@@ -219,6 +236,11 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('change', e => { if (e.target.id === 'startd') { startD = e.target.value; store.set('start-' + C.id, startD); const y = scrollY; draw(); scrollTo(0, y); return } const p = e.target.dataset?.pack; if (p) { const k = 'pack-' + C.id, o = store.get(k, {}); o[p] = e.target.checked; store.set(k, o) } });
 
+/* 首頁最下方：其他城市 */
+function others() {
+  const a = cities.countries.flatMap(c => c.cities.filter(x => x.ready && x.id !== C.id).map(x => ({ ...x, country: c.name })));
+  return a.length ? sec('換個地方', `<div class="links">${a.map(x => `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small>${esc(x.country)}${x.desc ? '，' + esc(x.desc) : ''}</small></a>`).join('')}</div>`) : '';
+}
 const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json() });
 (async () => {
   try {
@@ -227,7 +249,7 @@ const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.j
     const id = (all.find(c => c.id === want && c.ready) || all.find(c => c.id === cities.default)).id;
     C = await json(`data/${id}.json`);
     saved = store.get('saved-' + id, {}); month = cityMonth(); rate = C.currency.fallbackPerTWD;
-    planN = store.get('plan-' + id, 0); if (!C.plan.options[planN]) planN = C.plan.default; startD = store.get('start-' + id, '');
+    planN = store.get('plan-' + id, 0); if (!C.plan.options[planN]) planN = C.plan.default; startD = store.get('start-' + id, ''); spotId = store.get('spot-' + id, ''); dressUp(C.art);
     for (const k in C.theme) document.documentElement.style.setProperty('--' + k, C.theme[k]);
     document.title = `${C.name}｜推窗旅行`; $('#cityname').textContent = C.name;
     $('#citylist').innerHTML = cities.countries.map(c => `<h3>${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('');
