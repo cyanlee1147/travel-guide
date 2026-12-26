@@ -251,7 +251,7 @@ function others() {
   const a = cities.countries.flatMap(c => c.cities.filter(x => x.ready && x.id !== C.id).map(x => ({ ...x, country: c.name })));
   return a.length ? sec('換個地方', `<div class="links">${a.map(x => `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small>${esc(x.country)}${x.desc ? '，' + esc(x.desc) : ''}</small></a>`).join('')}</div><a class="more" href="?">回到選國家</a>`) : '';
 }
-const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.json() });
+const json = u => fetch(u, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(u); return r.json() });
 (async () => {
   try {
     cities = await json('data/cities.json');
