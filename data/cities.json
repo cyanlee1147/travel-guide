@@ -87,6 +87,14 @@
           "ready": true,
           "desc": "金色寺廟、夜市、按摩",
           "shutter": "#542a80"
+        },
+        {
+          "id": "chiangmai",
+          "name": "清邁",
+          "local": "Chiang Mai",
+          "ready": true,
+          "desc": "古城、咖哩麵、大象",
+          "shutter": "#3f5c2a"
         }
       ]
     },
@@ -113,6 +121,14 @@
           "ready": true,
           "desc": "宮殿、咖啡店、烤肉",
           "shutter": "#74203a"
+        },
+        {
+          "id": "busan",
+          "name": "釜山",
+          "local": "부산",
+          "ready": true,
+          "desc": "海景、膠囊列車、湯飯",
+          "shutter": "#1d3f6e"
         }
       ]
     }

@@ -2535,21 +2535,21 @@
   ]
  },
  "prepare": {
-  "intro": "台灣護照免簽 90 天。K-ETA 暫時免辦只公布到 2026 年 12 月 31 日，2027 年出發一定要先查官網。",
+  "intro": "台灣護照免簽 90 天，2027 年底前都不用辦 K-ETA。",
   "entry": [
    {
     "t": "免簽 90 天",
     "d": "觀光可停留 90 天，準備回程機票和住宿地址。"
    },
    {
-    "t": "K-ETA 先查最新規定",
-    "d": "免辦措施公布到 2026 年 12 月 31 日。之後有沒有延長，出發前到官網確認。只認這個網址，假網站很多。",
+    "t": "K-ETA 免辦到 2027 年底",
+    "d": "韓國法務部 2026 年 11 月 23 日公告，台灣旅客免辦延長到 2027 年 12 月 31 日。已經有 K-ETA 的人仍可使用。假網站很多，只認這個網址。",
     "url": "https://www.k-eta.go.kr/",
     "link": "K-ETA 官網"
    },
    {
     "t": "電子入境卡 e-Arrival Card",
-    "d": "抵達前三天內上網填，免費。持有效 K-ETA 或已登錄自動通關的人可以免填。",
+    "d": "抵達前三天內上網填，免費。官網維護到 2027 年 1 月 6 日，這段期間改在機上或機場填紙本。持有效 K-ETA 或已登錄自動通關的人可以免填。",
     "url": "https://www.e-arrivalcard.go.kr/",
     "link": "e-Arrival Card 官網"
    },
@@ -2630,7 +2630,7 @@
   "transportNote": "地鐵一趟約 1,550 韓元起。一天搭四次以上可以買氣候同行卡觀光客短期券，一日約 5,000 韓元、七日約 20,000 韓元。",
   "packing": [
    "護照",
-   "K-ETA 或 e-Arrival Card 畫面",
+   "e-Arrival Card 畫面（或機上填紙本）",
    "台幣現金（明洞換）",
    "信用卡",
    "eSIM",
@@ -2755,8 +2755,12 @@
    "https://www.hapskorea.com/michelin-guide-seoul/"
   ],
   [
-   "K-ETA 與入境卡",
-   "https://the-frequent-traveler.com.tw/thailand-tdac-arrival-card-guide/"
+   "K-ETA 免辦延長",
+   "https://www.kkday.com/zh-tw/blog/116848/asia-korea-covid19-entry-restrictions"
+  ],
+  [
+   "電子入境卡網站維護",
+   "https://www.chinatimes.com/realtimenews/20261215003588-260405"
   ],
   [
    "景福宮票價與時間",

@@ -1,0 +1,2549 @@
+{
+ "id": "chiangmai",
+ "name": "清邁",
+ "local": "Chiang Mai",
+ "country": "泰國",
+ "intro": "走路就能逛完的古城，轉角不是寺廟就是咖啡店。節奏比曼谷慢，花費也更省，很適合住久一點。",
+ "checked": "2026-12-26",
+ "lat": 18.79,
+ "lon": 98.99,
+ "tz": "Asia/Bangkok",
+ "lang": "th",
+ "speech": "th-TH",
+ "theme": {
+  "wall": "#d9c9ec",
+  "shutter": "#3f5c2a",
+  "accent": "#a8401f",
+  "eave": "#c2572f",
+  "eave2": "#8a3a1c",
+  "panel": "light-dark(#f4eefb,#2b2733)"
+ },
+ "art": "chiangmai",
+ "currency": {
+  "code": "THB",
+  "name": "泰銖",
+  "unit": "泰銖",
+  "scale": 1,
+  "fallbackPerTWD": 1.03,
+  "amounts": [
+   50,
+   100,
+   500,
+   1000,
+   5000
+  ]
+ },
+ "weather": {
+  "note": "一年分涼季、熱季和雨季。涼季早晚只有十幾度，跟曼谷差很多，外套要帶。",
+  "best": "最舒服的是 11 月到 2 月上旬。2 月下旬到 4 月是燒田季，空氣品質常排全球最差前幾名，盡量避開。",
+  "spots": [
+   {
+    "id": "cm",
+    "name": "清邁",
+    "lat": 18.79,
+    "lon": 98.99,
+    "months": [
+     {
+      "hi": 30,
+      "lo": 15.7,
+      "rain": 11,
+      "days": 1,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "涼季，早晚要外套。月中博桑紙傘節前後最熱鬧。"
+     },
+     {
+      "hi": 32.9,
+      "lo": 16.8,
+      "rain": 10,
+      "days": 1,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "上旬花卉節。下旬開始有燒田煙霾，看 AQI。"
+     },
+     {
+      "hi": 35.4,
+      "lo": 20.1,
+      "rain": 20,
+      "days": 2,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "煙霾最嚴重的月份，常常看不到山。氣喘、小孩和孕婦避開。"
+     },
+     {
+      "hi": 36.7,
+      "lo": 23.4,
+      "rain": 54,
+      "days": 5,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "最熱，煙霾還在。13 到 15 日潑水節，護城河邊全濕。"
+     },
+     {
+      "hi": 34.7,
+      "lo": 24.2,
+      "rain": 168,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "開始下雨，空氣變乾淨。"
+     },
+     {
+      "hi": 33.2,
+      "lo": 24.5,
+      "rain": 118,
+      "days": 12,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多半在傍晚，山區很綠，房價便宜。"
+     },
+     {
+      "hi": 32.1,
+      "lo": 24.3,
+      "rain": 149,
+      "days": 14,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季，稻田最漂亮。"
+     },
+     {
+      "hi": 31.6,
+      "lo": 24,
+      "rain": 223,
+      "days": 17,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨最多的月份之一，瀑布水量大，山路小心。"
+     },
+     {
+      "hi": 32,
+      "lo": 23.7,
+      "rain": 207,
+      "days": 15,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，偶爾淹水。"
+     },
+     {
+      "hi": 31.7,
+      "lo": 22.6,
+      "rain": 124,
+      "days": 9,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "月底雨變少，天氣開始舒服。"
+     },
+     {
+      "hi": 30.8,
+      "lo": 19.9,
+      "rain": 41,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。",
+      "season": "涼季開始，水燈節和天燈節多在這個月，要很早訂。"
+     },
+     {
+      "hi": 29.2,
+      "lo": 16.9,
+      "rain": 14,
+      "days": 1,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "乾爽舒服，早晚偏涼，旅館最貴。"
+     }
+    ]
+   },
+   {
+    "id": "cr",
+    "name": "清萊",
+    "lat": 19.91,
+    "lon": 99.83,
+    "months": [
+     {
+      "hi": 28.9,
+      "lo": 12.9,
+      "rain": 14,
+      "days": 2,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "清晨只有十度出頭，山上更冷，外套要夠厚。"
+     },
+     {
+      "hi": 31.9,
+      "lo": 14.2,
+      "rain": 15,
+      "days": 1,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "早晚涼，月底開始有煙霾。"
+     },
+     {
+      "hi": 34,
+      "lo": 17.6,
+      "rain": 30,
+      "days": 3,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "煙霾嚴重，不建議。"
+     },
+     {
+      "hi": 35,
+      "lo": 21.4,
+      "rain": 85,
+      "days": 8,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "hat"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "又熱又霾，月底才開始下雨。"
+     },
+     {
+      "hi": 33.2,
+      "lo": 23.1,
+      "rain": 215,
+      "days": 16,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨季開始，茶園很綠。"
+     },
+     {
+      "hi": 32.3,
+      "lo": 24,
+      "rain": 200,
+      "days": 17,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，空氣好。"
+     },
+     {
+      "hi": 31.2,
+      "lo": 23.8,
+      "rain": 300,
+      "days": 20,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，山路滑。"
+     },
+     {
+      "hi": 31.1,
+      "lo": 23.6,
+      "rain": 360,
+      "days": 22,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "全年雨最多，留意淹水消息。"
+     },
+     {
+      "hi": 31.4,
+      "lo": 23,
+      "rain": 275,
+      "days": 17,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "雨多，月底漸少。"
+     },
+     {
+      "hi": 30.8,
+      "lo": 21.1,
+      "rain": 120,
+      "days": 10,
+      "wear": [
+       "tee",
+       "shorts",
+       "sandals",
+       "umbrella"
+      ],
+      "tip": "天氣熱，短袖短褲加涼鞋，隨身帶水。雨季隨身帶傘，鞋子選不怕濕的。",
+      "season": "好轉，稻田轉金黃。"
+     },
+     {
+      "hi": 29.6,
+      "lo": 17.2,
+      "rain": 40,
+      "days": 4,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "涼季，天氣最好。"
+     },
+     {
+      "hi": 27.8,
+      "lo": 13.6,
+      "rain": 18,
+      "days": 2,
+      "wear": [
+       "tee",
+       "jacket",
+       "pants",
+       "hat"
+      ],
+      "tip": "白天短袖，早晚加薄外套。日夜溫差超過十度，用好穿脫的多層穿法。",
+      "season": "早上有霧海，冷，帶羽絨或厚外套。"
+     }
+    ]
+   }
+  ],
+  "links": [
+   {
+    "name": "Yr 九天預報",
+    "desc": "挪威氣象局，跟著上面選的地點走",
+    "url": "https://www.yr.no/en/forecast/daily-table/{lat},{lon}"
+   },
+   {
+    "name": "Windy 雷達",
+    "desc": "看雨雲和颱風",
+    "url": "https://www.windy.com/{lat}/{lon}?rain,{lat},{lon},8"
+   },
+   {
+    "name": "泰國氣象局 TMD",
+    "desc": "官方警報，英文",
+    "url": "https://www.tmd.go.th/en"
+   },
+   {
+    "name": "IQAir 清邁",
+    "desc": "空氣品質 AQI",
+    "url": "https://www.iqair.com/thailand/chiang-mai"
+   }
+  ]
+ },
+ "food": {
+  "note": "泰北菜比較不甜、香草味重，常配糯米用手抓著吃。米其林和必比登另外整理在一頁。",
+  "dishes": [
+   {
+    "name": "泰北咖哩麵",
+    "local": "Khao Soi",
+    "desc": "椰奶咖哩湯配蛋麵，上面灑炸麵，擠檸檬加酸菜。",
+    "photo": "soi"
+   },
+   {
+    "name": "泰北香腸",
+    "local": "Sai Ua",
+    "desc": "塞滿檸檬香茅和紅咖哩的烤香腸。只能在當地吃。",
+    "photo": "ua"
+   },
+   {
+    "name": "青辣椒醬",
+    "local": "Nam Phrik Num",
+    "desc": "烤過的青辣椒搗成泥，配炸豬皮和燙青菜。",
+    "photo": "num"
+   },
+   {
+    "name": "緬式燉豬肉",
+    "local": "Kaeng Hang Le",
+    "desc": "薑絲、羅望子燉到軟爛的五花肉，完全不辣。",
+    "photo": "hang"
+   },
+   {
+    "name": "番茄酸湯米線",
+    "local": "Khanom Chin Nam Ngiao",
+    "desc": "番茄和豬血熬的湯淋在米線上，清爽。",
+    "photo": "jeen",
+    "sample": true
+   },
+   {
+    "name": "康托克帝王餐",
+    "local": "Khantoke",
+    "desc": "矮圓桌擺滿小碟，配糯米和傳統舞蹈。",
+    "photo": "khantok"
+   },
+   {
+    "name": "豬腳飯",
+    "local": "Khao Kha Mu",
+    "desc": "昌普克門夜市的宵夜代表。",
+    "photo": "kamoo",
+    "sample": true
+   },
+   {
+    "name": "涼拌青木瓜",
+    "local": "Som Tam",
+    "desc": "說「一根辣椒」就好。",
+    "photo": "somtam",
+    "sample": true
+   },
+   {
+    "name": "芒果糯米",
+    "local": "Khao Niao Mamuang",
+    "desc": "3 到 6 月芒果最甜。",
+    "photo": "mango",
+    "sample": true
+   }
+  ],
+  "places": [
+   {
+    "id": "mp-islam",
+    "name": "Khao Soi Islam",
+    "addr": "塔佩路旁清真寺巷",
+    "dish": "清真咖哩麵",
+    "desc": "用雞肉或牛肉，沒有豬肉。",
+    "price": "約 60–100 泰銖",
+    "photo": "soi",
+    "sample": true,
+    "map": "Khao Soi Islam Chiang Mai"
+   },
+   {
+    "id": "mp-khun",
+    "name": "Khao Soi Khun Yai",
+    "addr": "古城北邊",
+    "dish": "咖哩麵",
+    "desc": "寺廟旁的小院子，只賣到下午，週日休。",
+    "price": "約 50–70 泰銖",
+    "photo": "soi",
+    "sample": true,
+    "map": "Khao Soi Khun Yai"
+   },
+   {
+    "id": "mp-cowboy",
+    "name": "昌普克豬腳飯",
+    "addr": "昌普克門夜市",
+    "dish": "豬腳飯",
+    "desc": "認明戴牛仔帽的阿姨，傍晚 5 點後開。",
+    "price": "約 50–80 泰銖",
+    "photo": "kamoo",
+    "sample": true,
+    "map": "Khao Kha Moo Chang Phueak Cowboy Hat Lady"
+   },
+   {
+    "id": "mp-tong",
+    "name": "Tong Tem Toh",
+    "addr": "尼曼路 13 巷",
+    "dish": "泰北拼盤",
+    "desc": "什麼都有一點，適合第一次，晚上要排隊。",
+    "price": "約 200–350 泰銖／人",
+    "map": "Tong Tem Toh Nimman"
+   },
+   {
+    "id": "mp-somphet",
+    "name": "Somphet 市場",
+    "addr": "古城東北",
+    "dish": "水果冰沙、小吃",
+    "desc": "指水果現打，一杯約 40–60 泰銖。",
+    "map": "Somphet Market Chiang Mai"
+   },
+   {
+    "id": "mp-rist",
+    "name": "Ristr8to",
+    "addr": "尼曼路",
+    "dish": "拉花咖啡",
+    "desc": "拿過世界拉花獎，喝一杯看表演。",
+    "price": "約 90–150 泰銖",
+    "map": "Ristr8to Nimman"
+   },
+   {
+    "id": "mp-warorot",
+    "name": "瓦洛洛市場小吃",
+    "addr": "河邊",
+    "dish": "炸豬皮、泰北香腸",
+    "desc": "現場買現場吃，肉類不能帶回台灣。",
+    "photo": "ua",
+    "sample": true,
+    "map": "Warorot Market"
+   }
+  ]
+ },
+ "michelin": {
+  "edition": "2027 年版泰國米其林，2026 年 11 月 10 日公布",
+  "tag": "必比登小店多半只收現金，一碗麵約 50–100 泰銖。",
+  "newLabel": "2027 新增",
+  "summary": "清邁今年拿到第一家一星，再加 20 家必比登，全部列在這裡。多數一餐不到 200 泰銖，是米其林最省錢的城市之一。",
+  "url": "https://guide.michelin.com/th/en/chiang-mai-region/chiang-mai/restaurants",
+  "linkText": "看米其林官網清邁頁",
+  "stars": [
+   {
+    "id": "ms0",
+    "name": "Belén by Paulo Airaudo",
+    "tier": "一星餐廳",
+    "dish": "現代歐洲菜套餐",
+    "map": "Belén by Paulo Airaudo Chiang Mai",
+    "addr": "InterContinental The Mae Ping 2 樓",
+    "desc": "清邁第一顆星。只有 18 個吧台座位，約 17:30–23:00，週三休，一定要訂。",
+    "isNew": true
+   }
+  ],
+  "bib": [
+   {
+    "id": "mb0",
+    "name": "Khao Soi Mae Sai",
+    "cat": "咖哩麵與小吃",
+    "dish": "泰北咖哩麵",
+    "map": "Khao Soi Mae Sai Chiang Mai",
+    "addr": "昌普克",
+    "hours": "週一至週六 08:00–16:00",
+    "desc": "一碗約 50 泰銖，11 點前去。",
+    "photo": "soi",
+    "sample": true
+   },
+   {
+    "id": "mb1",
+    "name": "Baan Nam Ngiew Wieng Kao",
+    "cat": "咖哩麵與小吃",
+    "dish": "清萊式番茄酸湯米線",
+    "map": "Baan Nam Ngiew Wieng Kao Chiang Mai",
+    "addr": "Nong Pa Khrang",
+    "hours": "只收現金",
+    "isNew": true
+   },
+   {
+    "id": "mb2",
+    "name": "Guay Jub Chang Moi Tat Mai",
+    "cat": "咖哩麵與小吃",
+    "dish": "胡椒豬肉粿汁",
+    "map": "Guay Jub Chang Moi Tat Mai Chiang Mai",
+    "addr": "Chang Moi",
+    "hours": "每天 10:00–15:00"
+   },
+   {
+    "id": "mb3",
+    "name": "Dan Chicken Rice (San Sai)",
+    "cat": "咖哩麵與小吃",
+    "dish": "海南雞飯",
+    "map": "Dan Chicken Rice (San Sai) Chiang Mai",
+    "addr": "San Sai",
+    "hours": "每天 07:30–14:00"
+   },
+   {
+    "id": "mb4",
+    "name": "Lung Khajohn Wat Ket",
+    "cat": "咖哩麵與小吃",
+    "dish": "米皮與西米餃子",
+    "map": "Lung Khajohn Wat Ket Chiang Mai",
+    "addr": "Chang Moi",
+    "hours": "週一至週六 06:00–14:30"
+   },
+   {
+    "id": "mb5",
+    "name": "Roti Pa Day (Tha Phae Road)",
+    "cat": "咖哩麵與小吃",
+    "dish": "煎餅",
+    "map": "Roti Pa Day (Tha Phae Road) Chiang Mai",
+    "addr": "塔佩路",
+    "hours": "每天 18:30–24:00",
+    "desc": "逛完夜市最後一站，排隊前先拿單子寫。"
+   },
+   {
+    "id": "mb6",
+    "name": "Tue Ka Ko Na Prince",
+    "cat": "咖哩麵與小吃",
+    "dish": "炸芋頭",
+    "map": "Tue Ka Ko Na Prince Chiang Mai",
+    "addr": "Wat Ket",
+    "hours": "週一至週六 09:00–16:00"
+   },
+   {
+    "id": "mb7",
+    "name": "Euang Kam Sai",
+    "cat": "泰北菜",
+    "dish": "米捲與泰北燉牛腩",
+    "map": "Euang Kam Sai Chiang Mai",
+    "addr": "瓦萊路",
+    "hours": "每天 11:00–21:00",
+    "desc": "銀廟附近。"
+   },
+   {
+    "id": "mb8",
+    "name": "Gongkham",
+    "cat": "泰北菜",
+    "dish": "泰北香草咖哩",
+    "map": "Gongkham Chiang Mai",
+    "addr": "Mae Rim",
+    "hours": "每天 09:00–21:00"
+   },
+   {
+    "id": "mb9",
+    "name": "Huan Soontaree",
+    "cat": "泰北菜",
+    "dish": "鑲泰北香腸的鱧魚",
+    "map": "Huan Soontaree Chiang Mai",
+    "addr": "Pa Tan",
+    "hours": "週一至週六 16:30–23:00"
+   },
+   {
+    "id": "mb10",
+    "name": "Huen Jai Yong",
+    "cat": "泰北菜",
+    "dish": "香草蒸雞",
+    "map": "Huen Jai Yong Chiang Mai",
+    "addr": "San Kamphaeng",
+    "hours": "09:00–17:00，週二休",
+    "isNew": true
+   },
+   {
+    "id": "mb11",
+    "name": "Huen Muan Jai",
+    "cat": "泰北菜",
+    "dish": "南薑沾醬、鱧魚蔬菜湯",
+    "map": "Huen Muan Jai Chiang Mai",
+    "addr": "昌普克",
+    "hours": "11:00–21:00，週三休",
+    "desc": "第一次吃泰北菜選這家。"
+   },
+   {
+    "id": "mb12",
+    "name": "Lhongkhao Kitchen",
+    "cat": "泰北菜",
+    "dish": "蟹醬涼拌山陀兒",
+    "map": "Lhongkhao Kitchen Chiang Mai",
+    "addr": "Mae Rim",
+    "hours": "每天 10:30–19:00"
+   },
+   {
+    "id": "mb13",
+    "name": "CHAWEE",
+    "cat": "泰國菜",
+    "dish": "每月更換的家傳菜",
+    "map": "CHAWEE Chiang Mai",
+    "addr": "昌普克",
+    "hours": "11:00–15:00、17:00–21:00，週二休"
+   },
+   {
+    "id": "mb14",
+    "name": "Jaan Joor",
+    "cat": "泰國菜",
+    "dish": "辣椒膏炒蝦",
+    "map": "Jaan Joor Chiang Mai",
+    "addr": "昌普克",
+    "isNew": true
+   },
+   {
+    "id": "mb15",
+    "name": "Magnolia Café",
+    "cat": "泰國菜",
+    "dish": "炸花枝乾配花生醬",
+    "map": "Magnolia Café Chiang Mai",
+    "addr": "Chang Moi",
+    "hours": "週一至週六 17:00–22:00"
+   },
+   {
+    "id": "mb16",
+    "name": "Meena",
+    "cat": "泰國菜",
+    "dish": "五色飯、龍眼咖哩排骨",
+    "map": "Meena Chiang Mai",
+    "addr": "San Kamphaeng",
+    "hours": "每天 10:00–20:30",
+    "desc": "花園裡的木屋。"
+   },
+   {
+    "id": "mb17",
+    "name": "Rasik Local Kitchen",
+    "cat": "泰國菜",
+    "dish": "現代泰菜套餐",
+    "map": "Rasik Local Kitchen Chiang Mai",
+    "addr": "Chang Khlan",
+    "hours": "17:00–21:00，週二休"
+   },
+   {
+    "id": "mb18",
+    "name": "Saiyut and Doctor Sai Kitchen",
+    "cat": "泰國菜",
+    "dish": "宮廷前菜與甜點",
+    "map": "Saiyut and Doctor Sai Kitchen Chiang Mai",
+    "addr": "Pa Tan",
+    "hours": "10:00–21:00，週三休"
+   },
+   {
+    "id": "mb19",
+    "name": "Sanae",
+    "cat": "泰國菜",
+    "dish": "各部位牛肉、牛油炒飯",
+    "map": "Sanae Chiang Mai",
+    "addr": "素帖",
+    "hours": "週二至週日 11:30–21:00"
+   }
+  ],
+  "facts": [
+   {
+    "t": "早點去",
+    "d": "麵店多半下午 3、4 點就關。"
+   },
+   {
+    "t": "郊區的店併著排",
+    "d": "San Kamphaeng 的店可以接紙傘村，Mae Rim 的店可以接大象營。"
+   },
+   {
+    "t": "準備小鈔",
+    "d": "20 和 100 泰銖最好用。"
+   }
+  ]
+ },
+ "sights": {
+  "note": "古城寺廟走路就到，山上和近郊叫車或跟團。進寺廟要遮住肩膀和膝蓋。",
+  "indoor": [
+   {
+    "id": "m-museum",
+    "name": "清邁國家博物館",
+    "area": "古城與河邊",
+    "local": "Chiang Mai National Museum",
+    "addr": "超級公路旁",
+    "hours": "約 09:00–16:00，週一、週二休",
+    "price": "約 100 泰銖",
+    "time": "1.5 小時",
+    "desc": "先看懂蘭納王國，再逛寺廟會更有感覺。",
+    "photo": "museum",
+    "map": "Chiang Mai National Museum"
+   },
+   {
+    "id": "m-maiiam",
+    "name": "MAIIAM 當代美術館",
+    "area": "近郊一日",
+    "local": "MAIIAM",
+    "addr": "San Kamphaeng",
+    "hours": "約 10:00–18:00，週二休",
+    "price": "約 150 泰銖",
+    "time": "1.5 小時",
+    "desc": "鏡面馬賽克外牆，展泰國當代藝術。",
+    "map": "MAIIAM Contemporary Art Museum"
+   },
+   {
+    "id": "m-nim",
+    "name": "One Nimman 與 Maya",
+    "area": "素帖山與尼曼",
+    "local": "One Nimman",
+    "addr": "尼曼路口",
+    "hours": "約 11:00–22:00",
+    "price": "免費",
+    "time": "2 小時",
+    "desc": "紅磚小廣場和冷氣商場，避暑好地方。",
+    "map": "One Nimman"
+   },
+   {
+    "id": "m-cook",
+    "name": "泰菜料理課",
+    "area": "古城與河邊",
+    "local": "Cooking Class",
+    "addr": "古城或農場",
+    "hours": "上午或下午班",
+    "price": "約 1,000–1,500 泰銖",
+    "time": "半天",
+    "desc": "可以先說不辣、吃素或過敏。",
+    "map": "Thai Farm Cooking School"
+   },
+   {
+    "id": "m-spa",
+    "name": "泰式按摩",
+    "area": "古城與河邊",
+    "local": "Nuat Thai",
+    "addr": "到處都有",
+    "hours": "多半 10:00–22:00",
+    "price": "腳底約 200–300 泰銖／小時",
+    "time": "1–2 小時",
+    "desc": "也有視障按摩和女子監獄更生按摩店。",
+    "warn": "懷孕、血栓、骨質疏鬆或剛開刀的人先問醫師。",
+    "map": "Women's Massage Center by Ex-Prisoners"
+   },
+   {
+    "id": "m-celadon",
+    "name": "青瓷與匠人工坊",
+    "area": "近郊一日",
+    "local": "San Kamphaeng Crafts",
+    "addr": "San Kamphaeng 路",
+    "hours": "約 08:30–17:00",
+    "price": "免費參觀",
+    "time": "1 小時",
+    "desc": "青瓷、銀器、絲綢一條路，價格高低差很多。",
+    "map": "Siam Celadon Chiang Mai"
+   }
+  ],
+  "outdoor": [
+   {
+    "id": "m-suthep",
+    "name": "素帖山雙龍寺",
+    "area": "素帖山與尼曼",
+    "local": "Wat Phra That Doi Suthep",
+    "addr": "素帖山",
+    "hours": "約 06:00–20:00",
+    "price": "約 30 泰銖，纜車另加約 20 泰銖",
+    "time": "2 小時",
+    "desc": "傳說由白象選定的地點，306 階龍梯上去看全城。",
+    "photo": "suthep",
+    "map": "Wat Phra That Doi Suthep"
+   },
+   {
+    "id": "m-luang",
+    "name": "契迪龍寺",
+    "area": "古城與河邊",
+    "local": "Wat Chedi Luang",
+    "addr": "古城中央",
+    "hours": "約 08:00–18:00",
+    "price": "約 50 泰銖",
+    "time": "1 小時",
+    "desc": "原本 80 公尺高，1545 年地震後剩下一大半。",
+    "photo": "luang",
+    "map": "Wat Chedi Luang"
+   },
+   {
+    "id": "m-singh",
+    "name": "帕辛寺",
+    "area": "古城與河邊",
+    "local": "Wat Phra Singh",
+    "addr": "古城西邊",
+    "hours": "約 09:00–18:00",
+    "price": "約 40–50 泰銖",
+    "time": "1 小時",
+    "desc": "蘭納建築的代表，壁畫很有名。",
+    "photo": "singh",
+    "map": "Wat Phra Singh"
+   },
+   {
+    "id": "m-gate",
+    "name": "塔佩門",
+    "area": "古城與河邊",
+    "local": "Tha Phae Gate",
+    "addr": "古城東邊",
+    "hours": "全天",
+    "price": "免費",
+    "time": "30 分鐘",
+    "desc": "週日步行街從這裡開始。",
+    "photo": "gate",
+    "map": "Tha Phae Gate"
+   },
+   {
+    "id": "m-silver",
+    "name": "銀廟",
+    "area": "古城與河邊",
+    "local": "Wat Sri Suphan",
+    "addr": "瓦萊路",
+    "hours": "約 08:00–18:00",
+    "price": "約 50 泰銖",
+    "time": "40 分鐘",
+    "desc": "整座都是銀和鋁雕刻。主殿依習俗女性不能進。",
+    "photo": "silver",
+    "map": "Wat Sri Suphan"
+   },
+   {
+    "id": "m-walk",
+    "name": "週末步行街",
+    "area": "古城與河邊",
+    "local": "Walking Street",
+    "addr": "週六瓦萊路、週日塔佩路",
+    "hours": "約 16:00–22:30",
+    "price": "免費",
+    "time": "2–3 小時",
+    "desc": "手工藝品比一般夜市好，早一點去不會擠。",
+    "photo": "walk",
+    "map": "Sunday Walking Street Chiang Mai"
+   },
+   {
+    "id": "m-umong",
+    "name": "悟孟寺",
+    "area": "素帖山與尼曼",
+    "local": "Wat Umong",
+    "addr": "素帖山腳",
+    "hours": "約 05:00–20:00",
+    "price": "免費或樂捐",
+    "time": "1 小時",
+    "desc": "七百年的磚造隧道，還有湖和很多鴿子。",
+    "photo": "umong",
+    "map": "Wat Umong"
+   },
+   {
+    "id": "m-ele",
+    "name": "大象保育園",
+    "area": "近郊一日",
+    "local": "Elephant Nature Park",
+    "addr": "Mae Taeng 等地",
+    "hours": "半日或一日",
+    "price": "半日約 2,500 泰銖",
+    "time": "半天到一天",
+    "desc": "餵食、散步，看牠們玩泥巴。",
+    "warn": "不要選能騎象、看表演或畫畫的地方。站在大象看得到的位置，聽象伕指示。",
+    "photo": "eleph",
+    "map": "Elephant Nature Park"
+   },
+   {
+    "id": "m-inth",
+    "name": "茵他儂國家公園",
+    "area": "近郊一日",
+    "local": "Doi Inthanon",
+    "addr": "西南約 100 公里",
+    "hours": "約 05:30–18:30",
+    "price": "外國人 300 泰銖，雙塔另加約 100 泰銖",
+    "time": "一天",
+    "desc": "2,565 公尺的泰國最高峰，冬天會結霜。",
+    "photo": "inth",
+    "map": "Doi Inthanon National Park"
+   },
+   {
+    "id": "m-bosang",
+    "name": "博桑紙傘村",
+    "area": "近郊一日",
+    "local": "Bo Sang",
+    "addr": "東邊約 9 公里",
+    "hours": "約 08:30–17:00",
+    "price": "免費，畫傘約 100 泰銖起",
+    "time": "1 小時",
+    "desc": "看老師傅從竹子開始做一把傘。",
+    "photo": "parasol",
+    "map": "Bo Sang Umbrella Village"
+   },
+   {
+    "id": "m-hari",
+    "name": "南奔哈利奔猜寺",
+    "area": "近郊一日",
+    "local": "Wat Phra That Hariphunchai",
+    "addr": "南奔",
+    "hours": "約 06:00–18:00",
+    "price": "約 50 泰銖",
+    "time": "1 小時",
+    "desc": "比清邁更老的孟族王國留下的金塔。",
+    "photo": "hari",
+    "map": "Wat Phra That Hariphunchai"
+   },
+   {
+    "id": "m-lamp",
+    "name": "南邦鑾寺",
+    "area": "近郊一日",
+    "local": "Wat Phra That Lampang Luang",
+    "addr": "南邦",
+    "hours": "約 07:30–17:00",
+    "price": "免費或樂捐",
+    "time": "1.5 小時",
+    "desc": "木造大殿沒有牆，沒用一根鋼筋。",
+    "photo": "lamp",
+    "map": "Wat Phra That Lampang Luang"
+   },
+   {
+    "id": "m-white",
+    "name": "清萊白廟",
+    "area": "清萊、拜縣與更遠",
+    "local": "Wat Rong Khun",
+    "addr": "清萊",
+    "hours": "約 08:00–17:00",
+    "price": "約 100–200 泰銖",
+    "time": "1 小時",
+    "desc": "藝術家 1997 年蓋到現在的純白寺廟，壁畫裡藏著流行文化。",
+    "photo": "white",
+    "map": "Wat Rong Khun"
+   },
+   {
+    "id": "m-blue",
+    "name": "清萊藍廟",
+    "area": "清萊、拜縣與更遠",
+    "local": "Wat Rong Suea Ten",
+    "addr": "清萊",
+    "hours": "約 07:00–20:00",
+    "price": "免費",
+    "time": "40 分鐘",
+    "desc": "寶藍配金色，2016 年才完工。",
+    "photo": "blue",
+    "map": "Wat Rong Suea Ten"
+   },
+   {
+    "id": "m-pai",
+    "name": "拜縣",
+    "area": "清萊、拜縣與更遠",
+    "local": "Pai",
+    "addr": "西北約 130 公里",
+    "price": "小巴約 150–250 泰銖",
+    "time": "2–3 天",
+    "desc": "被山包圍的嬉皮小鎮，路上有 762 個彎。",
+    "photo": "pai",
+    "map": "Pai Mae Hong Son"
+   }
+  ],
+  "trips": [
+   {
+    "name": "曼谷",
+    "local": "Bangkok",
+    "far": "飛機約 1 小時 15 分",
+    "desc": "另外有一整頁曼谷指南，從選單切換。"
+   },
+   {
+    "name": "金三角",
+    "local": "Golden Triangle",
+    "far": "從清萊約 1.5 小時",
+    "desc": "看泰、緬、寮三國交界。只在泰國境內看，不要跨境去賭場或接受陌生人的工作邀約。"
+   }
+  ]
+ },
+ "shopping": {
+  "note": "週末步行街買手工藝品最好，瓦洛洛市場買食物最便宜。退稅要同一天同一家店滿 2,000 泰銖。",
+  "groups": [
+   {
+    "group": "吃的喝的",
+    "items": [
+     {
+      "id": "mg-coffee",
+      "name": "泰北咖啡豆",
+      "local": "Northern Thai Coffee",
+      "where": "Akha Ama、Ristr8to",
+      "price": "約 200–400 泰銖／250 克",
+      "desc": "山上部落種的淺焙很有果香。",
+      "art": "coffeebean",
+      "map": "Akha Ama Coffee"
+     },
+     {
+      "id": "mg-fruit",
+      "name": "龍眼乾與果乾",
+      "local": "Dried Longan",
+      "where": "瓦洛洛市場",
+      "price": "約 100–300 泰銖",
+      "desc": "龍眼是泰北名產，去殼去籽的最方便帶。",
+      "photo": "mango",
+      "sample": true,
+      "map": "Warorot Market"
+     },
+     {
+      "id": "mg-paste",
+      "name": "咖哩麵醬包",
+      "local": "Khao Soi Paste",
+      "where": "超市、Rimping",
+      "price": "約 30–60 泰銖",
+      "desc": "選沒有肉的，回家加椰奶和雞腿就能煮。",
+      "art": "hotbase",
+      "map": "Rimping Supermarket"
+     },
+     {
+      "id": "mg-tea",
+      "name": "翠峰茶與泰茶",
+      "local": "Tea",
+      "where": "市區茶行、清萊",
+      "price": "約 100–400 泰銖",
+      "desc": "翠峰的烏龍茶是台灣茶種。茶葉每人限 1 公斤。",
+      "photo": "tea",
+      "sample": true,
+      "map": "Choui Fong Tea"
+     }
+    ]
+   },
+   {
+    "group": "手工藝",
+    "items": [
+     {
+      "id": "mg-umb",
+      "name": "手繪紙傘",
+      "local": "Bo Sang Umbrella",
+      "where": "博桑紙傘村",
+      "price": "約 100–800 泰銖",
+      "desc": "小傘可以當裝飾，長的放託運。",
+      "photo": "parasol",
+      "map": "Bo Sang Umbrella Village"
+     },
+     {
+      "id": "mg-silver",
+      "name": "銀飾",
+      "local": "Silver",
+      "where": "瓦萊路",
+      "price": "約 300 泰銖起",
+      "desc": "看有沒有 925 的印記。",
+      "art": "silver",
+      "map": "Wualai Road"
+     },
+     {
+      "id": "mg-cloth",
+      "name": "苗族布包與藍染",
+      "local": "Hmong Textile",
+      "where": "瓦洛洛市場旁苗族巷、步行街",
+      "price": "約 100–600 泰銖",
+      "desc": "買三件通常可以講價。",
+      "art": "bag",
+      "map": "Hmong Market Chiang Mai"
+     },
+     {
+      "id": "mg-celadon",
+      "name": "青瓷與公雞碗",
+      "local": "Celadon, Rooster Bowl",
+      "where": "San Kamphaeng、南邦",
+      "price": "約 50–1,500 泰銖",
+      "desc": "公雞碗是南邦名產，用衣服包好託運。",
+      "art": "lacquer",
+      "map": "Siam Celadon Chiang Mai"
+     }
+    ]
+   }
+  ],
+  "rules": [
+   {
+    "t": "肉類都不行",
+    "d": "肉乾、香腸、含肉的泡麵和零食都不能帶，真空包裝也一樣。違規攜帶豬肉製品首次就罰 20 萬台幣。"
+   },
+   {
+    "t": "新鮮水果不行",
+    "d": "水果、種子和帶土植物都不能帶回台灣。加工過的果乾可以。"
+   },
+   {
+    "t": "沒把握就申報",
+    "d": "下飛機走紅線請檢疫人員看，主動申報不會罰。"
+   },
+   {
+    "t": "佛像要小心",
+    "d": "佛像和佛頭出境要許可證，小型佛牌以外都不要買。"
+   },
+   {
+    "t": "電子煙千萬不要帶",
+    "d": "泰國全面禁止電子煙，持有可能重罰甚至拘留。"
+   }
+  ]
+ },
+ "history": {
+  "intro": "清邁不是曼谷的縮小版。它是蘭納王國的首都，有自己的文字和語言，1930 年代才完全併入泰國的行政體系。",
+  "events": [
+   {
+    "y": "約 660 年代",
+    "t": "哈利奔猜王國",
+    "d": "傳說由女王占瑪黛維建立，都城在今天的南奔。",
+    "see": "南奔哈利奔猜寺",
+    "photo": "hari"
+   },
+   {
+    "y": "1296",
+    "t": "孟萊王建清邁",
+    "d": "名字的意思就是「新城」。城牆和護城河留到現在。",
+    "see": "塔佩門",
+    "photo": "gate"
+   },
+   {
+    "y": "1383",
+    "t": "雙龍寺建成",
+    "d": "白象背著佛骨走上素帖山，繞三圈後倒下。",
+    "see": "素帖山",
+    "photo": "suthep"
+   },
+   {
+    "y": "1441",
+    "t": "蘭納黃金時代",
+    "d": "提洛卡拉王在位，契迪龍寺大塔加高到約 80 公尺。",
+    "see": "契迪龍寺",
+    "photo": "luang"
+   },
+   {
+    "y": "1477",
+    "t": "佛教大會",
+    "d": "各國高僧來清邁校訂三藏經。",
+    "see": "柴佑寺"
+   },
+   {
+    "y": "1545",
+    "t": "大地震",
+    "d": "契迪龍寺塔頂倒塌，沒有再修復。",
+    "see": "契迪龍寺",
+    "photo": "luang"
+   },
+   {
+    "y": "1558",
+    "t": "被緬甸占領",
+    "d": "一占就是兩百多年，所以泰北菜有緬甸味。"
+   },
+   {
+    "y": "1775",
+    "t": "趕走緬軍",
+    "d": "和暹羅聯手反攻，後來成為藩屬。城曾經荒廢二十年。",
+    "see": "三王紀念碑"
+   },
+   {
+    "y": "1921",
+    "t": "鐵路通到清邁",
+    "d": "從曼谷不用再坐幾週的船和大象。",
+    "see": "清邁火車站"
+   },
+   {
+    "y": "1935",
+    "t": "上山的路",
+    "d": "僧人古巴西威猜帶著信徒，五個多月用雙手開出山路。",
+    "see": "雙龍寺山腳的紀念像"
+   },
+   {
+    "y": "1969",
+    "t": "皇家計畫",
+    "d": "輔導山地部落改種咖啡、草莓和蔬菜，取代罌粟。",
+    "see": "茵他儂山",
+    "photo": "inth"
+   },
+   {
+    "y": "2026",
+    "t": "第一顆米其林星",
+    "d": "2027 年版指南公布，清邁第一次有星級餐廳。"
+   }
+  ]
+ },
+ "tips": [
+  {
+   "group": "好玩的冷知識",
+   "items": [
+    {
+     "t": "天燈節怎麼玩",
+     "d": "每年約 11 月。大型放天燈活動要買票，市區現在限制自己亂放，會影響飛機。"
+    },
+    {
+     "t": "泰北話不一樣",
+     "d": "謝謝說 yindee jao，女生用 jao 結尾，店員會很開心。"
+    },
+    {
+     "t": "台灣茶種在泰北",
+     "d": "翠峰和美斯樂的烏龍茶，種苗來自台灣。"
+    },
+    {
+     "t": "主殿的規矩",
+     "d": "有些寺廟主殿女性不能進，牌子會寫清楚。"
+    },
+    {
+     "t": "數位遊牧之都",
+     "d": "咖啡店多半有插座和快速網路，很多人一住就是三個月。"
+    }
+   ]
+  },
+  {
+   "group": "安全與健康",
+   "items": [
+    {
+     "t": "燒田季",
+     "d": "2 月下旬到 4 月 PM2.5 很高。一定要去就帶 N95，選有空氣清淨機的飯店。"
+    },
+    {
+     "t": "機車",
+     "d": "車禍是遊客受傷的第一名。沒有合格駕照不要騎，保險不理賠。"
+    },
+    {
+     "t": "流浪狗",
+     "d": "被咬或抓傷，先用肥皂和清水沖 15 分鐘，當天去醫院打狂犬病疫苗。"
+    },
+    {
+     "t": "登革熱",
+     "d": "雨季多，防蚊液和長袖。回國兩週內發燒，告訴醫師去過泰國。"
+    },
+    {
+     "t": "邊境與賭場",
+     "d": "不要跨到緬甸大其力或寮國金三角特區，也不要接受高薪工作邀約，有人口販運案例。"
+    },
+    {
+     "t": "大麻",
+     "d": "帶回台灣是重罪，含大麻的餅乾和飲料也算。"
+    }
+   ]
+  },
+  {
+   "group": "生活與避坑",
+   "items": [
+    {
+     "t": "雙條車",
+     "d": "不是計程車，是共乘。先說地點和價錢再上車。"
+    },
+    {
+     "t": "水洗大象",
+     "d": "有些園區已經不讓遊客幫大象洗澡，這對大象比較好。"
+    },
+    {
+     "t": "咖啡店很早關",
+     "d": "很多下午 5 點就打烊。"
+    },
+    {
+     "t": "長住",
+     "d": "想住幾個月要另外看簽證。免簽只有 30 天，不要一直出入境，可能被拒絕入境。"
+    },
+    {
+     "t": "不要談論王室",
+     "d": "有冒犯君主罪，外國人也適用。"
+    }
+   ]
+  }
+ ],
+ "plan": {
+  "note": "以清邁進出設計，市區可以住同一間飯店。抵達太晚就把第一天減半。",
+  "default": 5,
+  "library": {
+   "c1": {
+    "title": "抵達，塔佩門與按摩",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "下午",
+      "t": "機場到古城",
+      "d": "只要 15 分鐘，叫車約 100–200 泰銖。"
+     },
+     {
+      "w": "傍晚",
+      "t": "塔佩門",
+      "d": "紅磚城門前很多鴿子，不要讓人拿飼料塞你手上再收錢。"
+     },
+     {
+      "w": "晚上",
+      "t": "昌普克門夜市",
+      "d": "戴牛仔帽阿姨的豬腳飯，配一小時腳底按摩。"
+     }
+    ]
+   },
+   "old": {
+    "title": "古城寺廟散步",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "帕辛寺",
+      "d": "8 點前去最安靜。"
+     },
+     {
+      "w": "上午",
+      "t": "契迪龍寺",
+      "d": "六百年前被地震震壞的大塔。"
+     },
+     {
+      "w": "下午",
+      "t": "銀廟與咖啡店",
+      "d": "銀廟主殿女性不能進，可以在外面看。"
+     },
+     {
+      "w": "晚上",
+      "t": "古城走路吃小吃",
+      "d": "週日就去步行街。"
+     }
+    ],
+    "city": true
+   },
+   "doi": {
+    "title": "素帖山雙龍寺與尼曼路",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "雙龍寺",
+      "d": "門票約 30 泰銖，搭纜車另加約 20 泰銖。"
+     },
+     {
+      "w": "中午",
+      "t": "悟孟寺",
+      "d": "森林裡的隧道寺廟。"
+     },
+     {
+      "w": "下午",
+      "t": "尼曼路",
+      "d": "咖啡店、選物店、One Nimman。"
+     },
+     {
+      "w": "晚上",
+      "t": "清邁大學後門夜市",
+      "d": "學生價。"
+     }
+    ],
+    "city": true
+   },
+   "ele": {
+    "title": "大象保育園",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "飯店接送上山",
+      "d": "車程 1 到 1.5 小時，半日約 2,500 泰銖。"
+     },
+     {
+      "w": "中午",
+      "t": "準備食物餵大象",
+      "d": "選不騎乘、不表演、不強迫洗澡的園區。"
+     },
+     {
+      "w": "下午",
+      "t": "回市區休息",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "康托克帝王餐或濱河晚餐",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "inth": {
+    "title": "茵他儂國家公園",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "一日團出發",
+      "d": "約 2 小時到泰國最高峰，山頂可能只有 10 度。"
+     },
+     {
+      "w": "中午",
+      "t": "國王與皇后雙塔",
+      "d": "門票 300 泰銖，雙塔另收約 100 泰銖。"
+     },
+     {
+      "w": "下午",
+      "t": "瓦吉拉瀑布或苗族市場",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "回市區",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "crd": {
+    "title": "清萊白廟、藍廟一日",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "7 點出發",
+      "d": "單程約 3 小時，跟團最輕鬆。"
+     },
+     {
+      "w": "中午",
+      "t": "白廟",
+      "d": "不能穿短褲和無袖。"
+     },
+     {
+      "w": "下午",
+      "t": "藍廟與黑屋",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "9 點左右回到清邁",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "cook": {
+    "title": "泰菜課與匠人村",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "泰菜料理課",
+      "d": "先逛市場再煮四道菜，約 1,000–1,500 泰銖。"
+     },
+     {
+      "w": "下午",
+      "t": "博桑紙傘村",
+      "d": "現場畫傘或畫手機殼。"
+     },
+     {
+      "w": "晚上",
+      "t": "按摩",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "mkt": {
+    "title": "真心市集與週末夜市",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "真心市集 Jing Jai",
+      "d": "週六、週日早上最多攤。平日改逛瓦洛洛市場。"
+     },
+     {
+      "w": "下午",
+      "t": "湄卡運河老街",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "週六瓦萊路、週日塔佩路步行街",
+      "d": "其他日子去長康路夜市。"
+     }
+    ],
+    "city": true
+   },
+   "lamp": {
+    "title": "南奔與南邦古寺",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "南奔哈利奔猜寺",
+      "d": "車程約 40 分鐘。"
+     },
+     {
+      "w": "中午",
+      "t": "南邦吃公雞碗裝的麵",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "南邦鑾寺",
+      "d": "泰北最美的木造老寺。"
+     },
+     {
+      "w": "晚上",
+      "t": "回清邁",
+      "d": ""
+     }
+    ],
+    "city": true
+   },
+   "cr1": {
+    "title": "清萊過夜",
+    "stay": "清萊",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "Green Bus 到清萊",
+      "d": "約 3 到 3.5 小時，先上網訂位。"
+     },
+     {
+      "w": "下午",
+      "t": "白廟與藍廟",
+      "d": "傍晚去人比較少。"
+     },
+     {
+      "w": "晚上",
+      "t": "清萊鐘塔與夜市",
+      "d": "晚上整點有燈光秀。"
+     }
+    ]
+   },
+   "cr2": {
+    "title": "黑屋與茶園，回清邁",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "黑屋博物館",
+      "d": ""
+     },
+     {
+      "w": "中午",
+      "t": "翠峰茶園",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "巴士回清邁",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "p1": {
+    "title": "762 個彎到拜縣",
+    "stay": "拜縣",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "小巴到拜縣",
+      "d": "約 3 小時、762 個彎，先吃暈車藥。"
+     },
+     {
+      "w": "下午",
+      "t": "白大佛看夕陽",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "拜縣步行街",
+      "d": ""
+     }
+    ]
+   },
+   "p2": {
+    "title": "拜縣峽谷與溫泉",
+    "stay": "拜縣",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "賽甘溫泉",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "竹橋與二戰老橋",
+      "d": ""
+     },
+     {
+      "w": "傍晚",
+      "t": "拜縣大峽谷",
+      "d": "步道很窄、沒有欄杆，不要走到最裡面。"
+     },
+     {
+      "w": "晚上",
+      "t": "小酒館聽歌",
+      "d": ""
+     }
+    ]
+   },
+   "p3": {
+    "title": "拜縣回清邁",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "雲來觀景台",
+      "d": "涼季看雲海。"
+     },
+     {
+      "w": "下午",
+      "t": "小巴回清邁",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "cd1": {
+    "title": "清道山",
+    "stay": "清道",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "巴士到清道",
+      "d": "約 1.5 小時。"
+     },
+     {
+      "w": "下午",
+      "t": "清道洞與石灰岩山景",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "看星星",
+      "d": ""
+     }
+    ]
+   },
+   "cd2": {
+    "title": "清道溫泉，回清邁",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "溪邊溫泉",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "回清邁，途中去黏黏瀑布",
+      "d": "石灰岩不滑，可以往上走。"
+     },
+     {
+      "w": "晚上",
+      "t": "休息",
+      "d": ""
+     }
+    ]
+   },
+   "mk1": {
+    "title": "湄康蓬山村",
+    "stay": "湄康蓬",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "包車到湄康蓬",
+      "d": "約 1 小時 15 分。"
+     },
+     {
+      "w": "下午",
+      "t": "溪邊咖啡店",
+      "d": ""
+     },
+     {
+      "w": "晚上",
+      "t": "民宿晚餐",
+      "d": "十一月到一月晚上很冷。"
+     }
+    ]
+   },
+   "mk2": {
+    "title": "山村早晨，回清邁",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "觀景咖啡店",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "三甘烹溫泉",
+      "d": "用溫泉煮蛋。"
+     },
+     {
+      "w": "晚上",
+      "t": "回清邁",
+      "d": ""
+     }
+    ]
+   },
+   "cz": {
+    "title": "最後採買，去機場",
+    "stay": "清邁",
+    "stops": [
+     {
+      "w": "早上",
+      "t": "瓦洛洛市場",
+      "d": "買果乾、泰北香料和布包。香腸和炸豬皮不能帶回台灣。"
+     },
+     {
+      "w": "中午",
+      "t": "最後一碗咖哩麵",
+      "d": ""
+     },
+     {
+      "w": "下午",
+      "t": "去機場",
+      "d": "市區過去 15 到 30 分鐘，提早 2 小時半。"
+     }
+    ]
+   }
+  },
+  "options": {
+   "3": {
+    "t": "古城快閃",
+    "days": [
+     "c1",
+     "doi",
+     "cz"
+    ]
+   },
+   "4": {
+    "t": "加古城寺廟",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "cz"
+    ]
+   },
+   "5": {
+    "t": "第一次來最剛好",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "cz"
+    ]
+   },
+   "6": {
+    "t": "加清萊白廟",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "crd",
+     "cz"
+    ]
+   },
+   "7": {
+    "t": "一週，加最高峰",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "crd",
+     "cz"
+    ]
+   },
+   "8": {
+    "t": "加料理課",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "crd",
+     "cz"
+    ]
+   },
+   "9": {
+    "t": "加週末市集",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "crd",
+     "cz"
+    ]
+   },
+   "10": {
+    "t": "加南邦古寺",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "crd",
+     "cz"
+    ]
+   },
+   "11": {
+    "t": "加拜縣三天",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "crd",
+     "p1",
+     "p2",
+     "p3",
+     "cz"
+    ]
+   },
+   "12": {
+    "t": "拜縣加市集",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "crd",
+     "p1",
+     "p2",
+     "p3",
+     "cz"
+    ]
+   },
+   "13": {
+    "t": "拜縣加南邦",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "crd",
+     "p1",
+     "p2",
+     "p3",
+     "cz"
+    ]
+   },
+   "14": {
+    "t": "兩週，清萊住一晚",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "cr1",
+     "cr2",
+     "p1",
+     "p2",
+     "p3",
+     "cz"
+    ]
+   },
+   "15": {
+    "t": "加清道山",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "crd",
+     "p1",
+     "p2",
+     "p3",
+     "cd1",
+     "cd2",
+     "cz"
+    ]
+   },
+   "16": {
+    "t": "清道加清萊過夜",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "cr1",
+     "cr2",
+     "p1",
+     "p2",
+     "p3",
+     "cd1",
+     "cd2",
+     "cz"
+    ]
+   },
+   "17": {
+    "t": "加湄康蓬山村",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "cr1",
+     "cr2",
+     "p1",
+     "p2",
+     "p3",
+     "cd1",
+     "cd2",
+     "mk1",
+     "mk2",
+     "cz"
+    ]
+   },
+   "18": {
+    "t": "泰北慢旅行完整版",
+    "days": [
+     "c1",
+     "old",
+     "doi",
+     "ele",
+     "inth",
+     "cook",
+     "mkt",
+     "lamp",
+     "cr1",
+     "cr2",
+     "p1",
+     "p2",
+     "p3",
+     "cd1",
+     "cd2",
+     "mk1",
+     "mk2",
+     "cz"
+    ]
+   }
+  },
+  "tips": [
+   "行程盡量包含週六或週日，才有步行街和真心市集。",
+   "茵他儂和大象營分兩天，不要排在一起。",
+   "拜縣山路多，回來隔天再搭飛機。",
+   "天燈節和跨年，飯店半年前就要訂。",
+   "真心市集那天，對到週六或週日再排。"
+  ]
+ },
+ "prepare": {
+  "intro": "台灣護照免簽，但 2026 年 9 月 15 日起從 60 天縮短成 30 天。",
+  "entry": [
+   {
+    "t": "免簽 30 天",
+    "d": "護照效期六個月以上，準備 30 天內離境的機票和住宿證明。移民官可能抽查現金，每人 2 萬泰銖或等值外幣。"
+   },
+   {
+    "t": "抵達前 72 小時內填 TDAC",
+    "d": "泰國數位入境卡，免費，每個人都要填。要你付錢的都是假網站。",
+    "url": "https://tdac.immigration.go.th/",
+    "link": "TDAC 官網"
+   },
+   {
+    "t": "登錄出國資訊",
+    "d": "出發前看旅遊警示並登錄行程，發生事情時較容易聯絡上你。",
+    "url": "https://www.boca.gov.tw/",
+    "link": "領事事務局"
+   }
+  ],
+  "transport": [
+   {
+    "t": "台灣到清邁",
+    "rows": [
+     [
+      "桃園直飛",
+      "約 4 小時",
+      "華航、長榮、星宇和多家廉航，依季節不同"
+     ],
+     [
+      "曼谷轉機",
+      "約 1 小時 15 分",
+      "班次很多"
+     ],
+     [
+      "曼谷臥鋪火車",
+      "約 800–1,700 泰銖",
+      "約 11–13 小時，臥鋪提早訂"
+     ]
+    ]
+   },
+   {
+    "t": "機場到古城",
+    "rows": [
+     [
+      "Grab、Bolt",
+      "約 100–200 泰銖",
+      "15 分"
+     ],
+     [
+      "機場計程車",
+      "約 150 泰銖起",
+      "15 分"
+     ],
+     [
+      "嘟嘟車",
+      "約 100 泰銖起，先講價",
+      "15–20 分"
+     ]
+    ]
+   },
+   {
+    "t": "市區與近郊",
+    "rows": [
+     [
+      "紅色雙條車",
+      "市區約 30–40 泰銖／人",
+      "招手、說地點、上車"
+     ],
+     [
+      "雙條車到雙龍寺",
+      "約 50–100 泰銖／人",
+      "約 40 分"
+     ],
+     [
+      "Green Bus 到清萊",
+      "約 170–300 泰銖",
+      "3–3.5 小時"
+     ],
+     [
+      "小巴到拜縣",
+      "約 150–250 泰銖",
+      "約 3 小時"
+     ]
+    ]
+   }
+  ],
+  "transportNote": "古城每邊約 1.5 公里，走路就能逛。沒有台灣機車駕照加國際駕照不要租機車，路檢會開罰，出事保險也不賠。",
+  "packing": [
+   "護照（效期六個月以上）",
+   "TDAC 的 QR code",
+   "回程機票與住宿證明",
+   "泰銖或美金、台幣現金",
+   "感應信用卡",
+   "eSIM",
+   "Grab App",
+   "長褲或長裙（寺廟）",
+   "防曬、帽子",
+   "防蚊液",
+   "折疊傘",
+   "腸胃藥與個人處方藥",
+   "旅遊平安險",
+   "外套（11–2 月早晚和山上）",
+   "N95 口罩（2–4 月）",
+   "暈車藥（去拜縣）"
+  ],
+  "phraseNote": "觀光區英文可以通。男生句尾加 krap，女生加 ka 會更有禮貌。中文諧音只供參考，手機沒有泰語音時把字給店家看。",
+  "phrases": [
+   [
+    "你好",
+    "สวัสดี",
+    "薩瓦滴"
+   ],
+   [
+    "謝謝",
+    "ขอบคุณ",
+    "扣坤"
+   ],
+   [
+    "多少錢？",
+    "เท่าไหร่",
+    "陶賴"
+   ],
+   [
+    "便宜一點",
+    "ลดหน่อยได้ไหม",
+    "洛諾一代埋"
+   ],
+   [
+    "不要辣",
+    "ไม่เผ็ด",
+    "埋沛"
+   ],
+   [
+    "不要香菜",
+    "ไม่ใส่ผักชี",
+    "埋賽帕其"
+   ],
+   [
+    "好吃",
+    "อร่อย",
+    "阿洛一"
+   ],
+   [
+    "廁所在哪？",
+    "ห้องน้ำอยู่ที่ไหน",
+    "哄南有替奈"
+   ],
+   [
+    "輕一點（按摩）",
+    "เบาๆ",
+    "包包"
+   ],
+   [
+    "救命",
+    "ช่วยด้วย",
+    "除推"
+   ]
+  ],
+  "emergency": [
+   {
+    "t": "報警",
+    "n": "191"
+   },
+   {
+    "t": "觀光警察（英文）",
+    "n": "1155",
+    "d": "被騙、遺失物品都可以打"
+   },
+   {
+    "t": "救護車",
+    "n": "1669"
+   },
+   {
+    "t": "外交部急難救助（台灣）",
+    "n": "0800085095",
+    "show": "0800-085-095",
+    "d": "在台灣的家人可以打這支"
+   }
+  ],
+  "facts": [
+   [
+    "時差",
+    "比台灣慢 1 小時"
+   ],
+   [
+    "電壓插座",
+    "220V，多數插座可用台灣兩腳扁插頭"
+   ],
+   [
+    "飲水",
+    "不要生飲"
+   ],
+   [
+    "付款",
+    "夜市和必比登小店用現金，商場可刷卡"
+   ],
+   [
+    "小費",
+    "按摩 50–100 泰銖，餐廳含服務費就不用"
+   ],
+   [
+    "語言",
+    "泰文，觀光區英文可通"
+   ]
+  ]
+ },
+ "sources": [
+  [
+   "清邁米其林 2027 名單與時間",
+   "https://chiangmaibusiness.net/chiang-mai-michelin-restaurants-2027/"
+  ],
+  [
+   "必比登 2027 公布",
+   "https://guide.michelin.com/th/en/article/michelin-guide-ceremony/bib-gourmand-thailand-2027"
+  ],
+  [
+   "雙龍寺、茵他儂、大象營價格",
+   "https://sim88.com.tw/blogs/travel-internet-tips/chiangmai-4d3n-itinerary-2026"
+  ],
+  [
+   "交通、市集與季節",
+   "https://theluns.com/chiang-mai-itinerary-4d3n/"
+  ],
+  [
+   "免簽縮短為 30 天",
+   "https://discovered.tw/news/thailand-entry-requirements-2026"
+  ],
+  [
+   "清邁氣候平均值",
+   "https://en.wikipedia.org/wiki/Chiang_Mai"
+  ]
+ ],
+ "highlights": [
+  {
+   "photo": "suthep",
+   "t": "雙龍寺",
+   "view": "play"
+  },
+  {
+   "photo": "soi",
+   "t": "泰北咖哩麵",
+   "view": "eat"
+  },
+  {
+   "photo": "white",
+   "t": "清萊白廟",
+   "view": "play"
+  },
+  {
+   "photo": "lantern",
+   "t": "天燈節",
+   "view": "tips"
+  },
+  {
+   "photo": "inth",
+   "t": "茵他儂雙塔",
+   "view": "play"
+  },
+  {
+   "photo": "khantok",
+   "t": "康托克帝王餐",
+   "view": "eat"
+  },
+  {
+   "photo": "walk",
+   "t": "週末步行街",
+   "view": "play"
+  },
+  {
+   "photo": "pai",
+   "t": "拜縣",
+   "view": "play"
+  }
+ ],
+ "photos": {
+  "mango": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_(3859549574).jpg/500px-Mango_sticy_rice_(3859549574).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mango_sticy_rice_(3859549574).jpg",
+   "by": "Dennis Wong",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Mango_sticy_rice_(3859549574).jpg/960px-Mango_sticy_rice_(3859549574).jpg"
+  },
+  "kamoo": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Khao_kha_mu_thailand.jpg/500px-Khao_kha_mu_thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khao_kha_mu_thailand.jpg",
+   "by": "Amin",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Khao_kha_mu_thailand.jpg/960px-Khao_kha_mu_thailand.jpg"
+  },
+  "tea": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cha_yen.JPG/500px-Cha_yen.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cha_yen.JPG",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Cha_yen.JPG/960px-Cha_yen.JPG"
+  },
+  "somtam": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2013_Tam_Lao.jpg/500px-2013_Tam_Lao.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Tam_Lao.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2013_Tam_Lao.jpg/960px-2013_Tam_Lao.jpg"
+  },
+  "suthep": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg/500px-Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg",
+   "by": "JJ Harrison",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg/960px-Wat_Phra_That_Doi_Suthep_-_Chiang_Mai.jpg"
+  },
+  "luang": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg/500px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg",
+   "by": "Kingkidton",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg/960px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87.jpg"
+  },
+  "singh": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Wat_Phra_Sing,_Chiang_Mai_(I).jpg/500px-Wat_Phra_Sing,_Chiang_Mai_(I).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Phra_Sing,_Chiang_Mai_(I).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Wat_Phra_Sing,_Chiang_Mai_(I).jpg/960px-Wat_Phra_Sing,_Chiang_Mai_(I).jpg"
+  },
+  "umong": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wat_Umong_Suan_Phutthatham.jpg/500px-Wat_Umong_Suan_Phutthatham.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Umong_Suan_Phutthatham.jpg",
+   "by": "Vano111ru",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Wat_Umong_Suan_Phutthatham.jpg/960px-Wat_Umong_Suan_Phutthatham.jpg"
+  },
+  "silver": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wat_Si_Suphan,_Chiang_Mai.jpg/500px-Wat_Si_Suphan,_Chiang_Mai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Si_Suphan,_Chiang_Mai.jpg",
+   "by": "Michael Jenselius",
+   "lic": "CC BY 2.0",
+   "licUrl": "https://creativecommons.org/licenses/by/2.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wat_Si_Suphan,_Chiang_Mai.jpg/960px-Wat_Si_Suphan,_Chiang_Mai.jpg"
+  },
+  "gate": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chiang_Mai_-_East_gate_of_the_city_wall_-_0001.jpg/500px-Chiang_Mai_-_East_gate_of_the_city_wall_-_0001.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_-_East_gate_of_the_city_wall_-_0001.jpg",
+   "by": "Stefan Fussan",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chiang_Mai_-_East_gate_of_the_city_wall_-_0001.jpg/960px-Chiang_Mai_-_East_gate_of_the_city_wall_-_0001.jpg"
+  },
+  "inth": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Naphamethinidon,_Naphaphonphumisiri_near_summit_of_Doi_Inthanon.jpg/500px-Naphamethinidon,_Naphaphonphumisiri_near_summit_of_Doi_Inthanon.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Naphamethinidon,_Naphaphonphumisiri_near_summit_of_Doi_Inthanon.jpg",
+   "by": "Lester Mathias Andersson",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Naphamethinidon,_Naphaphonphumisiri_near_summit_of_Doi_Inthanon.jpg/960px-Naphamethinidon,_Naphaphonphumisiri_near_summit_of_Doi_Inthanon.jpg"
+  },
+  "white": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wat_Rong_Khun_-_Chiang_Rai.jpg/500px-Wat_Rong_Khun_-_Chiang_Rai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Rong_Khun_-_Chiang_Rai.jpg",
+   "by": "JJ Harrison",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wat_Rong_Khun_-_Chiang_Rai.jpg/960px-Wat_Rong_Khun_-_Chiang_Rai.jpg"
+  },
+  "blue": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg/500px-Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg",
+   "by": "Chainwit.",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg/960px-Chiang_Rai_Blue_Temple_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%A3%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%95%E0%B9%89%E0%B8%99.jpg"
+  },
+  "eleph": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Navann_was_born_at_the_park_Oct_2012.jpg/500px-Navann_was_born_at_the_park_Oct_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Navann_was_born_at_the_park_Oct_2012.jpg",
+   "by": "Elemanxx",
+   "lic": "CC BY 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Navann_was_born_at_the_park_Oct_2012.jpg/960px-Navann_was_born_at_the_park_Oct_2012.jpg"
+  },
+  "lamp": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_2.jpg/500px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_2.jpg",
+   "by": "Hong2101",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_2.jpg/960px-%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B3%E0%B8%9B%E0%B8%B2%E0%B8%87%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87_2.jpg"
+  },
+  "soi": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg/500px-Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg",
+   "by": "Chainwit.",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg/960px-Khao_Soi_Northern_Thai_food_%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B8%8B%E0%B8%AD%E0%B8%A2_%E0%B8%9C%E0%B8%B1%E0%B8%81%E0%B8%94%E0%B8%AD%E0%B8%87.jpg"
+  },
+  "hang": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg/500px-%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg",
+   "by": "Chainwit.",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg/960px-%E0%B9%81%E0%B8%81%E0%B8%87%E0%B8%AE%E0%B8%B1%E0%B8%87%E0%B9%80%E0%B8%A5_%E0%B8%97%E0%B8%B5%E0%B9%88_%E0%B8%AB%E0%B8%A5%E0%B8%B9%E0%B9%89%E0%B8%A5%E0%B8%B3.jpg"
+  },
+  "num": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Nam_phrik_num.jpg/500px-Nam_phrik_num.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nam_phrik_num.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Nam_phrik_num.jpg/960px-Nam_phrik_num.jpg"
+  },
+  "ua": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sai_ua.JPG/500px-Sai_ua.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sai_ua.JPG",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Sai_ua.JPG/960px-Sai_ua.JPG"
+  },
+  "jeen": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Khanom_Chin_-_Thai_rice_noodles.JPG/500px-Khanom_Chin_-_Thai_rice_noodles.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Khanom_Chin_-_Thai_rice_noodles.JPG",
+   "by": "Mattes",
+   "lic": "公有領域",
+   "licUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Khanom_Chin_-_Thai_rice_noodles.JPG/960px-Khanom_Chin_-_Thai_rice_noodles.JPG"
+  },
+  "khantok": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Khantok_with_dishes,_served_in_Chiang_Mai_(2026).jpg/500px-Khantok_with_dishes,_served_in_Chiang_Mai_(2026).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Khantok_with_dishes,_served_in_Chiang_Mai_(2026).jpg",
+   "by": "Chainwit.",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Khantok_with_dishes,_served_in_Chiang_Mai_(2026).jpg/960px-Khantok_with_dishes,_served_in_Chiang_Mai_(2026).jpg"
+  },
+  "parasol": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg/500px-Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg",
+   "by": "Grossbildjaeger",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg/960px-Schirm_rot_mit_Aufschrift_Bo_Sang_Ching_Mai_Thailand.jpg"
+  },
+  "lantern": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LK_03_loy_krathong_yi_peng_san_sai.jpg/500px-LK_03_loy_krathong_yi_peng_san_sai.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LK_03_loy_krathong_yi_peng_san_sai.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/LK_03_loy_krathong_yi_peng_san_sai.jpg/960px-LK_03_loy_krathong_yi_peng_san_sai.jpg"
+  },
+  "walk": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chiang_mai_sunday_evening_market_01.jpg/500px-Chiang_mai_sunday_evening_market_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_mai_sunday_evening_market_01.jpg",
+   "by": "Takeaway",
+   "lic": "CC BY-SA 3.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Chiang_mai_sunday_evening_market_01.jpg/960px-Chiang_mai_sunday_evening_market_01.jpg"
+  },
+  "museum": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiang_Mai_National_Museum.jpg/500px-Chiang_Mai_National_Museum.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chiang_Mai_National_Museum.jpg",
+   "by": "Zhou Guanhuai",
+   "lic": "CC0",
+   "licUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chiang_Mai_National_Museum.jpg/960px-Chiang_Mai_National_Museum.jpg"
+  },
+  "pai": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/View_of_Pai_3.jpg/500px-View_of_Pai_3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_of_Pai_3.jpg",
+   "by": "Christophe95",
+   "lic": "CC BY-SA 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/View_of_Pai_3.jpg/960px-View_of_Pai_3.jpg"
+  },
+  "hari": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wat_Phra_That_Hariphunchai_(III).jpg/500px-Wat_Phra_That_Hariphunchai_(III).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wat_Phra_That_Hariphunchai_(III).jpg",
+   "by": "Supanut Arunoprayote",
+   "lic": "CC BY 4.0",
+   "licUrl": "https://creativecommons.org/licenses/by/4.0",
+   "big": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wat_Phra_That_Hariphunchai_(III).jpg/960px-Wat_Phra_That_Hariphunchai_(III).jpg"
+  }
+ }
+}
