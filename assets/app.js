@@ -32,7 +32,8 @@ function pic(o, cls = 'wide', name = o.name || o.t) {
   return o.art && ART[o.art] ? `<div class="pic ${cls}">${art(o.art)}<span>插畫</span></div>` : '';
 }
 function item(o, small) {
-  const q = C.mapUrl ? o.map || o.name : o.map || o.where ? `${o.local} ${C.local}` : `${o.name} ${o.addr || ''} ${C.local}`;
+  const m = typeof o.map === 'string' && o.map;
+  const q = C.mapUrl ? o.map || o.name : m ? (o.local || m.includes(C.local) ? m : `${m} ${C.local}`) : o.map || o.where ? `${o.local} ${C.local}` : `${o.name} ${o.addr || ''} ${C.local}`;
   const rows = [['地區', o.area], ['地址', o.addr], ['哪買', o.where], ['時間', o.hours], ['費用', o.price], ['停留', o.time]].filter(r => r[1]);
   return `<li class="item">${pic(o, small ? 'small' : 'wide')}<div class="body"><h3>${esc(o.name)}${o.isNew ? `<span class="new">${esc(C.michelin.newLabel || '2026 新進榜')}</span>` : ''}</h3>
   <p class="vn">${esc(o.dish || o.local)}</p>${heart(o)}

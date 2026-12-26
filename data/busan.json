@@ -25,7 +25,7 @@
   "name": "韓元",
   "unit": "韓元",
   "scale": 1,
-  "fallbackPerTWD": 46,
+  "fallbackPerTWD": 40,
   "amounts": [
    1000,
    5000,
