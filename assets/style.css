@@ -160,3 +160,8 @@ footer ul a{display:inline-block;padding:4px 0}
 .list .pic.wide,.dishes .pic,.facts .pic{aspect-ratio:1;margin:0}
 .dishes>div,.facts>div:has(.pic){display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 14px;grid-auto-rows:min-content}.dishes .pic,.facts .pic{grid-row:1/9}.dishes>div>:not(.pic),.facts>div:has(.pic)>:not(.pic){grid-column:2}
 .pic.side{width:76px}}
+/* 城市選單：每個國家一種顏色，依 cities.json 的順序，六色輪流 */
+#citylist h3{color:var(--cc);border-left:5px solid var(--cc);padding:2px 0 2px 9px;font-size:18px;font-weight:900}
+#citylist h3.c0{--cc:light-dark(#b3261e,#ff9d93)}#citylist h3.c1{--cc:light-dark(#8a5300,#f2c063)}#citylist h3.c2{--cc:light-dark(#1559a8,#8fc1ff)}
+#citylist h3.c3{--cc:light-dark(#1b6b45,#86d6a8)}#citylist h3.c4{--cc:light-dark(#7a2f94,#deabf0)}#citylist h3.c5{--cc:light-dark(#0b6670,#7fd3dc)}
+#citylist h3:not(:first-child){margin-top:14px}

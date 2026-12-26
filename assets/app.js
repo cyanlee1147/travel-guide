@@ -252,7 +252,7 @@ const json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.j
     planN = store.get('plan-' + id, 0); if (!C.plan.options[planN]) planN = C.plan.default; startD = store.get('start-' + id, ''); spotId = store.get('spot-' + id, ''); dressUp(C.art);
     for (const k in C.theme) document.documentElement.style.setProperty('--' + k, C.theme[k]);
     document.title = `${C.name}｜推窗旅行`; $('#cityname').textContent = C.name;
-    $('#citylist').innerHTML = cities.countries.map(c => `<h3>${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('');
+    $('#citylist').innerHTML = cities.countries.map((c, i) => `<h3 class="c${i % 6}">${esc(c.name)}</h3>` + c.cities.map(x => x.ready ? `<a href="?city=${esc(x.id)}#home">${esc(x.name)}<small class="vn">${esc(x.local)}</small></a>` : `<span>${esc(x.name)}<small>準備中</small></span>`).join('')).join('');
     $('#foot').innerHTML = `<p>資料查證日 ${esc(C.checked)}。票價、時間與規定會變，出發前請再確認一次。<a href="#credits">照片來源與授權</a></p><p id="fxfoot"></p><ul>${C.sources.map(s => `<li>${out(s[1], s[0])}</li>`).join('')}</ul>`;
     draw(); showRate(); loadRate();
   } catch (e) {
